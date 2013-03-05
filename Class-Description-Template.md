@@ -63,3 +63,6 @@ How to use this class? Do you create a new object of this class?
 ###someOtherThing(){{MV4}}
 
 ####LocVar3{{MV5}}
+
+
+###Future plans{{FP0}}
