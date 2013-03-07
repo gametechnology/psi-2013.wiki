@@ -25,6 +25,8 @@ The first few sentences should summarize what the class does (or is going to do)
     1. LocVar3{{MV5}}
 * Lastly, explain what still has to be done.
 ###Future plans{{FP0}}
+1. What?
+2. How?
 
 
 ##How to use this class
