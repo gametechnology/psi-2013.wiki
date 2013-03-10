@@ -1,11 +1,10 @@
-
-Table of contents
-Introduction{{IA0}}
-Connecting to Git{{CTG}}
-Branches{{BRA}}
-Pushing and pulling{{PAP}}
-Merging{{MER}}
-Appendix{{APP}}
+#Table of contents
+1. Introduction{{IA0}}
+1. Connecting to Git{{CTG}}
+1. Branches{{BRA}}
+1. Pushing and pulling{{PAP}}
+1. Merging{{MER}}
+1. Appendix{{APP}}
 
 
 # Introduction {{IA0}}
