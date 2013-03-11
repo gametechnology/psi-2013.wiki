@@ -24,7 +24,7 @@ Sprint 4:
 
 [[PSI1SimonKarmanSM]] 
 
-[[[PSI2JornTheunissen](https://github.com/gametechnology/psi-2013/wiki/PSI2JornTheunissen)]]
+[PSI2JornTheunissen](https://github.com/gametechnology/psi-2013/wiki/PSI2JornTheunissen)
 
 [[PSI1ReggieSchildmeijer]]
 
