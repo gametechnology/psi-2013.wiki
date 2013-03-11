@@ -18,7 +18,7 @@ Gender: Manly
 
 Kunagi account name:
 
-GitHUB account name: SilvanDom
+GitHUB account name: SilvanDomino
 
 ***
 
