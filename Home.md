@@ -8,12 +8,10 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 ## List of all persons by name
 
-[Mister Example](www.google.nl)
-
+[Mister Example](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
 
 ## Templates
 
 [Class Description Template ](https://github.com/gametechnology/psi-2013/wiki/Class-Description-Template)
 
 [Person Description Template](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
-
