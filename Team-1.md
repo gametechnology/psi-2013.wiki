@@ -1,7 +1,5 @@
 # Team 1
 
-Information about team 1:
-
 Team name: Wily the Whale
 
 Member count: 6
