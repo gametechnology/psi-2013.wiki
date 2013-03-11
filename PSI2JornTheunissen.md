@@ -1,28 +1,27 @@
 # Template
 
-Name:
+Name: Jorn Theunissen
 
-Email:
+Email: jorn-theunissen@hotmail.com aggror.jorn@gmail.com theuni20@hva.nl
 
-Phone Number:
-
-***
-
-Picture: ![Name here](http://www.google.nl/picture.png)
-
-Age:
-
-Gender:
+Phone Number: 0624646855
 
 ***
 
-Kunagi account name:
+Picture: ![Jorn Theunissen](http://www.aggror.com/images/jorn.jpg)
 
-GitHUB account name:
+Age: 23
+
+Gender: Male
 
 ***
 
-Skills:
+Kunagi account name: PSI2JornTheunissen
 
-Description:
+GitHUB account name: Aggror
 
+***
+
+Skills: Good Programmer(C#, Java), medium programmer (C++)
+
+Description: Loves games, movies, cats and chocolat.
