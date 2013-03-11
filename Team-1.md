@@ -33,5 +33,3 @@ Sprint 5:
 [[PSI1ReggieSchildmeijer]]
 
 ***
-
-[[Category:Teams]]
