@@ -1,7 +1,5 @@
 # Team 2
 
-Information about team 2:
-
 Team name:
 
 Member count:
@@ -22,8 +20,14 @@ Sprint 4:
 
 ## Members
 
-Member1(link) - Scrummaster
+[[PSI1SimonKarmanSM]] //Change the names and remove this
 
-Member2(link)
+[[PSI1ReggieSchildmeijer]] //Change the names and remove this
 
-...
+[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+
+[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+
+[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+
+***
