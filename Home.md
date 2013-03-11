@@ -2,6 +2,8 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 ## Documentation
 
+[Code Conventions] (http://geosoft.no/development/cppstyle.html)
+
 [GIT Documentation](https://github.com/gametechnology/psi-2013/wiki/GIT-Documentation)
 
 [Project Organisation](https://github.com/gametechnology/psi-2013/wiki/Project-Organisation)
@@ -18,7 +20,3 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 [Class Description Template ](https://github.com/gametechnology/psi-2013/wiki/Class-Description-Template)
 
 [Person Description Template](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
-
-## External Links
-
-[Code Conventions] (http://geosoft.no/development/cppstyle.html)
