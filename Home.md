@@ -10,7 +10,7 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 ## Teams
 
-[[Teams | All Teams]]
+[[All Teams | Teams]]
 
 
 ## Templates
