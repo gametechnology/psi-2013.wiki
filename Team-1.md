@@ -4,7 +4,6 @@ Team name: Wily the Whale
 
 Member count: 6
 
-
 ***
 
 ## Tasks
@@ -21,9 +20,16 @@ Sprint 5:
 ***
 
 ## Members
+[[PSI1SimonKarmanSM]]
 
-Member1(link) - Scrummaster
+[[PSI1KyrillDingelstad]]
 
-Member2(link)
+[[PSI1MattiGroot]]
 
-...
+[[PSI1GerdjanVanHagen]]
+
+[[PSI1JurVanOerle]]
+
+[[PSI1ReggieSchildmeijer]]
+
+***
