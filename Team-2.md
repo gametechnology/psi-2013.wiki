@@ -20,14 +20,16 @@ Sprint 4:
 
 ## Members
 
-[[PSI1SimonKarmanSM]] //Change the names and remove this
+//Change the names and remove this
 
-[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+[[PSI1SimonKarmanSM]] 
 
-[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+[[PSI1ReggieSchildmeijer]]
 
-[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+[[PSI1ReggieSchildmeijer]]
 
-[[PSI1ReggieSchildmeijer]] //Change the names and remove this
+[[PSI1ReggieSchildmeijer]]
+
+[[PSI1ReggieSchildmeijer]]
 
 ***
