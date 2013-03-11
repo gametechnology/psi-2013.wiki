@@ -12,8 +12,8 @@ Gender: Male
 
 Kunagi account name: PSI4HugoMater
 
-GitHUB account name: Math
+GitHUB account name: SergeantGarden
 
-Skills:
+Skills: Mathematics
 
 Description:
