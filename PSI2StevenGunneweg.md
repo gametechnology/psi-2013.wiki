@@ -4,12 +4,19 @@ Email:                 steven.gunneweg@hva.nl
 
 Phone Number:          -
 
+
 Picture:               
+
 Age:                   21
+
 Gender:                Male
 
+
 Kunagi account name:   PSI2StevenGunneweg
+
 GitHUB account name:   stevengunneweg
 
+
 Skills:                Programming in different languages (and fast switching between them)
+
 Description:           -
