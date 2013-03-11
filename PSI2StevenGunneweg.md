@@ -7,7 +7,7 @@ Phone Number:          -
 ***
 
 
-Picture:               ![Steven Gunneweg](http://www.stevengunneweg.nl/images/steven(small).jpg)
+Picture:               ![Steven Gunneweg](http://www.stevengunneweg.nl/images/steven.jpg)
 
 Age:                   21
 
