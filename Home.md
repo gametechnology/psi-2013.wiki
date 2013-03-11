@@ -10,6 +10,13 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [Mister Example](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
 
+
+## List of all persons by Team
+
+**Team 1**
+
+[Mister Example](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
+
 ## Templates
 
 [Class Description Template ](https://github.com/gametechnology/psi-2013/wiki/Class-Description-Template)
