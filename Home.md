@@ -13,7 +13,9 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 ## List of all persons by name
 
-[Mister Example](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
+[All Teams] (https://github.com/gametechnology/psi-2013/wiki/Teams)
+
+[How to create a new person description?](https://github.com/gametechnology/psi-2013/wiki/Person-Description-Template)
 
 
 
