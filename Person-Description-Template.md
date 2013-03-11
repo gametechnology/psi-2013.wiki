@@ -10,7 +10,7 @@ Phone Number:
 
 ***
 
-Picture:
+Picture: ![Name here](http://www.google.nl/plaatje.png)
 
 Age:
 
