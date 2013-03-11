@@ -1,14 +1,14 @@
 # Team 2
 
-Team name:
+Team name: Psyduck
 
-Member count:
+Member count: 5
 
 
 ***
 
 ## Tasks
-Sprint 1: 
+Sprint 1: ????
 
 Sprint 2:
 
