@@ -1,8 +1,8 @@
 # Team 5
 
-Team name:
+Team name: El Tigre Chino
 
-Member count:
+Member count: 5
 
 
 ***
@@ -22,14 +22,14 @@ Sprint 4:
 
 //Change the names and remove this
 
-[[PSI1SimonKarmanSM]] 
+[[PSI5DiegoArize]] 
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI5SilvanHerrema]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI5RichardTurenhout]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI5StevenVanDerVecht]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI5KajSelen]]
 
 ***
