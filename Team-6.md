@@ -1,7 +1,5 @@
 # Team 6
 
-Information about team 6:
-
 Team name:
 
 Member count:
@@ -22,8 +20,16 @@ Sprint 4:
 
 ## Members
 
-Member1(link) - Scrummaster
+//Change the names and remove this
 
-Member2(link)
+[[PSI1SimonKarmanSM]] 
 
-...
+[[PSI1ReggieSchildmeijer]]
+
+[[PSI1ReggieSchildmeijer]]
+
+[[PSI1ReggieSchildmeijer]]
+
+[[PSI1ReggieSchildmeijer]]
+
+***
