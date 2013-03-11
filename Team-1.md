@@ -2,21 +2,23 @@
 
 Information about team 1:
 
-Team name:
+Team name: Wily the Whale
 
-Member count:
+Member count: 6
 
 
 ***
 
 ## Tasks
-Sprint 1: 
+Sprint 1: Infrastructure
 
 Sprint 2:
 
 Sprint 3:
 
 Sprint 4:
+
+Sprint 5:
 
 ***
 
