@@ -23,5 +23,7 @@ Sprint 4:
 ## Members
 
 Member1(link) - Scrummaster
+
 Member2(link)
+
 ...
