@@ -3,7 +3,7 @@
 Click on a team to see more information about a team.
 
 ## Teamlinks
-[[Wily the Whale | Team 1]]
+[[Team 1]]
 
 [[Team 2]]
 
