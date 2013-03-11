@@ -8,7 +8,7 @@ Member count: 5
 ***
 
 ## Tasks
-Sprint 1: ????
+Sprint 1: Game Engine Implementation
 
 Sprint 2:
 
@@ -24,7 +24,7 @@ Sprint 4:
 
 [[PSI1SimonKarmanSM]] 
 
-[[PSI1ReggieSchildmeijer]]
+[[[PSI2JornTheunissen](https://github.com/gametechnology/psi-2013/wiki/PSI2JornTheunissen)]]
 
 [[PSI1ReggieSchildmeijer]]
 
