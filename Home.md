@@ -1,11 +1,17 @@
-# Documentation
+An overview of all the pages we have. For a full list of pages, select "Pages" at the top of your screen.
+
+## Documentation
 
 [GIT Documentation](https://github.com/gametechnology/psi-2013/wiki/GIT-Documentation)
 
 [Project Organisation](https://github.com/gametechnology/psi-2013/wiki/Project-Organisation)
 
+## List of all persons by name
 
-# Templates
+[Mister Example](www.google.nl)
+
+
+## Templates
 
 [Class Description Template ](https://github.com/gametechnology/psi-2013/wiki/Class-Description-Template)
 
