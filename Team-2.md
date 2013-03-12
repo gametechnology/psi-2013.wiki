@@ -26,7 +26,7 @@ Sprint 4:
 
 [PSI2JornTheunissen](https://github.com/gametechnology/psi-2013/wiki/PSI2JornTheunissen)
 
-[[PSI1ReggieSchildmeijer]]
+[PSI2RikRuiten](https://github.com/gametechnology/psi-2013/wiki/PSI2RikRuiten)
 
 [[PSI1ReggieSchildmeijer]]
 
