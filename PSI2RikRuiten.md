@@ -24,3 +24,4 @@ Skills: C++
 
 Description: Nice boy.
 
+Team: [Team 2 Psyduck](https://github.com/gametechnology/psi-2013/wiki/team-2)
