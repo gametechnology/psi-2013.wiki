@@ -1,14 +1,19 @@
 # Team 6
 
-Team name:
+Team name: Team Mimas
 
-Member count:
+Member count: 5
 
 
 ***
 
 ## Tasks
-Sprint 1: 
+Sprint 1:
+NET Research
+NET Proof of concept
+NET Design Protocol 
+NET Integration in engine
+NET Implementation in engine
 
 Sprint 2:
 
@@ -22,7 +27,7 @@ Sprint 4:
 
 //Change the names and remove this
 
-[[PSI1SimonKarmanSM]] 
+[[PSI6NikolajMattrupSM]] 
 
 [[PSI1ReggieSchildmeijer]]
 
