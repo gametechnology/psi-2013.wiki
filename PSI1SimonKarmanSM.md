@@ -1,29 +1,29 @@
 # Template
 
-Name:
+Name: Simon Karman
 
-Email:
+Email: simon.karman@hva.nl
 
-Phone Number:
-
-***
-
-Picture: ![Name here](http://www.google.nl/picture.png)
-
-Age:
-
-Gender:
+Phone Number: 06 26 808 2**
 
 ***
 
-Kunagi account name:
+Picture: ![Simon Karman](http://sphotos-c.ak.fbcdn.net/hphotos-ak-prn1/45989_494908540532307_803073235_n.jpg)
 
-GitHUB account name:
+Age: 19
+
+Gender: Male
 
 ***
 
-Skills:
+Kunagi account name: PSI1SimonKarmanSM
 
-Description:
+GitHUB account name: simonkarman
+
+***
+
+Skills: C#, Mathematics
+
+Description: check [Simon Karman .nl](http://www.simonkarman.nl)
 
 
