@@ -2,7 +2,7 @@ Name: Norman Vrugt
 
 Email: norman.vrugt@hva.nl
 
-Phone Number: 0681998669
+Phone Number: 06--------
 
 ***
 
