@@ -29,7 +29,7 @@ Sprint 4:
 
 [[PSI6NikolajMattrupSM]] 
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI6MerlijnBlekemolen]]
 
 [[PSI1ReggieSchildmeijer]]
 
