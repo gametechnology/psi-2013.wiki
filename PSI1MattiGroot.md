@@ -1,29 +1,29 @@
 # Template
 
-Name:
+Name: Matti Groot
 
-Email:
+Email: matti.groot@hva.nl
 
-Phone Number:
+Phone Number: 0630338159
 
 ***
 
 Picture: ![Name here](http://www.google.nl/picture.png)
 
-Age:
+Age: 23
 
-Gender:
-
-***
-
-Kunagi account name:
-
-GitHUB account name:
+Gender: male
 
 ***
 
-Skills:
+Kunagi account name: PSI1MattiGroot
 
-Description:
+GitHUB account name: MattiGroot
+
+***
+
+Skills: Programming
+
+Description: Good lucking guy with exceptional programming skills.
 
 
