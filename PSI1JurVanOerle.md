@@ -1,29 +1,25 @@
-# Template
+Name: Jur van Oerle
 
-Name:
+Email:   jur.van.oerle@hva.nl/deleojur@gmail.com
 
-Email:
-
-Phone Number:
+Phone Number: 06-46613558
 
 ***
 
 Picture: ![Name here](http://www.google.nl/picture.png)
 
-Age:
+Age:   23
 
-Gender:
-
-***
-
-Kunagi account name:
-
-GitHUB account name:
+Gender:    Male
 
 ***
 
-Skills:
+Kunagi account name: PSI1JurvanOerle
 
-Description:
+GitHUB account name: deleojur
 
+***
 
+Skills:         Programmer / designer / I'm a real gentleman 
+
+Description:    I have a dream.
