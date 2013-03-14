@@ -14,23 +14,21 @@ will have already worked with it, but for those who haven't, this document will 
 of GitHub.
 For those of you who have worked with Git before, it will still be a good idea to read through this
 document, as many operations will be project-dependent and you might just learn a thing or two.
-The default tool that will be used for the actual Source Control, is Git Extensions, though I will be
-explaining the features of Git Bash as well.
-For merging conflicts, the tool that I will be using is TortoiseGit.
-This documentation for Git relies on the Development Model (Git-Flow), which is a way of version
+The default tool that will be used for the actual Source Control, is [Git Extensions](https://code.google.com/p/gitextensions/), though I will be
+explaining the features of [Git Bash](http://git-scm.com/downloads) as well.
+For merging conflicts, the tool that I will be using is [TortoiseGit](https://code.google.com/p/tortoisegit/wiki/Download).
+This documentation for Git relies on the [Development Model](http://nvie.com/posts/a-successful-git-branching-model/) (Git-Flow), which is a way of version
 control very well suited for large projects with multiple releases (PSI most definitely is such a
-project). Thus far, only documentation for Git-Flow have shown signs that it is only supported in
-Git Bash, but if possible, documentation for Git Extensions will be added as well. For now, this is a
-very nice document of how to install Git-Flow (at least on Windows).
-A complete list of commands for Git Bash can be found here.
-For a complete description on Git Extensions, reference this file.
+project). Git Flow is unavailable in Git Extensions, therefore, for some functionality, Git Bash should be used. For now, [this](http://xinyustudio.wordpress.com/2012/03/26/installing-git-flow-in-windows/) is a very nice document of how to install Git-Flow (at least on Windows).
+A complete list of commands for Git Bash can be found [here](http://gitref.org/basic/).
+For a complete description on Git Extensions, reference [this](https://www.google.nl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CC4QFjAA&url=http%3A%2F%2Fgitextensions.googlecode.com%2Ffiles%2FGit%2520Extensions%2520-%2520User%2520Manual.pdf&ei=c69BUaGSKIWpOrHdgZgC&usg=AFQjCNFWXTk09dFFqFlHb5wMojvgPBSKjw&bvm=bv.43287494,d.ZWU) file.
 
 
 # Connecting to Git{{CTG}}
 
 Before we can start working on the project, we first need to tell Git from where and to where we
 want to sync the progression. From where is the repository provided by GitHub. To where is any
-directory specified by you. Go to the Git H ub repository , and copy the repository address.
+directory specified by you. Go to the [Github repository](https://github.com/gametechnology/psi-2013) , and copy the repository address.
 
 
 ### Git Extensions 
@@ -279,9 +277,14 @@ Open the merge tool with the command git mergetool. This will open the the merge
 options screen and you can hit enter for every conflicted file. You should always resolve conflicts
 before working on with files, for they might cause very nasty bugs and error throughout the project.
 
-# Appendix {{APP}} (For some reason, all imageshare sites are down. Will be updated someday)
+# Appendix {{APP}}
 1
+
+![Development Model](http://i260.photobucket.com/albums/ii1/shadowgandor/Spore%20creature%20creation%20preview%20kotaku/PSI%20Images/developmodel_zpsdc7ae58c.png)
 
 2
 
+![Git data transport commands](http://i260.photobucket.com/albums/ii1/shadowgandor/Spore%20creature%20creation%20preview%20kotaku/PSI%20Images/Gitdatatransportcommands_zps9d81f0cf.png)
 3
+
+![develop branch example](http://i260.photobucket.com/albums/ii1/shadowgandor/Spore%20creature%20creation%20preview%20kotaku/PSI%20Images/merge-without-ff_zps08e9f5f5.png)
