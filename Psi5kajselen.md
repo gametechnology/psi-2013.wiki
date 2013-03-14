@@ -8,7 +8,7 @@ Phone Number: 0641339271
 
 ***
 
-Picture: ![Kaj Selen]()
+Picture: ![Kaj Selen](http://www.google.nl/picture.png)
 
 Age: 23
 
