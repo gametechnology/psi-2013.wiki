@@ -1,36 +1,36 @@
-# Name:
+### Name:
 René Bulsing
 
-# Email:
+### Email:
 rene.bulsing at hva.nl
 
-# Phone Number: 
+### Phone Number: 
 I'm sorry, not putting that in a public repo.
 
 ***
 
-# Picture: 
+### Picture: 
 ![Name here](http://www.google.nl/picture.png)
 
-# Age:
+### Age:
 20
 
-# Gender:
+### Gender:
 Male
 
 ***
 
-# Kunagi account name:
+### Kunagi account name:
 PSI6ReneBulsing
 
-# GitHUB account name:
+### GitHUB account name:
 RB-Develop
 
 ***
 
-# Skills:
+### Skills:
 Basic knowledge of C++.
 Basic knowledge of databases and SQL.
 
-# Description:
+### Description:
 --
