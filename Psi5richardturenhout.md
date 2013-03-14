@@ -20,6 +20,6 @@ GitHUB account name: RichardTurenhout
 
 ***
 
-Skills:
+Skills: MySQL
 
 Description:
