@@ -33,4 +33,4 @@ Basic knowledge of C++.
 Basic knowledge of databases and SQL.
 
 ### Description:
-If you want to get to know me, talk to me.
+If you want to get to know me, talk to me instead of trying to read about me.
