@@ -59,4 +59,4 @@ uint8 - Navigation station power |
 |SERVER_SHIP_TRAVEL |Yes |When a ship uses a hyperdrive, all clients on that specific ship get this packet	|uint8 - sectorId|
 |SERVER_SHIP_FIRE |Yes |When a ship fires his weapon, each ship in the same sector receives this packet (including the ship who fired the shot)	| Vector3 - position
 Vector3 - direction (length of the vector is speed of the shot) |
-|SERVER_ENEMYLIST |No | A list of all the relevant enemies/asteroids to that specific client | EnemyList (custom class contain all ships and enemies)|
+|SERVER_ENEMYLIST |No | A list of all the relevant enemies/asteroids to that specific client | EnemyList (custom class contain all enemy ships, asteroids, etc)|
