@@ -4,7 +4,7 @@ This page is the main page where the Engine is being desribed.
 The engine is build with a component based architecture. This means that every object in a scene (whether you can see it or not) is a component.
 
 ## Tutorial
-* [Setting up the game engine]( )
+* [Setting up the game engine](https://github.com/gametechnology/psi-2013/wiki/tutorial_settingup_game_engine)
 
 ## Classes
 * [Game](https://github.com/gametechnology/psi-2013/wiki/Game)
