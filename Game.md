@@ -1,6 +1,38 @@
-## Index
 This class is the Game Engine that we use to encapsulate the Irrlicht engine. In order to have a main loop there always has to be an instance of this class.
-## How to
+
+##Index
+* It is important that there is only one instance of the game engine. The game Engine contains the main loop, the scenes and therefor all entities.
+
+**How To Use This Class {{A0B}}**
+ 1. Function{{A1B}}
+ 2. How to{{A2B}}
+ 3. Risks{{A3B}}
+ 4. Responsibilities{{A4B}}
+
+
+**Variables{{VB3}}**
+ 1. Var1{{VB4}}
+ 2. Var2{{VB5}}
+ 3. Var3{{VB6}}
+
+
+**Methods{{MV0}}**
+ 1. calculateLoc(){{MV1}} 
+    1.LocVar1{{MV2}}
+    2.LocVar2{{MV3}}
+ 2. someOtherThing(){{MV4}}
+    1. LocVar3{{MV5}}
+
+
+**Future plans{{FP0}}**
+
+
+##How to use this class
+
+###Functions
+
+
+##How To Use This Class {{A0B}}
 // Include library
 
 In order to run the engine, we have to create one and also add a scene to it.
@@ -15,9 +47,37 @@ Game::addScene(new TestScene());
 // Start the main loop
 Game::run();
 ```
+
+###Function{{A1B}}
+This class manages all the scenes and has connection with the Irrlicht engine.
+
+###How to{{A2B}}
+How to use this class? Do you create a new object of this class?
+
+###Risks{{A3B}}
  
-## Risks
-## Responsibilities
-## Variables
-## Methods
-## Future plans
+###Responsibilities{{A4B}}
+ 
+##Variables{{VB3}}
+public
+###static Device* device{{VB4}}
+
+###static Driver* driver{{VB5}}
+
+###static Message* messages{{VB6}}
+
+
+##Methods{{MV0}}
+ 
+###calculateLoc(){{MV1}} 
+    
+####LocVar1{{MV2}}
+    
+####LocVar2{{MV3}}
+
+###someOtherThing(){{MV4}}
+
+####LocVar3{{MV5}}
+
+
+###Future plans{{FP0}}
