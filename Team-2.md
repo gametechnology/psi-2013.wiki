@@ -8,7 +8,7 @@ Member count: 5
 ***
 
 ## Tasks
-Sprint 1: Game Engine Implementation
+Sprint 1: [Game Engine implementation](https://github.com/gametechnology/psi-2013/wiki/Game-Engine)
 
 Sprint 2:
 
