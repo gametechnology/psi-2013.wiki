@@ -27,31 +27,23 @@ A component is an interface that can be updated and can handle message. A compon
 
 <a id="function"></a>
 ###Function
-This class manages all the scenes and has connection with the Irrlicht engine.
+Since our game engine has a component based design, the component class fills in a rather obvious role. The Component can be seen as the top class for the component structure: Component <-- Composite <-- Entity. A component however, can also have a composite as parent.
 
 <a id="howto"></a>
 ###How to
-// Include library
-It is important that there is only one instance of the game engine. The game Engine contains the main loop, the scenes and therefor all entities. In order to run the engine, we have to create an engine Object. We also have to create a scene and add it to the Game engine.
-
+A component is an interface. It will be used as an extension to another class. For instance the Composite class.
 ```
- // Create engine
-Game game = Game();
-
-// Create test scene
-Game::addScene(new TestScene());
-	
-// Start the main loop
-Game::run();
+//Extend Composite with component
+class Composite: public Component
 ```
-
+ 
 <a id="risks"></a>
 ###Risks
-We tracked down if our own engine implementation had any memory leaks. As it turned out, the Irrlicht engine itself contains memory leaks. There are still memory leaks left which we haven't been able to track down.
+Forgetting to pass a parent to the Component. 
 
 <a id="responsibilities"></a>
 ###Responsibilities
-The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
+Component is one of the core features of the engine. Parenting and inheriting have to be set up properly for it to function.
 
 ##Variables
 ### _protected_
@@ -78,4 +70,4 @@ Handles all messages. An integer can be used to specify the message. The data is
 <a id="futureplans"></a>
 
 ##Future plans
-The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
+...No...Oh wait...no....no... 0_0
