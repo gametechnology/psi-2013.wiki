@@ -1,6 +1,6 @@
 This class is the Game Engine that we use to encapsulate the Irrlicht engine. In order to have a main loop there always has to be an instance of this class.
 
-*[[game#test]]
+*[[game#future]]
 ##Index
 **How To Use This Class {{A0B}}**
  1. Function{{A1B}}
@@ -90,7 +90,6 @@ Adds a new scene to the forward list.
 Remove scene, removes the current scene from the scene manager.
 
 
-###Future plans
+<a href="#future">###Future</a>
 The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
 
-#Test
