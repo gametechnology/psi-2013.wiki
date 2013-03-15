@@ -40,21 +40,22 @@ public:
 ```
 
 ## Create an entity
-The test entity we have declared in the header file needs an actual model and a camera to be able to show something the engine. Creating the entity always happens in the init function later on, but never in the scene constructor. The following init function creates a new entity:
+The test entity we have declared in the header file needs an actual model and a camera to be able to show something the engine. Creating the entity always happens in the init function later on, but never in the scene constructor. We load the model inside the init() function. We create an entity and specify a path of the model that we want to load.
 ```
-void TestScene::init()
-{
-	// Create model entity
-	Player* player = new Player(this);
-	addComponent(player);
-	player->handleMessage(DAMAGE, new int(1));
+// Create model entity
+Player* player = new Player(this);
+addComponent(player);
+player->handleMessage(DAMAGE, new int(1));
+```
 
-	// Create camera entity
-	Entity* camera = new Entity(this);
-	camera->node =  sceneManager->addCameraSceneNode(0, vector3df(0,4,-40), vector3df(0,4,0));
-	camera->position = vector3df(0,4,-40);
-	addComponent(camera);
-}
+Now that we have loaded a model, we also need to create a camera. The camera needs to be positioned backwards a little to be able to see the entire model
+
+```
+// Create camera entity
+Entity* camera = new Entity(this);
+camera->node =  sceneManager->addCameraSceneNode(0, vector3df(0,4,-40), vector3df(0,4,0));
+camera->position = vector3df(0,4,-40);
+addComponent(camera);
 ```
 
 ##Summary of the main function
