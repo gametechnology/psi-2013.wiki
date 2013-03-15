@@ -18,20 +18,25 @@ Before we can run the game engine, we need to have at least one scene added to t
 Game::addScene(new TutorialScene());
 ```
 
+Just after loading the game.h we add the following line:
+```
+#include "TutotialScene.h";
+```
+
 ## Create a scene
 TutorialScene is a class that does not exist yet, so lets make it. Create a new Class named TutorialScene. We let this class inherit from the Scene Class. The only thing we do in this scene is adding a test model. The header looks like this:
 ```
 #include "Scene.h"
 #include "Entity.h"
 
-#ifndef PlayScene
-#define PlayScene
+#ifndef TutotialScene
+#define TutotialScene
 
-class TestScene : public Scene
+class TutotialScene: public Scene
 {
 public:
-	TestScene(void);
-	~TestScene(void);
+	TutotialScene(void);
+	~TutotialScene(void);
 	void init();
 
 	Entity* testModel;
@@ -45,7 +50,6 @@ The test entity we have declared in the header file needs an actual model and a 
 // Create model entity
 Player* player = new Player(this);
 addComponent(player);
-player->handleMessage(DAMAGE, new int(1));
 ```
 
 Now that we have loaded a model, we also need to create a camera. The camera needs to be positioned backwards a little to be able to see the entire model
@@ -59,7 +63,7 @@ addComponent(camera);
 ```
 
 ##Summary of the main function
-Our main function now looks like this:
+Now that the Tutotial Scene is created we can go back to the main.cpp. Our main() function now looks like this:
 ```
 #include "Game.h"
 #include "TestScene.h"
