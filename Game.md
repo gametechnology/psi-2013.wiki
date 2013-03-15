@@ -56,6 +56,11 @@ We tracked down if our own engine implementation had any memory leaks. As it tur
 ###Responsibilities
 The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
 
+<a id="futureplans"></a>
+
+##Future plans
+The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
+
 ##Variables
 ### _public_
 <a id="device"></a> 
@@ -96,8 +101,3 @@ Adds a new scene to the forward list.
 <a id="removescene"></a> 
 ###static void removeScene()
 Remove scene, removes the current scene from the scene manager.
-
-<a id="futureplans"></a>
-
-##Future plans
-The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
