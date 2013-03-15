@@ -7,7 +7,7 @@ A component is an interface that can be updated and can handle message. A compon
  2. [How to](#howto)
  3. [Risks](#risks)
  4. [Responsibilities](#responsibilities)
-
+ 5. [Future plans](#futureplans)
 
 **Variables**
  1. [parent](#parent)
@@ -17,10 +17,6 @@ A component is an interface that can be updated and can handle message. A compon
  1. [init](#init)
  2. [update](#update)
  3. [handleMessage](#handlemessage)
-
-
-**[Future plans](#futureplans)**
-
 
 
 ##How To Use This Class
