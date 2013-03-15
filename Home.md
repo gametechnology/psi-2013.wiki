@@ -8,6 +8,8 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [[Project Organisation]]
 
+[Game Engine](https://github.com/gametechnology/psi-2013/wiki/Game-Engine)
+
 ## Teams
 
 [[All Teams | Teams]]
