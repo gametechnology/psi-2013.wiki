@@ -1,8 +1,6 @@
 This class is the Game Engine that we use to encapsulate the Irrlicht engine. In order to have a main loop there always has to be an instance of this class.
 
 ##Index
-* It is important that there is only one instance of the game engine. The game Engine contains the main loop, the scenes and therefor all entities.
-
 **How To Use This Class {{A0B}}**
  1. Function{{A1B}}
  2. How to{{A2B}}
@@ -23,7 +21,6 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  2. someOtherThing(){{MV4}}
     1. LocVar3{{MV5}}
 
-
 **Future plans{{FP0}}**
 
 
@@ -39,8 +36,7 @@ This class manages all the scenes and has connection with the Irrlicht engine.
 
 ###How to{{A2B}}
 // Include library
-
-In order to run the engine, we have to create one and also add a scene to it.
+It is important that there is only one instance of the game engine. The game Engine contains the main loop, the scenes and therefor all entities. In order to run the engine, we have to create an engine Object. We also have to create a scene and add it to the Game engine.
 
 ```
  // Create engine
