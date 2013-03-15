@@ -78,17 +78,17 @@ This variable contains all messages that can be used within the game.
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
 ##Methods
-### public
+#### public
 <a id="run"></a> 
-* ###void run() 
+###void run() 
 This function starts the main loop.
 
 <a id="getcurrentscene"></a> 
-* ###static Scene* getCurrentScene()
+###static Scene* getCurrentScene()
 Retrieves the latest scene that has been added.
 
 <a id="getscenemanager"></a> 
-* ###static ISceneManager* getSceneManager()
+###static ISceneManager* getSceneManager()
 Gets the scene manager from the current scene.  
 
 <a id="addscene"></a> 
@@ -96,7 +96,7 @@ Gets the scene manager from the current scene.
 Adds a new scene to the forward list. 
 
 <a id="removescene"></a> 
-* ###static void removeScene()
+###static void removeScene()
 Remove scene, removes the current scene from the scene manager.
 
 <a id="futureplans"></a>
