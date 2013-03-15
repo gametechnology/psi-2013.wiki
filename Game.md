@@ -32,7 +32,7 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 
 ##How To Use This Class {{A0B}}
 
-###Function<a id="function"></a>
+<a id="function"></a>###Function
 This class manages all the scenes and has connection with the Irrlicht engine.
 
 ###How to{{A2B}}
