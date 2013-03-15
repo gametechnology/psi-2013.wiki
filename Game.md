@@ -9,20 +9,18 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  4. [Responsibilities](#responsibilities)
 
 
-**Variables{{VB3}}**
- 1. Var1{{VB4}}
- 2. Var2{{VB5}}
- 3. Var3{{VB6}}
+**Variables**
+ 1. Var1
+ 2. Var2
+ 3. Var3
 
 
-**Methods{{MV0}}**
- 1. calculateLoc(){{MV1}} 
-    1.LocVar1{{MV2}}
-    2.LocVar2{{MV3}}
- 2. someOtherThing(){{MV4}}
-    1. LocVar3{{MV5}}
+**Methods**
+ 1. calculateLoc()
+ 2. someOtherThing()
 
-**Future plans{{FP0}}**
+
+**Future plans**
 
 
 
@@ -58,17 +56,17 @@ The Game engine is resposible for running the main loop and managing the scenes.
  
 ##Variables{{VB3}}
 ### public
-###static Device* device{{VB4}}
+###static Device* device
 Stores an Irrlicht Device.
 
-###static Driver* driver{{VB5}}
+###static Driver* driver
 Stores an Irrlicht Driver. This is needed for loading models. 
 
-###static Message* messages{{VB6}}
+###static Message* messages
 This variable contains all messages that can be used within the game.
 
 ### protected
-###static Device* device{{VB4}}
+###static forward_list* <scenes*>
 
 ##Methods{{MV0}}
 ### public
