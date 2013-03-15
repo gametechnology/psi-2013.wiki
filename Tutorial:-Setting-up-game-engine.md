@@ -1,3 +1,4 @@
+## Create the engine
 This tutorial covers how to use the game engine for the project Stella Incognita.
 
 We start of by including the engine header file for the game engine.
@@ -35,9 +36,28 @@ public:
 
 	Entity* testModel;
 };
-
 #endif
 ```
+
+## Create an entity
+The test entity we have declared in the header file needs an actual model and a camera to be able to show something the engine. Creating the entity always happens in the init function later on, but never in the scene constructor. The following init function creates a new entity:
+```
+void TestScene::init()
+{
+	// Create model entity
+	Player* player = new Player(this);
+	addComponent(player);
+	player->handleMessage(DAMAGE, new int(1));
+
+	// Create camera entity
+	Entity* camera = new Entity(this);
+	camera->node =  sceneManager->addCameraSceneNode(0, vector3df(0,4,-40), vector3df(0,4,0));
+	camera->position = vector3df(0,4,-40);
+	addComponent(camera);
+}
+```
+
+##Summary of the main function
 Our main function now looks like this:
 ```
 #include "Game.h"
