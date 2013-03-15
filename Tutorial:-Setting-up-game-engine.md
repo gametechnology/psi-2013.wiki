@@ -1,3 +1,6 @@
+## Irrlicht.dll
+We must ensure that we have the irrlicht.dll in our system32 folder.
+
 ## Create the engine
 This tutorial covers how to use the game engine for the project Stella Incognita.
 
