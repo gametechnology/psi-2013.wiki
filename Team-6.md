@@ -33,7 +33,7 @@ Sprint 4:
 
 [[PSI6NormanVrugt]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI6BasRoding]]
 
 [[PSI1ReggieSchildmeijer]]
 
