@@ -1,10 +1,6 @@
 This class is the Game Engine that we use to encapsulate the Irrlicht engine. In order to have a main loop there always has to be an instance of this class.
 
 
-
-
-
-
 ##Index
 **How To Use This Class {{A0B}}**
  1. [Function](#function)
