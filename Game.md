@@ -33,6 +33,11 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 
 
 ##How To Use This Class {{A0B}}
+
+###Function{{A1B}}
+This class manages all the scenes and has connection with the Irrlicht engine.
+
+###How to{{A2B}}
 // Include library
 
 In order to run the engine, we have to create one and also add a scene to it.
@@ -47,12 +52,6 @@ Game::addScene(new TestScene());
 // Start the main loop
 Game::run();
 ```
-
-###Function{{A1B}}
-This class manages all the scenes and has connection with the Irrlicht engine.
-
-###How to{{A2B}}
-How to use this class? Do you create a new object of this class?
 
 ###Risks{{A3B}}
  
@@ -81,3 +80,4 @@ public
 
 
 ###Future plans{{FP0}}
+The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
