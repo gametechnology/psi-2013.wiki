@@ -59,7 +59,7 @@ We tracked down if our own engine implementation had any memory leaks. As it tur
 The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
 
 ##Variables
-### public
+### _public_
 <a id="device"></a> 
 ###static IrrlichtDevice* device
 Stores an Irrlicht Device.
@@ -72,13 +72,13 @@ Stores an Irrlicht Driver. This is needed for loading models.
 ###static Message* messages
 This variable contains all messages that can be used within the game.
 
-### protected
+### _protected_
 <a id="scenes"></a> 
 ###static forward_list* \<scenes*\> scenes
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
 ##Methods
-#### public
+#### _public_
 <a id="run"></a> 
 ###void run() 
 This function starts the main loop.
