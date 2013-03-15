@@ -81,23 +81,23 @@ Contains all the scenes. It is a forward list because we want to iterate through
 ### public
 <a id="run"></a> 
 * ###void run() 
-* This function starts the main loop.
+This function starts the main loop.
 
-* <a id="getcurrentscene"></a> 
+<a id="getcurrentscene"></a> 
 * ###static Scene* getCurrentScene()
-* Retrieves the latest scene that has been added.
+Retrieves the latest scene that has been added.
 
-* <a id="getscenemanager"></a> 
+<a id="getscenemanager"></a> 
 * ###static ISceneManager* getSceneManager()
-* Gets the scene manager from the current scene.  
+Gets the scene manager from the current scene.  
 
-* <a id="addscene"></a> 
-* ###static void addScene(Scene* defaultScene) 
-* Adds a new scene to the forward list. 
+<a id="addscene"></a> 
+###static void addScene(Scene* defaultScene) 
+Adds a new scene to the forward list. 
 
-* <a id="removescene"></a> 
+<a id="removescene"></a> 
 * ###static void removeScene()
-* Remove scene, removes the current scene from the scene manager.
+Remove scene, removes the current scene from the scene manager.
 
 <a id="futureplans"></a>
 ###Future plans
