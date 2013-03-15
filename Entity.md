@@ -26,7 +26,6 @@ An entity is an object in the game world that has the base functionalities for m
 **Methods**
  1. [init](#init)
  2. [update](#update)
- 3. [handleMessage](#handlemessage)
 
 
 **[Future plans](#futureplans)**
@@ -98,7 +97,7 @@ Sets an entities angular velocity.
 ###Vector3D* \<float\> angularAccelaration
 Sets an entities angular accelaration.
 
-<a id="anchorPoint"></a> 
+<a id="anchorpoint"></a> 
 ###Vector3D* \<float\> anchorPoint
 Sets an entities angular anchor point. An anchor point is used to create a rotation point for an object. When an entity starts rotating, it will be around this point.
 
