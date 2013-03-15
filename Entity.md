@@ -57,6 +57,10 @@ Forgetting to pass a parent to the Component.
 ###Responsibilities
 Component is one of the core features of the engine. Parenting and inheriting have to be set up properly for it to function.
 
+<a id="futureplans"></a>
+###Future plans
+The entity class will be extended with usefull functions. At the moment you can create an Entity and specify a path for a model. What we (Team2) want to add is a cleaner API to create specific nodes.
+
 ##Variables
 ### _public_
 <a id="node"></a> 
@@ -113,9 +117,3 @@ Updates the Component.
 <a id="draw"></a> 
 ###virtual void draw() 
 Draws the Entity.
-
-
-<a id="futureplans"></a>
-
-##Future plans
-The entity class will be extended with usefull functions. At the moment you can create an Entity and specify a path for a model. What we (Team2) want to add is a cleaner API to create specific nodes.
