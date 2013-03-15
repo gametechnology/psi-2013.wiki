@@ -24,10 +24,6 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 **Future plans{{FP0}}**
 
 
-##How to use this class
-
-###Functions
-
 
 ##How To Use This Class {{A0B}}
 
@@ -50,8 +46,10 @@ Game::run();
 ```
 
 ###Risks{{A3B}}
- 
+We tracked down if our own engine implementation had any memory leaks. As it turned out, the Irrlicht engine itself contains memory leaks. There are still memory leaks left which we haven't been able to track down.
+
 ###Responsibilities{{A4B}}
+The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
  
 ##Variables{{VB3}}
 public
@@ -64,15 +62,20 @@ public
 
 ##Methods{{MV0}}
  
-###calculateLoc(){{MV1}} 
-    
-####LocVar1{{MV2}}
-    
-####LocVar2{{MV3}}
-
-###someOtherThing(){{MV4}}
-
-####LocVar3{{MV5}}
+###Game(){{MV1}} 
+Constructor
+###~Game(){{MV1}} 
+Destructor
+###void run(){{MV1}} 
+This function starts the main loop.
+###static Scene* getCurrentScene(){{MV1}} 
+Retrieves the latest scene that has been added.
+###static ISceneManager* getSceneManager(){{MV1}} 
+Gets the scene manager from the current scene.  
+###static void addScene(Scene* defaultScene){{MV1}} 
+Adds a new scene to the forward list. 
+###static void removeScene(){{MV1}} 
+Remove scene, removes the current scene from the scene manager.
 
 
 ###Future plans{{FP0}}
