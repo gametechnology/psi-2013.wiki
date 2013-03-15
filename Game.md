@@ -9,14 +9,14 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  4. [Responsibilities](#responsibilities)
 
 
-**[Variables](#variables)**
+**Variables**
  1. [device](#device)
  2. [driver](#driver)
  3. [messages](#messages)
  4. [scenes](#scenes)
 
 
-**[Methods](#methods)**
+**Methods**
  1. [run](#run)
  2. [getCurrentScene](#getcurrentscene)
  3. [getSceneManager](#getscenemanager)
@@ -28,7 +28,7 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 
 
 
-##How To Use This Class {{A0B}}
+##How To Use This Class
 
 <a id="function"></a>
 ###Function
@@ -58,7 +58,6 @@ We tracked down if our own engine implementation had any memory leaks. As it tur
 ###Responsibilities
 The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
 
-<a id="variables"></a> 
 ##Variables
 ### public
 <a id="device"></a> 
@@ -78,7 +77,6 @@ This variable contains all messages that can be used within the game.
 ###static forward_list* \<scenes*\> scenes
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
-<a id="methods"></a> 
 ##Methods
 ### public
 <a id="run"></a> 
