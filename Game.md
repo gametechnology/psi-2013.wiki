@@ -1,7 +1,7 @@
 This class is the Game Engine that we use to encapsulate the Irrlicht engine. In order to have a main loop there always has to be an instance of this class.
 
-* "Future plans":#future_plans
-...
+[Future](#future)
+
 
 
 
@@ -96,4 +96,4 @@ Remove scene, removes the current scene from the scene manager.
 
 ###Future
 The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
-h3. <a name="future_plans"></a>When compiling gems...
+<a id="future">Future</a>
