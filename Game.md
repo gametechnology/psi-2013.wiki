@@ -24,7 +24,7 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  5. [removeScene](#removescene)
 
 
-**Future plans**
+**[Future plans](#futureplans)**
 
 
 
@@ -99,6 +99,6 @@ Adds a new scene to the forward list.
 ###static void removeScene()
 Remove scene, removes the current scene from the scene manager.
 
-<a id="future plans"></a>
+<a id="futureplans"></a>
 ###Future plans
 The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
