@@ -90,6 +90,6 @@ Adds a new scene to the forward list.
 Remove scene, removes the current scene from the scene manager.
 
 
-<a href="#future">###Future</a>
+###Future
 The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
 
