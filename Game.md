@@ -72,32 +72,32 @@ Stores an Irrlicht Driver. This is needed for loading models.
 ###static Message* messages
 This variable contains all messages that can be used within the game.
 
-### protected;
-:<a id="scenes"></a> 
+### protected
+<a id="scenes"></a> 
 ###static forward_list* \<scenes*\> scenes
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
 ##Methods
 ### public
 <a id="run"></a> 
-###void run() 
-This function starts the main loop.
+* ###void run() 
+* This function starts the main loop.
 
-<a id="getcurrentscene"></a> 
-###static Scene* getCurrentScene()
-Retrieves the latest scene that has been added.
+* <a id="getcurrentscene"></a> 
+* ###static Scene* getCurrentScene()
+* Retrieves the latest scene that has been added.
 
-<a id="getscenemanager"></a> 
-###static ISceneManager* getSceneManager()
-Gets the scene manager from the current scene.  
+* <a id="getscenemanager"></a> 
+* ###static ISceneManager* getSceneManager()
+* Gets the scene manager from the current scene.  
 
-<a id="addscene"></a> 
-###static void addScene(Scene* defaultScene) 
-Adds a new scene to the forward list. 
+* <a id="addscene"></a> 
+* ###static void addScene(Scene* defaultScene) 
+* Adds a new scene to the forward list. 
 
-<a id="removescene"></a> 
-###static void removeScene()
-Remove scene, removes the current scene from the scene manager.
+* <a id="removescene"></a> 
+* ###static void removeScene()
+* Remove scene, removes the current scene from the scene manager.
 
 <a id="futureplans"></a>
 ###Future plans
