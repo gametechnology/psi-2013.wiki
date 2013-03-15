@@ -52,28 +52,39 @@ We tracked down if our own engine implementation had any memory leaks. As it tur
 The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
  
 ##Variables{{VB3}}
-public
+### public
 ###static Device* device{{VB4}}
+Stores an Irrlicht Device.
 
 ###static Driver* driver{{VB5}}
+Stores an Irrlicht Driver. This is needed for loading models. 
 
 ###static Message* messages{{VB6}}
+This variable contains all messages that can be used within the game.
 
+### protected
+###static Device* device{{VB4}}
 
 ##Methods{{MV0}}
- 
+### public
 ###Game(){{MV1}} 
 Constructor
+
 ###~Game(){{MV1}} 
 Destructor
+
 ###void run(){{MV1}} 
 This function starts the main loop.
+
 ###static Scene* getCurrentScene(){{MV1}} 
 Retrieves the latest scene that has been added.
+
 ###static ISceneManager* getSceneManager(){{MV1}} 
 Gets the scene manager from the current scene.  
+
 ###static void addScene(Scene* defaultScene){{MV1}} 
 Adds a new scene to the forward list. 
+
 ###static void removeScene(){{MV1}} 
 Remove scene, removes the current scene from the scene manager.
 
