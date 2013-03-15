@@ -7,6 +7,7 @@ An entity is an object in the game world that has the base functionalities for m
  2. [How to](#howto)
  3. [Risks](#risks)
  4. [Responsibilities](#responsibilities)
+ 5. [Future plans](#futureplans)
 
 
 **Variables**
@@ -27,8 +28,6 @@ An entity is an object in the game world that has the base functionalities for m
  1. [init](#init)
  2. [update](#update)
 
-
-**[Future plans](#futureplans)**
 
 
 
