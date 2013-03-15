@@ -21,7 +21,7 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  2. [getCurrentScene](#getcurrentscene)
  3. [getSceneManager](#getscenemanager)
  4. [addScene](#addscene)
- 5. [removeScene(#removescene)]
+ 5. [removeScene](#removescene)
 
 
 **Future plans**
