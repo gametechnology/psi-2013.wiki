@@ -9,16 +9,19 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  4. [Responsibilities](#responsibilities)
 
 
-**Variables**
- 1. [Device](#device)
- 2. [Driver](#driver)
- 3. [Messages](#messages)
- 4. [Scenes](#scenes)
+**[Variables](#variables)**
+ 1. [device](#device)
+ 2. [driver](#driver)
+ 3. [messages](#messages)
+ 4. [scenes](#scenes)
 
 
-**Methods**
- 1. calculateLoc()
- 2. someOtherThing()
+**[Methods](#methods)**
+ 1. [run](#run)
+ 2. [getCurrentScene](#getcurrentscene)
+ 3. [getSceneManager](#getscenemanager)
+ 4. [addScene](#addscene)
+ 5. [removeScene(#removescene)]
 
 
 **Future plans**
@@ -59,11 +62,11 @@ The Game engine is resposible for running the main loop and managing the scenes.
 ##Variables
 ### public
 <a id="device"></a> 
-###static Device* device
+###static IrrlichtDevice* device
 Stores an Irrlicht Device.
 
 <a id="driver"></a> 
-###static Driver* driver
+###static IrrlichtDriver* driver
 Stores an Irrlicht Driver. This is needed for loading models. 
 
 <a id="messages"></a> 
@@ -75,29 +78,29 @@ This variable contains all messages that can be used within the game.
 ###static forward_list* \<scenes*\> scenes
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
-##Methods{{MV0}}
+<a id="methods"></a> 
+##Methods
 ### public
-###Game(){{MV1}} 
-Constructor
-
-###~Game(){{MV1}} 
-Destructor
-
-###void run(){{MV1}} 
+<a id="run"></a> 
+###void run() 
 This function starts the main loop.
 
-###static Scene* getCurrentScene(){{MV1}} 
+<a id="getcurrentscene"></a> 
+###static Scene* getCurrentScene()
 Retrieves the latest scene that has been added.
 
-###static ISceneManager* getSceneManager(){{MV1}} 
+<a id="getscenemanager"></a> 
+###static ISceneManager* getSceneManager()
 Gets the scene manager from the current scene.  
 
-###static void addScene(Scene* defaultScene){{MV1}} 
+<a id="addscene"></a> 
+###static void addScene(Scene* defaultScene) 
 Adds a new scene to the forward list. 
 
-###static void removeScene(){{MV1}} 
+<a id="removescene"></a> 
+###static void removeScene()
 Remove scene, removes the current scene from the scene manager.
 
-
-###Future
+<a id="future plans"></a>
+###Future plans
 The engine core design will not be changed. That means, scene managing, components, composites and entities. It is possible that the command API will be extended with usefull functions to create specific entities. For instance a CreateCamera Function.
