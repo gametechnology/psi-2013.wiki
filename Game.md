@@ -10,9 +10,10 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 
 
 **Variables**
- 1. Var1
- 2. Var2
- 3. Var3
+ 1. [Device](#device)
+ 2. [Driver](#driver)
+ 3. [Messages](#messages)
+ 4. [Scenes](#scenes)
 
 
 **Methods**
@@ -53,20 +54,26 @@ We tracked down if our own engine implementation had any memory leaks. As it tur
 <a id="responsibilities"></a>
 ###Responsibilities
 The Game engine is resposible for running the main loop and managing the scenes. Team 1, is the only team that is allowed to edit the Game engine. 
- 
-##Variables{{VB3}}
+
+<a id="variables"></a> 
+##Variables
 ### public
+<a id="device"></a> 
 ###static Device* device
 Stores an Irrlicht Device.
 
+<a id="driver"></a> 
 ###static Driver* driver
 Stores an Irrlicht Driver. This is needed for loading models. 
 
+<a id="messages"></a> 
 ###static Message* messages
 This variable contains all messages that can be used within the game.
 
 ### protected
-###static forward_list* <scenes*>
+<a id="scenes"></a> 
+###static forward_list* \<scenes*\> scenes
+Contains all the scenes. It is a forward list because we want to iterate through it.
 
 ##Methods{{MV0}}
 ### public
