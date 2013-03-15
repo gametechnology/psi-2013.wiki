@@ -72,8 +72,8 @@ Stores an Irrlicht Driver. This is needed for loading models.
 ###static Message* messages
 This variable contains all messages that can be used within the game.
 
-### protected
-<a id="scenes"></a> 
+### protected;
+:<a id="scenes"></a> 
 ###static forward_list* \<scenes*\> scenes
 Contains all the scenes. It is a forward list because we want to iterate through it.
 
