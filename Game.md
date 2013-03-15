@@ -7,6 +7,7 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  2. [How to](#howto)
  3. [Risks](#risks)
  4. [Responsibilities](#responsibilities)
+ 5. [Future plans](#futureplans)
 
 
 **Variables**
@@ -22,9 +23,6 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
  3. [getSceneManager](#getscenemanager)
  4. [addScene](#addscene)
  5. [removeScene](#removescene)
-
-
-**[Future plans](#futureplans)**
 
 
 
