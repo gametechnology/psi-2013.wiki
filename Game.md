@@ -4,14 +4,15 @@ This class is the Game Engine that we use to encapsulate the Irrlicht engine. In
 // Include library
 In order to run the engine, we have to create one and also add a scene to 
 
-`// Create engine
-Game game = Game();
+``// Create engine
+	Game game = Game();
 
-// Create test scene
-Game::addScene(new TestScene());
+	// Create test scene
+	Game::addScene(new TestScene());
 	
-// Start the main loop
-Game::run();`
+	// Start the main loop
+	Game::run();
+
 
 
 ## Risks
