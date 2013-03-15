@@ -41,6 +41,9 @@ Forgetting to pass a parent to the Component.
 ###Responsibilities
 Component is one of the core features of the engine. Parenting and inheriting have to be set up properly for it to function.
 
+###Future plans
+...No...Oh wait...no....no... 0_0
+
 ##Variables
 ### _protected_
 <a id="parent"></a> 
@@ -64,6 +67,3 @@ Handles all messages. An integer can be used to specify the message. The data is
 
 
 <a id="futureplans"></a>
-
-##Future plans
-...No...Oh wait...no....no... 0_0
