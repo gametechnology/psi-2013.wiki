@@ -41,6 +41,8 @@ Forgetting to pass a parent to the Component.
 ###Responsibilities
 Component is one of the core features of the engine. Parenting and inheriting have to be set up properly for it to function.
 
+
+<a id="futureplans"></a>
 ###Future plans
 ...No...Oh wait...no....no... 0_0
 
@@ -64,6 +66,3 @@ Updates the Component.
 <a id="handlemessage"></a> 
 ###virtual void handleMessage(unsigned int message, void* data) 
 Handles all messages. An integer can be used to specify the message. The data is used is often an entity.
-
-
-<a id="futureplans"></a>
