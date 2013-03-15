@@ -1,5 +1,12 @@
 This page is the main page where the Engine is being desribed.
 
+## Component Based design
+The engine is build with a component based architecture. This means that every object in a scene (whether you can see it or not) is a component.
+
 ## Classes
-[Game]
-[Entity]
+* [Game](https://github.com/gametechnology/psi-2013/wiki/Game)
+* [Component](https://github.com/gametechnology/psi-2013/wiki/Component)
+* [Composite](https://github.com/gametechnology/psi-2013/wiki/Composite)
+* [Entity](https://github.com/gametechnology/psi-2013/wiki/Entity)
+* [Scene](https://github.com/gametechnology/psi-2013/wiki/Scene)
+
