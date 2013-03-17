@@ -11,6 +11,7 @@ The main purpose of the game engine is to handle the space world, where our game
 The game engine will have a close relationship with the server. The server will handle packages from the client by connecting to the game engine. 
 
 Consider the following interaction Diagram for starting a new game.
+
 [Interaction Diagram](https://docs.google.com/file/d/0B28TrGD0bOpTU1B2cHVsOHhFOGs/edit?usp=sharing)
 
 A player starts a game and by doing so, starts the local “Game Engine”
