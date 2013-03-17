@@ -11,7 +11,7 @@ In the research of the basic architecture for the PSI project, the following two
 In a client-server architecture all the players, or clients, are connected to a the server. The server is responsible for the major things, managing state and broadcasting this information to the individual clients. Maintaining a single view of the world, and is therefore able to keep everything consistent.
 As a result, the server becomes a key bottleneck for both connection speed and computations. The server handles input from all players and connects to the game code to react to player commands. And also has to send and receive multiple independent streams of data, which means that its network connection is similarly pushed.
 
-// image
+![Network Diagram](https://docs.google.com/file/d/0B28TrGD0bOpTVTBQYjNJaC1FcEE/edit?usp=sharing)
 
 **No Physical Server**
 
@@ -49,7 +49,7 @@ A package is nothing more then a small piece of data having a fixed size. A pack
 
 The image below shows a package that was sniffed using Wireshark when I try to open the website Tweakers.net. 
 
-//image
+![Package Example](https://docs.google.com/file/d/0B28TrGD0bOpTR2lsMzVsdU5XR2M/edit?usp=sharing)
 
 A package can be constructed in code by using a small buffer of a couple of bytes. The buffer will then be filled by data. The data can be extracted by extracting the byte data from a string for example. The buffer can then be send using code for sending a packet. Buffers can have any size - I think - but a size of 64/128/256 etcetera are most commonly used.
 
