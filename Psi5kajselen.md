@@ -4,7 +4,7 @@ Name: Kaj Selen
 
 Email: kaj.selen@hva.nl
 
-Phone Number: 0641339271
+Phone Number: 
 
 ***
 
