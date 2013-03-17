@@ -4,7 +4,7 @@ Send by the client, received by the server
 				
 |_. Packet name |_. Reliable |_. Info |_. Data |_. Wait on server or client predict |
 | CLIENT_JOIN | Yes | Try to join the server. | string - playerName | Wait |
-| CLIENT_QUIT | Yes |  Disconnect from the server  | ... | Wait |
+| CLIENT_QUIT | Yes |  Disconnect from the server  |  | Wait |
 | CLIENT_JOIN_TEAM | Yes  | Join a team  | bool - teamId (0 = blue, 1 = red) | Wait |
 | CLIENT_LEAVE_TEAM | Yes | Leave a team  | | Wait |
 | CLIENT_LEAVE_STATION | Yes | Leave the current station in the ship and go to roaming mode | | Client predict |
