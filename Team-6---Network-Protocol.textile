@@ -14,7 +14,9 @@ bool - backwardsTrusters
 bool - steerLeft
 bool - steerRight
 bool - speedUp
-bool - speedDown"  | Client predict |
+bool - speedDown  
+bool - rollLeft
+bool - rollRight | Client predict |
 | CLIENT_FIRE_WEAPON | Yes | When client is in the weapon station, send his keystrokes | Vector2 - mousePosition | Client predict |
 | CLIENT_DEFENSE_MODIFIER | Yes | When client is in defense station, send changes on the slider between shields and repair | uint8 - defenseModifier (0 = all power to shields, 255 = all power to repair) | Client predict|
 |CLIENT_SHIELD_ADDPOINT | Yes | When client is in defense station, he can add shield points onto stations |	uint8 - StationType (StationType is an enum) | Client predict |
@@ -42,21 +44,7 @@ SectorList - custom Sectors class, containing all info on sectors and their conn
 TeamsList - custom Teams class, containing all info on teams and which playerId's are in them |
 |SERVER_PLAYERLIST |Yes |Gives all the information about all players. Being send whenever a new client connects or leaves | PlayerList - custom players class, containing all player info|
 |SERVER_TEAMLIST | Yes |Gives all the information about all teams. Being send whenever a client joins or leaves a team | TeamList - custom Teams class, containing all info on teams and which playerId's are in them|
-|SERVER_PLAYER_ENTER_STATION | Yes | Gets send whenever a player enters a new station (only if the player is in the same team as the receiving client) | uint8 - StationType (is an enum)
-uint8 - playerId |
-|SERVER_PLAYER_LEAVES_STATION | Yes |Gets send whenever a player leaves a station (only if the player is in the same team as the receiving client) | uint8 - StationType (is an enum)
-uint8 - playerId |
-|SERVER_SECTORLIST |Yes |Send a list of all the sectors in the game |SectorList - custom Sectors class, containing all info on sectors and their connections|
-|SERVER_SHIP_STATUS | No |Send the status of the statuses of all the stations. (0 = no health, 255 = max health)	| uint8 - Helm station health
-uint8 - Defense station health
-uint8 - Weapon station health
-uint8 - Engine station health
-uint8 - Navigation station health |
-|SERVER_SHIP_POWER  | No |Send the amount of energy send to each station. (0 = no power, 255 = max power) | uint8 - Helm station power
-uint8 - Defense station power
-uint8 - Weapon station power
-uint8 - Navigation station power |
-|SERVER_SHIP_TRAVEL |Yes |When a ship uses a hyperdrive, all clients on that specific ship get this packet	|uint8 - sectorId|
-|SERVER_SHIP_FIRE |Yes |When a ship fires his weapon, each ship in the same sector receives this packet (including the ship who fired the shot)	| Vector3 - position
-Vector3 - direction (length of the vector is speed of the shot) |
-|SERVER_ENEMYLIST |No | A list of all the relevant enemies/asteroids to that specific client | EnemyList (custom class contain all enemy ships, asteroids, etc)|
+|SERVER_GAMESTATE | No | This packet contains all important information about the current game state (only information relevant to the client). It will get send every 100 ms or so. | StationList - custom class, containing health, power and which player occupies it
+BulletList - custom class, containing a list of all the bullets/lasers in the current sector of the client
+EnemyList - custom class, containing a list of all the enemy ships, asteroids and AI
+ |
