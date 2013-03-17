@@ -22,6 +22,6 @@ GitHUB account name: SilvanDomino
 
 ***
 
-Skills: C#, Java, XNA
+Skills: C#, Java, XNA. I know some 3D modeling and animating. 
 
-Description: I am a third / forth year Game Technology student. My hobbies and interests include all kinds of nerd, geek, sports, and hipster stuff. Comics, music, art, NBA, NFL, politics. You name it, I have a at least a vague interest in it. But no manga/anime stuff. That was just a phase.
+Description: I am a third / forth year Game Technology student. My hobbies and interests include all kinds of nerd, geek, sports, and hipster stuff. Comics, music, art, cooking, NBA, NFL, politics. You name it, I have a at least a vague interest in it. But no manga/anime stuff. That was just a phase.
