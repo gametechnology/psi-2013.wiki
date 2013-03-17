@@ -2,7 +2,7 @@
 
 Name: Silvan Herrema
 
-Email: sil489@hotmail.com
+Email: sil489@hotmail.com / silvan.herrema@hva.nl
 
 Phone Number: 0617548124
 
