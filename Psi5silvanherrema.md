@@ -8,7 +8,7 @@ Phone Number: 0617548124
 
 ***
 
-Picture: ![Silvan Herrema](http://www.google.nl/picture.png)
+Picture: ![asd](http://i.imgur.com/tJaGiAh.jpg)
 
 Age: 23
 
@@ -16,13 +16,12 @@ Gender: Manly
 
 ***
 
-Kunagi account name:
+Kunagi account name: PSI5SilvanHerrema
 
 GitHUB account name: SilvanDomino
 
 ***
 
-Skills:
+Skills: C#, Java, XNA
 
-Description:
-
+Description: I am a third / forth year Game Technology student. My hobbies and interests include all kinds of nerd, geek, sports, and hipster stuff. Comics, music, art, NBA, NFL, politics. You name it, I have a at least a vague interest in it. But no manga/anime stuff. That was just a phase.
