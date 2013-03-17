@@ -35,6 +35,6 @@ Sprint 4:
 
 [[PSI6BasRoding]]
 
-[[PSI1ReggieSchildmeijer]]
+[PSI6ReneBulsing]
 
 ***
