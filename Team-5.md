@@ -22,7 +22,7 @@ Sprint 4:
 
 //Change the names and remove this
 
-[[PSI5DiegoArize]] 
+[[PSI5diegoarizeSM]] 
 
 [[PSI5SilvanHerrema]]
 
