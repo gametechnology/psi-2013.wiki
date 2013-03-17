@@ -48,3 +48,49 @@ TeamsList - custom Teams class, containing all info on teams and which playerId'
 BulletList - custom class, containing a list of all the bullets/lasers in the current sector of the client
 EnemyList - custom class, containing a list of all the enemy ships, asteroids and AI
  |
+
+h3. Custom classes
+
+Some packets contains custom classes which should make it easy to get a list of things like players, bullets and enemies. Content of these custom classes is defined below.
+
+Because of the variable length of these packets, we need to specify the length of the list. This is printed in *bold*. The data written in _italic_ is the actual data of an item in the list.
+
+|_. Class |_. Info |_. Data |
+| PlayerList | List containing all the player information | *uint8 - amount of players*
+_string - player name_
+_uint8 - player id_ |
+| TeamList | List containing all the team information | *uint8 - amount of players in team red*
+_uint8 - player id_ 
+*uint8 - amount of players in team blue*
+_uint8 - player id_ |
+| SectorList | List containing all the sectors and their connections | *uint8 - amount of sectors*
+_uint8 - sector id_
+_uint8 - sector type_
+_Vector2 - sector position in the map_
+_string - connected sectors (by id), split by ; (example: 5;7;12;16)_ |
+| StationList | List containing info on stations | uint8 - (Helm) player id of the occupier (255 is empty)
+uint8 - (Helm) station health (0 = dead, 255 = full health)
+uint8 - (Helm) station power (0 = no power, 255 = full power)
+uint8 - (Weapon) player id of the occupier (255 is empty)
+uint8 - (Weapon) station health (0 = dead, 255 = full health)
+uint8 - (Weapon) station power (0 = no power, 255 = full power)
+uint8 - (Defense) player id of the occupier (255 is empty)
+uint8 - (Defense) station health (0 = dead, 255 = full health)
+uint8 - (Defense) station power (0 = no power, 255 = full power)
+uint8 - (Engine) player id of the occupier (255 is empty)
+uint8 - (Engine) station health (0 = dead, 255 = full health)
+uint8 - (Engine) station power (0 = no power, 255 = full power)
+uint8 - (Navigation) player id of the occupier (255 is empty)
+uint8 - (Navigation) station health (0 = dead, 255 = full health)
+uint8 - (Navigation) station power (0 = no power, 255 = full power) |
+| BulletList | List of all the bullets/lasers in the current sector | *uint8 - amount of bullets*
+_uint16 - bullet id_
+_uint8 - bullet type_
+_Vector3 - position_
+_Vector3 - velocity_ |
+| EnemyList | List of all enemies/AI/asteroids | *uint8 - amount of enemies*
+_uint8 - enemy id_
+_uint8 - enemy type_
+_Vector3 - position_
+_Vector3 - velocity_
+_Vector3 - orientation_ |
