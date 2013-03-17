@@ -17,6 +17,8 @@ NET Implementation in engine
 
 [Net Research Documentation](https://github.com/gametechnology/psi-2013/wiki/NET-Research-Documentation-Team-6)
 
+[NET Design Protocol](https://github.com/gametechnology/psi-2013/wiki/Network-Protocol---Team-6)
+
 [NET Integration in Engine Documentation](https://github.com/gametechnology/psi-2013/wiki/NET-Integration-in-Game-Engine-Team-6)
 
 Sprint 2:
