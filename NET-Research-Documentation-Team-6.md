@@ -49,7 +49,7 @@ A package is nothing more then a small piece of data having a fixed size. A pack
 
 The image below shows a package that was sniffed using Wireshark when I try to open the website Tweakers.net. 
 
-![Package Example](https://docs.google.com/file/d/0B28TrGD0bOpTR2lsMzVsdU5XR2M/edit?usp=sharing)
+[Packet Example](https://docs.google.com/file/d/0B28TrGD0bOpTR2lsMzVsdU5XR2M/edit?usp=sharing)
 
 A package can be constructed in code by using a small buffer of a couple of bytes. The buffer will then be filled by data. The data can be extracted by extracting the byte data from a string for example. The buffer can then be send using code for sending a packet. Buffers can have any size - I think - but a size of 64/128/256 etcetera are most commonly used.
 
