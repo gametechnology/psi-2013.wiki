@@ -11,7 +11,7 @@ In the research of the basic architecture for the PSI project, the following two
 In a client-server architecture all the players, or clients, are connected to a the server. The server is responsible for the major things, managing state and broadcasting this information to the individual clients. Maintaining a single view of the world, and is therefore able to keep everything consistent.
 As a result, the server becomes a key bottleneck for both connection speed and computations. The server handles input from all players and connects to the game code to react to player commands. And also has to send and receive multiple independent streams of data, which means that its network connection is similarly pushed.
 
-![Network Diagram](https://docs.google.com/file/d/0B28TrGD0bOpTVTBQYjNJaC1FcEE/edit?usp=sharing)
+[Network Diagram](https://docs.google.com/file/d/0B28TrGD0bOpTVTBQYjNJaC1FcEE/edit?usp=sharing)
 
 **No Physical Server**
 
