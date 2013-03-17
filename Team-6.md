@@ -15,6 +15,8 @@ NET Design Protocol
 NET Integration in engine
 NET Implementation in engine
 
+[Net Research Documentation](https://github.com/gametechnology/psi-2013/wiki/NET-Research-Documentation-Team-6)
+
 Sprint 2:
 
 Sprint 3:
