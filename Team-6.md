@@ -35,6 +35,6 @@ Sprint 4:
 
 [[PSI6BasRoding]]
 
-[PSI6ReneBulsing]
+[PSI6ReneBulsing](https://github.com/gametechnology/psi-2013/wiki/PSI6ReneBulsing)
 
 ***
