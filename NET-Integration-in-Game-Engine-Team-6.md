@@ -42,11 +42,11 @@ The second step is to work with the client side. Using our proof of concept as t
 Definition of done: When a player starts a game, he will receive a success/failed message from the server.
 
 ### 3. Server side code
-When we have a succesfull connection with the server, we want the server to react to the connection of a client. 
+When we have a successful connection with the server, we want the server to react to the connection of a client. 
 Definition of done: Return message from the server. 
 
 ### 4. Extend client
-When we have a succesfull connection with the server, we want to make the client react by switching to a “receiving instructions” state. We will send packages to the server and make the server send instructions to our client Game Engine.
+When we have a successful connection with the server, we want to make the client react by switching to a “receiving instructions” state. We will send packages to the server and make the server send instructions to our client Game Engine.
 Definition of done: Based on success/fail message from the server, the client will switch state and be ready to receive instructions. Set up a simple test by making the server send a package to the client after connection is successful. 
 
 ### 5. Extend server
