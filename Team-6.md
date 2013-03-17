@@ -24,9 +24,6 @@ Sprint 4:
 ***
 
 ## Members
-
-//Change the names and remove this
-
 [[PSI6NikolajMattrupSM]] 
 
 [[PSI6MerlijnBlekemolen]]
