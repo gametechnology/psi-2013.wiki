@@ -14,6 +14,6 @@ Kunagi account name: PSI3RoySpringer
 
 GitHUB account name: RoySpringer
 
-Skills: I'm good in structured programming. I know 
+Skills: I'm good in programming. I know a few different programming languages like java, actionscript, c# and c++. But I'm still new with c++. 
 
 Description: 
