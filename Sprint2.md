@@ -1,3 +1,3 @@
 Info about sprint 2.
 
-![image](http://s21.postimage.org/y7tgbxrti/2013_03_18_17_53_43.jpg)
+[!image](http://s21.postimage.org/y7tgbxrti/2013_03_18_17_53_43.jpg)
