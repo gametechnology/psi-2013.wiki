@@ -99,15 +99,13 @@ Cons:
 
 Sources
 ! 
-http://books.google.nl/books?id=A9Z69ql3HrsC&pg=PA83&lpg=PA83&dq=pros+cons+%22peer+to+p
-eer%22&source=bl&ots=lcja_iSL6S&sig=ShNxPkRwfIlYxhSBjSomP2o4iXo&hl=nl&sa=X&ei=QdQxUeTP
-N8TF0QW22YBA&ved=0CHQQ6AEwCA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22
-&f=false
+http://books.google.nl/books?id=A9Z69ql3HrsC&pg=PA83&lpg=PA83&dq=pros+cons+%22peer+to+peer%22&source=bl&ots=lcja_iSL6S&sig=ShNxPkRwfIlYxhSBjSomP2o4iXo&hl=nl&sa=X&ei=QdQxUeTPN8TF0QW22YBA&ved=0CHQQ6AEwCA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22&f=false
+
 http://www.buzzle.com/articles/peer-to-peer-vs-client-server-networks.html
+
 ! http://books.google.nl/books?id=piVKVIXcjUC&pg=PA25&lpg=PA25&dq=pros+cons+%22peer+to+peer%22+networking&source=bl&ots=f
-DwM8VwoF&sig=vkJhaXb9s9lY1aCasUV9zS3uYf0&hl=nl&sa=X&ei=GNUxUdyEEOzZ0QXG1oCADg&ved=
-0CFMQ6AEwBA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22%20networking&f=fals
-e
+DwM8VwoF&sig=vkJhaXb9s9lY1aCasUV9zS3uYf0&hl=nl&sa=X&ei=GNUxUdyEEOzZ0QXG1oCADg&ved=0CFMQ6AEwBA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22%20networking&f=false
+
 http://www.exforsys.com/tutorials/programming-concepts/pros-and-cons-of-client-servercomputing.html
 
 http://www.ehow.com/list_6468992_client-server-architecture-advantages-disadvantages.html
