@@ -51,6 +51,79 @@ What is needed: A game that can communicate with the game server and matchmaking
 Estimated extra time: 2 times longer than LAN P2P 
 
 Sources:
+
 http://msdn.microsoft.com/en-us/library/windows/desktop/bb153250%28v=vs.85%29.aspx
+
 http://msdn.microsoft.com/en-us/library/windows/desktop/bb153244%28v=vs.85%29.aspx
+
 http://gafferongames.com/networking-for-game-programmers/what-every-programmer-needs-to-know-about-game-networking/
+
+
+### Peer to peer connection vs. Client-server connection
+Pros / cons peer to peer
+Pros:
+- As a peer joins the network, it adds resources to the existing network, adding more 
+members to the system, increases the capacity or resources of the system itself. The 
+throughput of the network increases. Such networks also scale better, as increase in 
+members increases efficiency
+- Very robust as there is no single point of failure. If one peer fails, just that connection 
+is lost, the network will go on functioning
+- Since the machines are independent of each other, operation and set up is easier and 
+cheaper than client-server model machines
+- Fast server not needed
+- Low bandwidth usage
+- Usually no external software needed
+Cons: 
+- Limited maximum of players
+- No central point of connection (no set way to connect to a game)
+- Session can dissolve
+- No backup of data
+- Hard to locate specific files due to no central spot for recources
+- Network might be password-dependent
+- P2P networks have high bandwidth consumption rates, due to multiple request and 
+responses taking place at the same time from different peers
+- Lack of security, no checking of authentication takes place. So anyone can send and 
+receive data from anybody
+Pros / cons serverbased networks
+Pros:
+- Increased Performance
+- Pretty easy to maintain
+- Not dependant on passwords / only one
+- central control of the network
+- recourses and files are easy to back up
+- fast access to files
+- easy to expand
+Cons:
+- Costs more than the P2P network
+- Needs an administrator
+
+Sources
+! 
+http://books.google.nl/books?id=A9Z69ql3HrsC&pg=PA83&lpg=PA83&dq=pros+cons+%22peer+to+p
+eer%22&source=bl&ots=lcja_iSL6S&sig=ShNxPkRwfIlYxhSBjSomP2o4iXo&hl=nl&sa=X&ei=QdQxUeTP
+N8TF0QW22YBA&ved=0CHQQ6AEwCA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22
+&f=false
+http://www.buzzle.com/articles/peer-to-peer-vs-client-server-networks.html
+! http://books.google.nl/books?id=piVKVIXcjUC&pg=PA25&lpg=PA25&dq=pros+cons+%22peer+to+peer%22+networking&source=bl&ots=f
+DwM8VwoF&sig=vkJhaXb9s9lY1aCasUV9zS3uYf0&hl=nl&sa=X&ei=GNUxUdyEEOzZ0QXG1oCADg&ved=
+0CFMQ6AEwBA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22%20networking&f=fals
+e
+http://www.exforsys.com/tutorials/programming-concepts/pros-and-cons-of-client-servercomputing.html
+
+http://www.ehow.com/list_6468992_client-server-architecture-advantages-disadvantages.html
+
+http://www.ianswer4u.com/2011/05/client-server-network-advantages-and.html#axzz2MNVu20YT
+
+http://www.sensible-computer-help.com/computer-network.html
+
+http://viola.usc.edu/Research/alex_SPIEitcom03.pdfhttp://trac.bookofhook.com/bookofhook/trac.cgi/wiki/IntroductionToMultiplayerGameProgramming
+
+http://www.zurich.ibm.com/pdf/sys/adv_messaging/game_MTAP.pdf
+
+http://gafferongames.com/networking-for-game-programmers/what-every-programmer-needs-toknow-about-game-networking/
+
+! http://projekter.aau.dk/projekter/files/32179639/Report.pdf
+
+http://svn.tribler.org/abc/branches/leo/dataset/preferences/johan/johan-01.pdf
+
+! http://ntnu.diva-portal.org/smash/get/diva2:347749/FULLTEXT01
