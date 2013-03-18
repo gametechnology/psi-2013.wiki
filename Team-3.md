@@ -22,7 +22,7 @@ Sprint 4:
 
 //Change the names and remove this
 
-[[https://github.com/gametechnology/psi-2013/wiki/PSI3DannyvdMastSM]] 
+[[PSI3DannyvdMastSM]] 
 
 [[PSI1ReggieSchildmeijer]]
 
