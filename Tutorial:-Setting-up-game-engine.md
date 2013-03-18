@@ -23,7 +23,7 @@ Game::addScene(new TutorialScene());
 
 Just after loading the game.h we add the following line:
 ```
-#include "TutotialScene.h";
+#include "TutorialScene.h";
 ```
 
 ## Create a scene
@@ -32,14 +32,14 @@ TutorialScene is a class that does not exist yet, so lets make it. Create a new 
 #include "Scene.h"
 #include "Entity.h"
 
-#ifndef TutotialScene
-#define TutotialScene
+#ifndef TutorialScene
+#define TutorialScene
 
-class TutotialScene: public Scene
+class TutorialScene: public Scene
 {
 public:
-	TutotialScene(void);
-	~TutotialScene(void);
+	TutorialScene(void);
+	~TutorialScene(void);
 	void init();
 
 	Entity* testModel;
