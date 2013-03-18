@@ -7,7 +7,7 @@ Email: stijn.groothuis@hva.nl
 Phone Number: 06-52733054
 
 ***
-
+![Stijn](https://nl.gravatar.com/userimage/23153133/212178c1c399a024f11809d9a35fca58.jpeg)
 
 
 Age: 20 
