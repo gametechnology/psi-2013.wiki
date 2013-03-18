@@ -98,7 +98,7 @@ Cons:
 - Needs an administrator
 
 Sources
-! 
+ 
 http://books.google.nl/books?id=A9Z69ql3HrsC&pg=PA83&lpg=PA83&dq=pros+cons+%22peer+to+peer%22&source=bl&ots=lcja_iSL6S&sig=ShNxPkRwfIlYxhSBjSomP2o4iXo&hl=nl&sa=X&ei=QdQxUeTPN8TF0QW22YBA&ved=0CHQQ6AEwCA#v=onepage&q=pros%20cons%20%22peer%20to%20peer%22&f=false
 
 http://www.buzzle.com/articles/peer-to-peer-vs-client-server-networks.html
@@ -124,3 +124,61 @@ http://gafferongames.com/networking-for-game-programmers/what-every-programmer-n
 http://svn.tribler.org/abc/branches/leo/dataset/preferences/johan/johan-01.pdf
 
 ! http://ntnu.diva-portal.org/smash/get/diva2:347749/FULLTEXT01
+
+
+### Gaming Networking Protocols
+
+OpenTTD
+All main communication goes via TCP. Everything you build in OpenTTD, or change, is handled internally via a so called DoCommand. Instead of sending diffs of the memory every 10 ms or something to make clients and servers sync, they make use of this DoCommand.
+This protocol can also do LAN – Detection, OpenTTD has a function, which can detect LAN-servers. This is done via UDP. At the moment that you select LAN-mode on the server, the server also starts an UDP-listener.
+Joining
+When a client joins, it first fetches some data from the server (game-info). Then it verifies itself, gives his name and, if needed, passwords. Then it asks for a copy of the current map.
+This protocol is very well described in its wikipage, the packet lists are well structured. Nevertheless I belive that for our approach this protocol does not fit well, however we can reuse some ideas, as well as, the joining.
+
+Quake 3 network protocol 
+This protocol uses a simple way to query a server. It sends a connectionless (UDP) packet with 4 OOB header bytes (0xff) and the text string getstatus.
+All game packets are connectionless (UDP), but there is still a handshaking process which must occur before you are allowed to join the server.
+
+The client sends a challenge request (sometimes you need to send multiple requests before the server will respond).
+
++------------+----------------+
+| Header     | Content        |
++------------+----------------+
+| 0xffffffff | getchallenge   |
++------------+----------------+
+If the server is able to accept more connections it will reply with.
+
++------------+------------------------+
+| Header     | Content                |
++------------+------------------------+
+| 0xffffffff | challengeResponse <ID> |
++------------+------------------------+
+Once the client has the <ID> it can send a connect request. However, the CS is huffman compressed in protocol 68 and is NOT clear text as indicated below. Protocol 43 uses the plain text version.
+
++------------+----------------+
+| Header     | Content        |
++------------+----------------+
+| 0xffffffff | connect "<CS>" |
++------------+----------------+
+
+<CS> represents a connection string containing the player details, e.g.
+\cg_predictItems\1\sex\male\handicap\100\color\3\snaps\40\rate\10000\model\doom/red\name\UnnamaedPlayer\protocol\68\qport\<PORT>\challenge\<ID>
+<PORT> represents the local port used to send this packet.
+
+This protocol seems very reliable, considering that it is from a well-known game. It is well structured, using the Huffman compression method to compress the player details.
+
+RakNet
+RakNet is a cross-platform C++ and C# game networking engine. It is designed to be a high performance, easy to integrate, and complete solution for games and other applications.
+I belive that we could reuse some code of this framework or even learn how they do some procedures, such as the Remote Procedure Calls.
+http://www.jenkinssoftware.com/features.html
+
+OGP (OpenGameProtocol)
+The Open Game Protocol (OGP) was developed and designed to provide specific real-time information about games running at any given server.
+Most effort was made to meet all the needs of a flexible game protocol which is supposed to support every kind of game. Basically this could be achieved because for an analyzer of the obtained information it is not necessarry to have knowledge about a single game.
+
+OGP is characterized by a simple and therefore high reliable design requiring only a minimum of ressources. To meet also economical objectives OGP uses individual constructed queries in binary format to obtain only the desired information. In this way it is possible to request all information provided by a server (e.g. player information, server details) with just one packet.
+Especially in the always growing online-game market traffic and performance more and more becomes a serious problem. Higher speed is another positive side effect of small dynamic requests and answers.
+To provide the highest possible flexibility the design of OGP allows quickly updates/adaptions towards new conditions while providing full backwards compatibility.
+
+For many administrators distributed denial of service (DDoS) attacks belongs to one of the most dangerous troubles in the current online businesses. Of course this is also handled by OGP to avoid additional exploits in the server environment.
+OGP is a datagram based protocol and can be used e.g. over IPv4/UDP or IPv6/UDP. That’s why I think that this protocol can be reused by us, we can download the SDK from the site http://www.open-game-protocol.org/download.php
