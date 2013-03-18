@@ -24,7 +24,7 @@ Sprint 4:
 
 [[PSI3DannyvdMastSM]] 
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI3StijnGroothuis]]
 
 [[PSI3RoySpringer]]
 
