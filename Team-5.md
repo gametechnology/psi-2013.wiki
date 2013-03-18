@@ -28,7 +28,7 @@ Sprint 4:
 
 [[PSI5RichardTurenhout]]
 
-[[PSI5StevenVanDerVecht]]
+[[PSI5StevenVanDerVegt]]
 
 [[PSI5KajSelen]]
 
