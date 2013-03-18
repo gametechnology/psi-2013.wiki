@@ -210,3 +210,10 @@ There’s the main update thread, Thread A. Thread A constantly sends updates to
 The secondary thread, Thread B, handles events such as start game, end game, shooting objects. The secondary thread’s packages will all be checked for arrival, by putting all sent packages in an array, and removing them when it’s confirmed the package has arrived. After a while the client resends an array containing the package ID’s of the sent but not confirmed packages. The server checks that array versus an array of received packages.
 
 ![protocol 2](https://www.dropbox.com/s/ut7z1hi0rqkep5t/Network%20Design%20Document_html_m124a1209.jpg)
+
+
+The remaining packages which are confirmed to have never arrived at the client will be resent again.
+The initial Thread B packages contain not only ID numbers, but also timestamps. These timestamps are used to measure the latency (lag).
+
+
+Class Diagram: ![classDiagram](https://www.dropbox.com/s/ntbhtn755fbq405/Class%20Diagram.png)
