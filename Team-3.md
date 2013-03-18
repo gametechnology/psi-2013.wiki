@@ -1,14 +1,15 @@
 # Team 3
 
-Team name:
+Team name: Tactical Retreat!
 
-Member count:
+Member count: 5
 
 
 ***
 
 ## Tasks
 Sprint 1: 
+Helm Prototype team 1
 
 Sprint 2:
 
@@ -20,8 +21,6 @@ Sprint 4:
 
 ## Members
 
-//Change the names and remove this
-
 [[PSI3DannyvdMastSM]] 
 
 [[PSI3StijnGroothuis]]
@@ -30,6 +29,6 @@ Sprint 4:
 
 [[PSI3PolyNikolaou]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI3TedoSijses]]
 
 ***
