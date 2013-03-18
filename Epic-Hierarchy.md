@@ -1,3 +1,5 @@
+This task is mainly intend for Team 1 (Infrastructure)
+
 # How to update the epic hierarchy in the gamelab.
 
 ## Step 1:
