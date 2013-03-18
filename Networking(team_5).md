@@ -26,4 +26,31 @@ I couldn’t find any good tutorials on ACE and most pages where urging me to bu
 3. SFML
 When searching on google for networking libraries C++ this sfml won’t pop up. But I think it is one of the best libraries for networking because it is fairly low level, the code is easy to read, there are good tutorials about sfml and there is good support for sfml. I also read a lot of positive reviews about sfml.
 
+### How much time will it take to also support internet as well as local connection
+LAN P2P
+On a local area network the game will not run on a dedicated server, but will run on one computer, the host. One player can create a LAN game and other players can find this game and join it. This is an easy way to create an multiplayer game that can be played over a network. There is no dedicated server needed and there is no matchmaking server needed. 
 
+* When someone creates a LAN game, he will become the host and the game should become visible to other players
+* Other players can see the LAN games and join them
+
+Gameplay is handled by having each user's game client communicate directly with the other users' clients. For instance, when one user moves, the game client must send three update messages, one to each of the other users' computers.
+
+What is needed: A game that can communicate with other game clients.
+
+INTERNET P2P
+When going from LAN to internet, the above solution does not work anymore. It’s not possible to scan the whole internet to search for available games. So what is needed is at least a matchmaking server. When someone creates a game, info should be send to the matchmaking server, telling it that there is a game available. Other players can then see available games on the matchmaking server and join the games. In this situation the creator of the game still serves as a host and the gameplay is handled the same way as in the above solution (LAN P2P). Extra time will be needed to setup a matchmaking server and additional time to make it work with the game clients.
+What is needed: A game that can communicate with other game clients and matchmaking server. The matchmaking server shows which games are available and connects game clients to each other to create a peer-to-peer network.
+
+Estimated extra time: 1.5 times longer than LAN P2P 
+
+
+INTERNET CLIENT/SERVER
+The client/server model needs the same things as the above INTERNET P2P solution, except that it also needs a game server. The game server will host the game instead of the player’s computer. It acts as a messaging hub, this means that each computer will send messages only to the server, instead of all the other player computers. It can also do game logistics so that the server processes and maintains the game. The individual game clients receive the information from the server. The game server can run on the same server as the matchmaking server.
+This way requires extra time to setup a matchmaking server, game server and additional time to make it work with the game clients.
+What is needed: A game that can communicate with the game server and matchmaking server. The game server hosts the games and handles some game logistics and maintains the game. The matchmaking server shows which games are available and connects game clients to the game on the game server.
+Estimated extra time: 2 times longer than LAN P2P 
+
+Sources:
+http://msdn.microsoft.com/en-us/library/windows/desktop/bb153250%28v=vs.85%29.aspx
+http://msdn.microsoft.com/en-us/library/windows/desktop/bb153244%28v=vs.85%29.aspx
+http://gafferongames.com/networking-for-game-programmers/what-every-programmer-needs-to-know-about-game-networking/
