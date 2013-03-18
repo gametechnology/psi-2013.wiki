@@ -6,8 +6,6 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [[GIT Documentation]]
 
-[[Epic Hierarchy]]
-
 [[Project Organisation]]
 
 [Game Engine](https://github.com/gametechnology/psi-2013/wiki/Game-Engine)
@@ -22,3 +20,6 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 [[Class Description Template]]
 
 [[Person Description Template]]
+
+
+[[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
