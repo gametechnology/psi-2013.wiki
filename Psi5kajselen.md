@@ -21,7 +21,7 @@ Kunagi account name: PSI5KajSelen
 GitHUB account name: KajSelen
 ***
 
-Skills: C#, MySQL
+Skills: C#, MySQL, basic C++
 
 Description: 
 
