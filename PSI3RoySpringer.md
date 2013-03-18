@@ -1,10 +1,10 @@
-Name: Roy Springer
+Name: Roy Springer <img src="http://royspringer.nl/img/Roy%20painted.jpg" width="20%" height="20%" alt="Image three">
 
 Email: roy.springer@hva.nl
 
 Phone Number: 0681787371
 
-<img src="http://royspringer.nl/img/Roy%20painted.jpg" width="20%" height="20%" alt="Image three">
+
 
 Age: 21
 
