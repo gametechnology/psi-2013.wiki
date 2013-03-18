@@ -204,4 +204,9 @@ OGP is a datagram based protocol and can be used e.g. over IPv4/UDP or IPv6/UDP.
 While playing the game, there are several network threads working in the background. These thread are responsible for communicating the ‘frame’ to ‘frame’ updates. The quotes are there because unlike a frame, which is a new one 60 times a second, these network updates are sent 30 times a second maximum. To achieve oversight, we decided to have three separate threads running at the same time, all having a different purpose.
 
 
-![Protocol Diagram] (https://www.dropbox.com/s/1ikyifb6kj6cx8l/Network%20Design%20Document_html_m3f20f081.jpg)
+![Protocol Diagram](https://www.dropbox.com/s/1ikyifb6kj6cx8l/Network%20Design%20Document_html_m3f20f081.jpg)
+
+There’s the main update thread, Thread A. Thread A constantly sends updates to the server containing variables such as positions, directions, power at the stations, and other variables that need to be updated every often. The server receives the packages, reads them, and sends them out to all other clients. When a package arrives out of order or doesn’t arrive at all, it will be ignored in favor of the latest one. The server sends every latest update package it gets to all clients. We considered having the server collect all the latest updates and send out the collections to all clients. That would reduce the amount of packages sent. However, that would force the server to wait until all packages are collected before he sends out an update to the clients.
+The secondary thread, Thread B, handles events such as start game, end game, shooting objects. The secondary thread’s packages will all be checked for arrival, by putting all sent packages in an array, and removing them when it’s confirmed the package has arrived. After a while the client resends an array containing the package ID’s of the sent but not confirmed packages. The server checks that array versus an array of received packages.
+
+![protocol 2](https://www.dropbox.com/s/ut7z1hi0rqkep5t/Network%20Design%20Document_html_m124a1209.jpg)
