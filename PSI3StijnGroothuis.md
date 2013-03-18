@@ -8,7 +8,7 @@ Phone Number: 06-52733054
 
 ***
 
-![Reggie](https://fbcdn-profile-a.akamaihd.net/hprofile-ak-snc7/c170.50.621.621/s148x148/386036_103363559778121_1937691592_n.jpg)
+
 
 Age: 20 
 
