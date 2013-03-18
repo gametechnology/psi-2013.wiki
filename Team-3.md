@@ -28,7 +28,7 @@ Sprint 4:
 
 [[PSI3RoySpringer]]
 
-[[PSI1ReggieSchildmeijer]]
+[[PSI3PolyNikolaou]]
 
 [[PSI1ReggieSchildmeijer]]
 
