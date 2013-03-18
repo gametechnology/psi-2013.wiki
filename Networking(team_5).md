@@ -142,24 +142,39 @@ All game packets are connectionless (UDP), but there is still a handshaking proc
 The client sends a challenge request (sometimes you need to send multiple requests before the server will respond).
 
 +------------+----------------+
+
 | Header     | Content        |
+
 +------------+----------------+
+
 | 0xffffffff | getchallenge   |
+
 +------------+----------------+
+
 If the server is able to accept more connections it will reply with.
 
 +------------+------------------------+
+
 | Header     | Content                |
+
 +------------+------------------------+
+
 | 0xffffffff | challengeResponse <ID> |
+
 +------------+------------------------+
+
 Once the client has the <ID> it can send a connect request. However, the CS is huffman compressed in protocol 68 and is NOT clear text as indicated below. Protocol 43 uses the plain text version.
 
 +------------+----------------+
+
 | Header     | Content        |
+
 +------------+----------------+
+
 | 0xffffffff | connect "<CS>" |
+
 +------------+----------------+
+
 
 <CS> represents a connection string containing the player details, e.g.
 \cg_predictItems\1\sex\male\handicap\100\color\3\snaps\40\rate\10000\model\doom/red\name\UnnamaedPlayer\protocol\68\qport\<PORT>\challenge\<ID>
