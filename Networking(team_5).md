@@ -204,4 +204,4 @@ OGP is a datagram based protocol and can be used e.g. over IPv4/UDP or IPv6/UDP.
 While playing the game, there are several network threads working in the background. These thread are responsible for communicating the ‘frame’ to ‘frame’ updates. The quotes are there because unlike a frame, which is a new one 60 times a second, these network updates are sent 30 times a second maximum. To achieve oversight, we decided to have three separate threads running at the same time, all having a different purpose.
 
 
-
+![Protocol Diagram] (https://www.dropbox.com/s/1ikyifb6kj6cx8l/Network%20Design%20Document_html_m3f20f081.jpg)
