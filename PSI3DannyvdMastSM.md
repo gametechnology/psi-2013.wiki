@@ -6,7 +6,7 @@ Phone Number: 0031 (0)6-22313582
 
 ***
 
-Picture: ![Name here](http://www.google.nl/picture.png)
+Picture: ![Foto Danny](http://dev.vdmastnet.nl/shittos/foto.png)
 
 Age: 24
 
