@@ -20,6 +20,6 @@ GitHUB account name: RoySpringer
 
 ***
 
-Skills: I'm good in programming. I know a few different programming languages like java, php, actionscript, c# and c++. But I'm still new with c++. 
+Skills: I'm good in programming especially structured programming. I know a few different programming languages like java, php, actionscript, c# and c++. But I'm still new with c++. I'm good in designing with photoshop. I've more than 5 years experience with photoshop. 
 
-Description: 
+Description: I program in my spare time. I also game in my spare time.
