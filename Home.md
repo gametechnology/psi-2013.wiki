@@ -6,6 +6,8 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [Networking](https://github.com/gametechnology/psi-2013/wiki/Networking)
 
+[Class Descriptions](https://github.com/gametechnology/psi-2013/wiki/_new?wiki[name]=Class%20Descriptions)
+
 ## Sprints
 
 [[Sprint1]]
