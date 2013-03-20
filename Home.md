@@ -1,6 +1,6 @@
 An index for all pages. For a full list of pages, select "Pages" at the top of your screen.
 
-- if you are not sure where to place your documentation please see this [Index Description](https://github.com/gametechnology/psi-2013/wiki/_new?wiki[name]=Index%20Description)
+- if you are not sure where to place your documentation please see this [Index Description](https://github.com/gametechnology/psi-2013/wiki/Index-Description)
 
 ## Documentation
 
@@ -8,7 +8,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [Networking](https://github.com/gametechnology/psi-2013/wiki/Networking)
 
-[Class Descriptions](https://github.com/gametechnology/psi-2013/wiki/_new?wiki[name]=Class%20Descriptions)
+[Class Descriptions](https://github.com/gametechnology/psi-2013/wiki/Class-Descriptions)
 
 ## Sprints
 
@@ -35,4 +35,3 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 [[Class Description Template]]
 
 [[Person Description Template]]
-
