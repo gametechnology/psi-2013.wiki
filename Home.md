@@ -2,13 +2,9 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 ## Documentation
 
-[Code Conventions] (http://geosoft.no/development/cppstyle.html)
-
-[[GIT Documentation]]
-
-[[Project Organisation]]
-
 [Game Engine](https://github.com/gametechnology/psi-2013/wiki/Game-Engine)
+
+[Networking](https://github.com/gametechnology/psi-2013/wiki/Networking)
 
 ## Sprints
 
@@ -20,6 +16,15 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [[All Teams | Teams]]
 
+## Tutorials / How To
+
+[Code Conventions] (http://geosoft.no/development/cppstyle.html)
+
+[[GIT Documentation]]
+
+[[Project Organisation]]
+
+[[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
 
 ## Templates
 
@@ -27,5 +32,3 @@ An overview of all the pages we have. For a full list of pages, select "Pages" a
 
 [[Person Description Template]]
 
-
-[[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
