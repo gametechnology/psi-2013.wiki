@@ -1,4 +1,7 @@
 #Setting up a Visual Studio 2010 project. 
+This is a tutorial on how to set up a project in Visual Studio 2010 and make it compatible with the folder structure of the master branch of the PSI project.
+Note: This document will be revised during the 2nd sprint - if you have any additions or there are things that aren't clear, please contact team 6!
+
 ##CREATING THE SOLUTION. 
  
 To keep the locations of all solution and project files clear, we will store them in the ‘build’ folder with their corresponding sub-folder. Choose ‘Visual C++ -> Empty Project’ for making a project and be sure to have the box with “Create directory for solution” unchecked. Make up a name for your project and click ‘OK’. 
