@@ -27,7 +27,7 @@ All the source files from your project will be saved in the corresponding folder
 ##C++ AND LINKER OPTIONS OF THE PROJECT. 
 All the include files for your project will be stores in the ‘include’ folder, the library files are stored in the ‘lib’ folder, the executable of your code will be stored and compiled in the ‘bin’ folder and all the debug files are stored inside their corresponding folders in the ‘temp’ folder. The ExampleProject only uses the Irricht engine for illustration and instead of writing down lots of text down here for every option, I will just show screenshots of all the changes in the options. Note: all the paths are relative to the vcxproj files. 
 
-[Screenshot 4](https://docs.google.com/file/d/0B3Jwg7s7fix-Q21FV2ZIR09lcDA/edit?usp=sharing)
+[Screenshot 4](https://docs.google.com/file/d/0B3Jwg7s7fix-WUZEXy14dVFpZmc/edit?usp=sharing)
   
 [Screenshot 5](https://docs.google.com/file/d/0B3Jwg7s7fix-VjYzSmxiMTd4ZDA/edit?usp=sharing)
   
