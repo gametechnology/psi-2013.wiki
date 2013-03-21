@@ -85,7 +85,7 @@ Sets an entities velocity.
 
 <a id="accelaration"></a> 
 ###Vector3D* \<float\> accelaration
-Sets an entities accelaration.
+Sets an entities accelaration. In Euler angles.
 
 <a id="orientation"></a> 
 ###Vector3D* \<float\> orientation
