@@ -6,7 +6,7 @@ To keep the locations of all solution and project files clear, we will store the
 If you will use only one project in your solution then skip the following and skip to step 3. 
 The solution will have a project attached to it with the same name as your Solution. I would advise you to delete the project by right clicking on it and select ‘remove’. Go into the ‘build’ folder and delete the vcxproj files. 
  
-[https://docs.google.com/file/d/0B3Jwg7s7fix-YmtxN0RQTjNzRjg/edit?usp=sharing](Screenshot 1)
+[Screenshot 1](https://docs.google.com/file/d/0B3Jwg7s7fix-YmtxN0RQTjNzRjg/edit?usp=sharing)
  
 ##ADDING A NEW PROJECT TO YOUR SOLUTION. 
 
