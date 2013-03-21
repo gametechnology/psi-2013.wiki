@@ -51,7 +51,7 @@ When we have a successful connection with the server, we want to make the client
 Definition of done: Based on success/fail message from the server, the client will switch state and be ready to receive instructions. Set up a simple test by making the server send a package to the client after connection is successful. 
 
 ### 5. Extend server
-Instead of sending a test package back to the client, when a game is started, we want to send meningfull data. When a player starts a game (connects to the server) the server will start the simulation and return this data to the client.
+Instead of sending a test package back to the client, when a game is started, we want to send meaningful data. When a player starts a game (connects to the server) the server will start the simulation and return this data to the client.
 Definition of done: The server will send data to the client on how simulate the test scene.
 
 ### 6. Client side code
