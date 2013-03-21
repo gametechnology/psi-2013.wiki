@@ -1,4 +1,4 @@
-This page is the main page where the Engine is being desribed.
+This page is the main page where the Engine is being described.
 
 ## Component Based design
 The engine is build with a component based architecture. This means that every object in a scene (whether you can see it or not) is a component.
