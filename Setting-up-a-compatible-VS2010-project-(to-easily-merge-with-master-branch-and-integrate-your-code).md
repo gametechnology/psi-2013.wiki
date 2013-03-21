@@ -1,5 +1,7 @@
 #Setting up a Visual Studio 2010 project. 
-This is a tutorial on how to set up a project in Visual Studio 2010 and make it compatible with the folder structure of the master branch of the PSI project.
+This is a tutorial on how to set up a project in Visual Studio 2010 and make it compatible with the folder structure of the master branch of the PSI project. It is a prerequisite that you clone the master branch!
+
+
 Note: This document will be revised during the 2nd sprint - if you have any additions or there are things that aren't clear, please contact team 6!
 
 ##CREATING THE SOLUTION. 
