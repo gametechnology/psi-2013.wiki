@@ -30,6 +30,8 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
 
+[[Tutorial: Creating a compatible Visual Studio 2010 project]]
+
 ## Templates
 
 [[Class Description Template]]
