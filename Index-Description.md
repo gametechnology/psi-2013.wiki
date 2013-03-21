@@ -1,5 +1,7 @@
 # Index Description
-The purpose of this document is to be used as a reference on where to include your documentation on the wiki. It will include a short description of each headline of the main page. 
+The purpose of this document is to be used as a reference on where to include your documentation on the wiki. It will include a short description of each headline of the main page.
+
+Note: if you have a lot of documentation on one page you can index your page also. For an example see the [game class](https://github.com/gametechnology/psi-2013/wiki/Game#wiki-function)
 
 ## Documentation
 All documentation related to sprint backlog items, that are not templates or tutorials, go here. If your documentation fits in one of the subcategories of documentation, then it's possible that they should be included there instead. e.g. Network documentation should be included on the Networking page.
