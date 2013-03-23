@@ -26,7 +26,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[GIT Documentation]]
 
-[[Project Organisation]]
+[[Folder structure]]
 
 [[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
 
