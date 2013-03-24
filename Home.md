@@ -30,7 +30,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
 
-[Setting up a compatible Visual Studio 2010 project (Folder Structure)](https://github.com/gametechnology/psi-2013/wiki/Setting-up-a-compatible-VS2010-project-(Folder-Structure))
+[Setting up a compatible Visual Studio 2010 project - Folder Structure](https://github.com/gametechnology/psi-2013/wiki/Setting-up-a-compatible-VS2010-project-(Folder-Structure))
 
 ## Templates
 
