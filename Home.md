@@ -30,7 +30,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[How To Update the Epic Hierarchy in the GameLab | Epic Hierarchy]]
 
-[VS2010 Project Setup](https://github.com/gametechnology/psi-2013/wiki/VS2010-Project-Set-Up))
+[VS2010 Project Setup](https://github.com/gametechnology/psi-2013/wiki/VS2010-Project-Set-Up)
 
 ## Templates
 
