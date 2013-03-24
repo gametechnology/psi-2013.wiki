@@ -28,17 +28,24 @@ Example: The enemy fires with lasers at the player ship._<br />
 
 
 **_Special attributes for the active enemies_** _These attributes only apply to active enemies with an AI._**<br /><br />
-**DPS(Damage Per Second)** _Based on the damage and the possible firerate, you can calculate the DPS._<br />
-**Line of Sight (Short/Average/Long):** _What is the line of sight of the enemy? For example: Short._<br />
-**Strengths:** _Does the enemy have extra protection against something? For example: strong against rockets._<br />
-**Weaknesses:** _Is the enemy extra vulnerable to specific weapons? For example: weak against rockets._<br />
+**DPS(Damage Per Second)** _Based on the damage and the possible firerate, you can calculate the DPS.<br />
+Example: 9_<br />
+**Line of Sight (Short/Average/Long):** _What is the line of sight of the enemy?<br />
+Example: Short._<br />
+**Strengths:** _Does the enemy have extra protection against something?<br />
+Example: strong against rockets._<br />
+**Weaknesses:** _Is the enemy extra vulnerable to specific weapons?<br />
+Example: weak against rockets._<br />
 **Swarming/Flocking:** _Can the enemy be part of a swarm of a flock, or both?<br />
 Example:<br />
 Swarming: Yes<br />
 Flocking: No_<br />
 **Wormhole Enabled:**
-_Can the enemy get in other space galaxies through wormholes? For example:<br />
-Wormhole Enabled: No_<br />
+_Can the enemy get in other space galaxies through wormholes?<br />
+Example: No_<br />
 
 **_Special attributes for the passive enemies_** _These attributes only apply to passive enemy objects._**<br /><br />
-**Gravitational Force:**
+**Gravitational Force:** _Does the enemy object have a gravitational force? And if so, how great is the force? <br />
+Example: Yes, but almost none_ <br />
+**Solar System** _Is the enemy object part of a greater system? And if so, what kind?<br />
+Example: Asteroid Belt_
