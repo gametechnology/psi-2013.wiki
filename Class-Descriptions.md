@@ -1,7 +1,8 @@
 # Class Descriptions
 To list class descriptions
 
-##  Camera
-[Camera](https://github.com/gametechnology/psi-2013/wiki/Camera)
+[[Camera]]
 
-[cameraMover](https://github.com/gametechnology/psi-2013/wiki/CameraMover)
+[[cameraMover]]
+
+[[Stations | Station Description]]
