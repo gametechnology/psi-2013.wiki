@@ -1,4 +1,4 @@
-This wiki page describes the code design of the station classes and those that _might_ interact with them.
+This wiki page describes the code design of the station classes and those that _might_ interact with them. # means they variable should be networked, - means private / protected and + means public.
 
 # Classes
 Classes that are influenced by these designs are the following:
@@ -13,27 +13,29 @@ Classes that are influenced by these designs are the following:
 * HelmStation
 * WeaponStation
 
-# Game
+
+
+## Game
 The game class stores an array of teams.
 
 _Currently there is a total of two teams._
 
 `Team[] teams(2);`
 
-# Team
+## Team
 The team class stores an array of ships appointed to that team.
 
 _A minimal of one ship is required for a team._
 
 `Ships[] ships(1+);`
 
-# Player
+## Player
 
 The player class stores the player name.
 
 `-string name`
 
-# Ship
+## Ship
 
 The ship class stores the players and the five stations. It will handle the main purposes such as being hit and serve as a main hub for the stations to collect information needed.
 
@@ -55,17 +57,25 @@ _This function will call the damage function on the defence station._
 
 `+Hit(int damage){};`
 
-# Station
+## Station
 Station is an abstract class that lays down the basis each station requires.
 
 _It has a reference back to the ship, this is so the individual stations can easily request information from the other stations._
 
-`Ship ship;`
+`-Ship ship;`
 
 _StationType is an enum that makes it easy to refer to which station is meant._
 
-`enum StationType{Power, Defence, Weapon, Helm, Navigation }`
+`-enum StationType{Power, Defence, Weapon, Helm, Navigation }`
 
 _The type of the current station._
 
-`StationType type`
+`-StationType type`
+
+`-Player player#`
+
+`-float PlayerOnStationTime#`
+
+`-float StunTimeLeft#`
+
+`+Station(Ship ship)'
