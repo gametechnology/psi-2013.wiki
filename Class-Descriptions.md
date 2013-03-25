@@ -3,6 +3,6 @@ To list class descriptions
 
 [[Camera]]
 
-[[cameraMover]]
+[[CameraMover]]
 
 [[Stations | Station Description]]
