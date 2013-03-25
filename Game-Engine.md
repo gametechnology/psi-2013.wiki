@@ -10,6 +10,9 @@ But entities can not only contain components, but scince each entity is a compon
 <br/>
 ![Engine UML diagram](http://aggror.com/images/school/CBE%20UML.png)
 
+##Making chages to the engine
+Any changes to the engine needs to be made in the engine solution. Both the Debug and the Release version of the engine should be build.
+
 ## Tutorial
 * [Setting up the game engine](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Setting-up-game-engine)
 
