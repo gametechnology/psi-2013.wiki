@@ -1,7 +1,9 @@
 This page is the main page where the Engine is being described.
 
 ## Component Based design
-The engine is build with a component based architecture. This means that every object in a scene (whether you can see it or not) is a component.
+The engine is build with a component based architecture. This design was chosen to provide flexibility. The basic flow of the engine is as follows:
+
+The game class contains the game loop and manages scenes, which can be things like levels and menus. Each scene can contain multiple entities which are drawable objects with a position in the game world. Entities can in turn contain components, for example: a mover component handeling the entity's movement by user input. But entities can not only contain components, but scince each entity is a component, entities can contain other entities as well. 
 
 ![Engine UML diagram](http://aggror.com/images/school/CBE%20UML.png)
 
