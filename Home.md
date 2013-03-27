@@ -37,3 +37,5 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 [[Class Description Template]]
 
 [[Person Description Template]]
+
+[[Enemy Template]]
