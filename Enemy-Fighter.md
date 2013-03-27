@@ -1,5 +1,5 @@
-**Enemy Drone Page**
-_The Enemy Drone is the 'kamikaze-enemy'_
+**Enemy Fighter Page**
+_The Enemy Fighter shoots at the player from a distance and is the more organized AI_
 
 **_Global specifications of the enemy class_**<br />
 
