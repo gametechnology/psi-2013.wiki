@@ -2,15 +2,15 @@
 
 Team name:
 
-Member count:
+Member count: 5
 
 
 ***
 
 ## Tasks
-Sprint 1: 
+Sprint 1: Helm station
 
-Sprint 2:
+Sprint 2: 
 
 Sprint 3:
 
