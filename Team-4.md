@@ -20,8 +20,6 @@ Sprint 4:
 
 ## Members
 
-//Change the names and remove this
-
 [[PSI4JohanTerinkSM]] 
 
 [[PSI4ElisaPijn]]
