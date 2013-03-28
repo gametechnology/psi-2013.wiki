@@ -23,5 +23,62 @@ The cpp file should include the above headers as well as the header to your stat
 For the above example this would be:
 `this->_stationType = stationType :: New;`
 
-# Defence and Power station
-As a last remark you should keep in mind to update the defence and power station for each station added. Both stations hold a dictionary in which they connect their values to the stations and the new stations need to be added to the user interface as well.
+# The Ship files
+Lastly, the station has to be added to Ship.h and Ship.cpp by adding the following lines to the header:
+
+`#include "Stations\NewStation.h`
+
+`class NewStation;`
+
+`NewStation *_newStation;`
+
+And the following lines to the cpp:
+
+`this -> _newStation = new NewStation(this);` to the constructor
+
+And in GetStation():
+
+`case STATION_TYPE :: New;`
+
+`return this -> _newStation;`
+
+`break;`
+
+# Example
+<pre> Communication.h
+#ifndef COMMUNICATION_STATION
+#define COMMUNICATION_STATION
+
+#include "Station.h"
+#include "..\Ship.h"
+
+class CommunicationStation : public station
+{
+public:
+    CommunicationStation(Ship* ship);
+    ~CommunicationStation( );
+    void DoCameraShake( );
+};
+
+#endif
+
+ CommunicationStation.cpp
+#include "Station.h"
+#include "CommunicationStation.h"
+#include "..\Ship.h"
+
+CommunicationStation :: CommunicationStation(Ship *ship) : Station( ship )
+{
+    this->_stationType = StationType::Communication;
+}
+
+CommunicationStation :: ~CommunicationStation( )
+{
+
+{
+
+void CommunicationStation :: DoCameraShake( )
+{
+
+}
+</pre>
