@@ -10,7 +10,7 @@ Member count: 5
 ## Tasks
 Sprint 1: [[Networking(team_5)]]
 
-Sprint 2:
+Sprint 2: Weapon station and prototype helm implementation into game engine
 
 Sprint 3:
 
