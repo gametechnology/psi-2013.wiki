@@ -18,7 +18,7 @@ It should contain the following public functions:
 `void DoCameraShake()`
 
 # The cpp file
-The cpp file should include the above headers as well as the header to your station. The stationType also needs to be defined in either the constructor or the init.
+The cpp file should include the above headers as well as the header to your station. The stationType also needs to be defined in the class constructor.
 
 For the above example this would be:
 `this->_stationType = stationType :: New;`
