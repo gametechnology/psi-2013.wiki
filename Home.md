@@ -32,6 +32,8 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [VS2010 Project Setup](https://github.com/gametechnology/psi-2013/wiki/VS2010-Project-Set-Up)
 
+[[How to create a new station]]
+
 ## Templates
 
 [[Class Description Template]]
