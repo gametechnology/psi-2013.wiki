@@ -4,13 +4,13 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 ## Documentation
 
-[Game Engine](https://github.com/gametechnology/psi-2013/wiki/Game-Engine)
+[[Class Descriptions]]
 
-[Networking](https://github.com/gametechnology/psi-2013/wiki/Networking)
-
-[Class Descriptions](https://github.com/gametechnology/psi-2013/wiki/Class-Descriptions)
+[[Game Engine]]
 
 [[Models]]
+
+[[Networking]]
 
 ## Sprints
 
