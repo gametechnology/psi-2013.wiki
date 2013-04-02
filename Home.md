@@ -10,6 +10,8 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [Class Descriptions](https://github.com/gametechnology/psi-2013/wiki/Class-Descriptions)
 
+[[Models]]
+
 ## Sprints
 
 [[Sprint1]]
