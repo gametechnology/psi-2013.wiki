@@ -22,14 +22,14 @@ Sprint 4:
 
 //Change the names and remove this
 
-[[PSI1MitchelEnsink]] 
+[[PSI2MitchelEnsink]] 
 
 [PSI2JornTheunissen](https://github.com/gametechnology/psi-2013/wiki/PSI2JornTheunissen)
 
 [PSI2RikRuiten](https://github.com/gametechnology/psi-2013/wiki/PSI2RikRuiten)
 
-[[PSI1StevenGunneweg]]
+[[PSI2StevenGunneweg]]
 
-[[PSI1AlexCatalanSanchez]]
+[[PSI2AlexCatalanSanchez]]
 
 ***
