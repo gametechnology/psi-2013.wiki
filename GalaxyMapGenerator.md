@@ -6,7 +6,7 @@ After this you need to initialize the generator with the appropriate variables e
 
 `mapGen.init(<Amount of sectors>, <Minimum amount of connections>, <Maximum amount of connections>);`
 
-Now you have correctly created the generator which in turn can now create a new GalaxyMap.
+Now you have correctly created the generator which in turn can now create a new [GalaxyMap](https://github.com/gametechnology/psi-2013/wiki/GalaxyMap).
 
 `GalaxyMap* map = mapGen.createNewMap(<Width of the map in px>, `
 `<Height of the map in px>, `
