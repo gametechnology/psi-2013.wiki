@@ -8,11 +8,9 @@ After this you need to initialize the generator with the appropriate variables e
 
 Now you have correctly created the generator which in turn can now create a new GalaxyMap.
 
-`GalaxyMap* map = mapGen.createNewMap(<Width of the map in px>, 
-
-<Height of the map in px>, 
-
-<The radius of each sector as drawn on the map>);`
+`GalaxyMap* map = mapGen.createNewMap(<Width of the map in px>, `
+`<Height of the map in px>, `
+`<The radius of each sector as drawn on the map>);`
 
 You can now add the GalaxyMap to the screen by doing this:
 
