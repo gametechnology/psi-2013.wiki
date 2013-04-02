@@ -4,7 +4,7 @@ To use the mapGenerator you create a new MapGenerator instance
 
 After this you need to initialize the generator with the appropriate variables e.g.
 
-`mapGen.init(<Amount of sectors>,<Minimum amount of connections>,<Maximum amount of connections>);`
+`mapGen.init(<Amount of sectors>, <Minimum amount of connections>, <Maximum amount of connections>);`
 
 Now you have correctly created the generator which in turn can now create a new GalaxyMap.
 
