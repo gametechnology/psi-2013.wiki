@@ -1,5 +1,6 @@
-# Where are the models?
+_Information about the location of the models, how to use them and what is supported._
 
+# Where are the models?
 
 Assets The models of the project can be found in the folder psi-2013/assets/Models.
 
