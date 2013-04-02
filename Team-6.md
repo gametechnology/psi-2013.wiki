@@ -21,7 +21,7 @@ NET Implementation in engine
 
 [NET Integration in Engine Documentation](https://github.com/gametechnology/psi-2013/wiki/NET-Integration-in-Game-Engine-Team-6)
 
-Sprint 2:
+Sprint 2: The shipmap, where you can change stations
 
 Sprint 3:
 
