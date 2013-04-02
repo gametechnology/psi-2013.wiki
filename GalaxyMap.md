@@ -5,3 +5,6 @@ When the draw method is called, a 2D (mini)map is drawn to the screen.
 
 The map contains a list of MapSectors.
 MapSectors contain other MapSectors which represents the wormholes between the two.
+
+
+A GalaxyMap can be created with a [GalaxyMapGenerator](https://github.com/gametechnology/psi-2013/wiki/GalaxyMapGenerator).
