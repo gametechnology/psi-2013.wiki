@@ -11,6 +11,7 @@ Member count: 5
 Sprint 1: Helm station
 
 Sprint 2: Enemy description, enemy template, enemy drone, enemy asterdoid, enemy fighter
+Picture: ![Johan Terink](https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=b61db8b9-2b17-456d-9fa1-ea3a154de39c&width=811&height=270)
 
 Sprint 3:
 
