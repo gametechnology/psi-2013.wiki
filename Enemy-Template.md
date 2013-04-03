@@ -27,7 +27,7 @@ Example: the enemy tries to collide with the player ship._<br />
 Example: The enemy fires with lasers at the player ship._<br />
 
 
-**_Special attributes for the active enemies_** _These attributes only apply to active enemies with an AI._**<br /><br />
+**_Special attributes for the active enemies_** _These attributes only apply to active enemies with an AI._<br /><br />
 **DPS(Damage Per Second)** _Based on the damage and the possible firerate, you can calculate the DPS.<br />
 Example: 9_<br />
 **Line of Sight (Short/Average/Long):** _What is the line of sight of the enemy?<br />
@@ -44,7 +44,7 @@ Flocking: No_<br />
 _Can the enemy get in other space galaxies through wormholes?<br />
 Example: No_<br />
 
-**_Special attributes for the passive enemies_** _These attributes only apply to passive enemy objects._**<br /><br />
+**_Special attributes for the passive enemies_** _These attributes only apply to passive enemy objects._<br /><br />
 **Gravitational Force:** _Does the enemy object have a gravitational force? And if so, how great is the force? <br />
 Example: Yes, but almost none_ <br />
 **Solar System** _Is the enemy object part of a greater system? And if so, what kind?<br />
