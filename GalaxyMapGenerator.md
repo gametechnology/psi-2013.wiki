@@ -15,3 +15,9 @@ Now you have correctly created the generator which in turn can now create a new 
 You can now add the GalaxyMap to the screen by doing this:
 
 `Game::getCurrentScene()->addComponent(map);`
+
+## Balancing
+
+To balance the MapSectors you can call the following function and give a std::vector<float> of 4 long
+
+`mapGen.setBalanceChances(chances);`
