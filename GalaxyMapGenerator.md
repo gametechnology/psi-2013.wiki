@@ -18,6 +18,6 @@ You can now add the GalaxyMap to the screen by doing this:
 
 ## Balancing
 
-To balance the MapSectors you can call the following function and give a std::vector<float> of 4 long
+To balance the MapSectors you can call the following function and give a std::vector/<float/> of 4 long
 
 `mapGen.setBalanceChances(chances);`
