@@ -1,7 +1,7 @@
 A GalaxyMap is a 2D representation of the galaxy.
 When the draw method is called, a 2D (mini)map is drawn to the screen.
 
-![preview](http://i.imgur.com/pJgoRJW.jpg)
+![preview](http://i.imgur.com/adS7I7S.jpg)
 
 The map contains a list of MapSectors.
 MapSectors contain other MapSectors which represents the wormholes between the two.
