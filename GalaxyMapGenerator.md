@@ -13,8 +13,7 @@ mapGen.init(<Amount of sectors>, <Minimum amount of connections>, <Maximum amoun
 Now you have correctly created the generator which in turn can now create a new [GalaxyMap](https://github.com/gametechnology/psi-2013/wiki/GalaxyMap).
 
 ```
-GalaxyMap* map = mapGen.createNewMap(<Width of the map in px>,
-<Height of the map in px>, 
+GalaxyMap* map = mapGen.createNewMap(<Width of the map in px>, <Height of the map in px>, 
 <The radius of each sector as drawn on the map>);
 ```
 
@@ -36,4 +35,6 @@ chances.push_back(25);
 chances.push_back(25);
 ```
 
-`mapGen.setBalanceChances(chances);`
+```
+mapGen.setBalanceChances(chances);
+```
