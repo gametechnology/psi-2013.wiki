@@ -25,7 +25,7 @@ Game::getCurrentScene()->addComponent(map);
 
 ## Balancing
 
-To balance the MapSectors you can call the following function and give a std::vector&lt;float&gt; of 4 long
+To make the map more balanced you can call the following function and give a std::vector&lt;float&gt; of 4 long to balance the MapSectors
 
 ```
 std::vector<float> chances;
