@@ -118,7 +118,6 @@ Inventory::Inventory(Composite* parent):Composite(parent){
 
 void Inventory::initInventory(int maxItems){
 	this->maxItems = maxItems;
-	this->amountItems = 0;
 }
 
 void Inventory::addItem(Item* item)
