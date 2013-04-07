@@ -19,6 +19,10 @@ A composite contains a list of components.
  3. [addComponent](#addcomponent)
  4. [removeComponent](#removecomponent)
 
+**Exmples**
+ 1. [Inventory.h](#inventory.h)
+ 2. [Inventory.cpp](#inventory.cpp)
+
 
 
 ##How To Use This Class
@@ -71,3 +75,66 @@ Adds a component to the components list.
 <a id="removecomponent"></a> 
 ###virtual void removeComponent() 
 Removes a component to the components list.
+
+##Examples
+###Inventory.h
+<pre>
+#ifndef INVENTORY
+#define INVENTORY
+
+#include "Engine\Composite.h"
+#include "Item.h"
+
+
+class Inventory : public Composite
+{
+public:
+	Inventory(Composite* parent);
+	~Inventory(void);
+
+	void initInventory(int amountItems);
+	void addItem(Item *item);
+	void removeItem(Item *item);
+
+private:
+	int amountItems;
+	int maxItems;
+};
+
+
+#endif
+</pre>
+
+###Inventory.cpp
+<pre>
+#include "Inventory.h"
+#include "Engine\Composite.h"
+#include "Item.h"
+#include <list>
+
+
+Inventory::Inventory(Composite* parent):Composite(parent){
+	
+}
+
+void Inventory::initInventory(int maxItems){
+	this->maxItems = maxItems;
+	this->amountItems = 0;
+}
+
+void Inventory::addItem(Item* item)
+{
+	if(components.size()<maxItems){
+		addComponent(item);
+	}
+}
+
+void Inventory::removeItem(Item* item)
+{
+	removeComponent(item);
+}
+
+Inventory::~Inventory(void){
+	
+}
+</pre>
