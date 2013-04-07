@@ -119,3 +119,83 @@ Updates the Component.
 <a id="draw"></a> 
 ###virtual void draw() 
 Draws the Entity.
+
+##Examples
+<a id="player"></a>
+###Player.h
+<pre> Player.h
+#ifndef PLAYER
+#define PLAYER
+
+#include "Engine/Entity.h"
+#include "Inventory.h"
+class Player : public Entity  {
+public:
+	Player(Composite* parent);
+	virtual ~Player();
+	
+	//Overwrite methods
+	virtual void handleMessage(unsigned int message, void* data = 0);
+	virtual void draw();
+	virtual void update();
+
+private:
+	int lives;
+	
+	//Composite Inventory
+	Inventory* inventory;
+};
+
+#endif
+</pre>
+##Examples
+<a id="player.cpp"></a>
+###Player.cpp
+<pre>
+#include "Player.h"
+#include "Messages.h"
+#include "Game.h"
+
+Player::Player(Composite* parent) : Entity(parent)
+{	
+	//Create the node in for irrilic
+	createNode("../assets/sydney.md2");
+	
+	//INstanciation of Composite Inventory
+	this->inventory = new Inventory(this);
+	this->inventory->initInventory(5);
+	//Add Composite Inventory to the list of components on the player
+	addComponent(this->inventory);
+}
+
+void Player::handleMessage(unsigned int message, void* data) {
+	switch(message)
+	{
+			case DAMAGE: if(lives>0){
+							lives--;
+						 }
+	}
+	delete data;
+}
+
+void Player::update(){
+	/*
+	Here you need implement the logic of the player
+	*/
+
+	Entity::update();
+}
+
+void Player::draw()
+{
+	/*
+	Here you need implement the form of draw of the player
+	*/
+	
+}
+
+Player::~Player()
+{
+	Entity::~Entity();
+}
+</pre>
