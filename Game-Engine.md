@@ -15,7 +15,6 @@ Any changes to the engine needs to be made in the engine solution. Both the Debu
 
 ## Tutorial
 * [Setting up the game engine](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Setting-up-game-engine)
-* [Create your own scene](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Create-your-own-scene)
 
 ## Classes
 * [Game](https://github.com/gametechnology/psi-2013/wiki/Game)
