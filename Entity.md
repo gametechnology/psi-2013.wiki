@@ -162,10 +162,11 @@ Player::Player(Composite* parent) : Entity(parent)
 	//Create the node in for irrilic
 	createNode("../assets/sydney.md2");
 	
-	//INstanciation of Composite Inventory
+	//Create the composite Inventory
 	this->inventory = new Inventory(this);
 	this->inventory->initInventory(5);
-	//Add Composite Inventory to the list of components on the player
+	
+	//Add Composite Inventory to list of components of the player
 	addComponent(this->inventory);
 }
 
