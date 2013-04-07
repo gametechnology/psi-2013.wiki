@@ -22,7 +22,8 @@ A composite contains a list of components.
 **Exmples**
  1. [Inventory.h](#inventory.h)
  2. [Inventory.cpp](#inventory.cpp)
-
+ 1. [Item.h](#item.h)
+ 2. [Item.cpp](#item.cpp)
 
 
 ##How To Use This Class
