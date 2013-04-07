@@ -108,7 +108,7 @@ private:
 ```
 <a id="inventory.cpp"></a>
 ###Inventory.cpp
-<pre>
+```
 #include "Inventory.h"
 #include "Engine\Composite.h"
 #include "Item.h"
@@ -138,10 +138,10 @@ void Inventory::removeItem(Item* item)
 Inventory::~Inventory(void){
 
 }
-</pre>
+```
 <a id="item.h"></a>
 ###Item.h
-<pre>
+```cpp
 #ifndef ITEM
 #define ITEM
 
@@ -166,10 +166,10 @@ private:
 };
 
 #endif
-</pre>
+```
 <a id="item.cpp"></a>
 ###Item.cpp
-<pre>
+```cpp
 #include "Item.h"
 #include "Engine\Composite.h"
 #include "Messages.h"
@@ -197,4 +197,4 @@ void Item::handleMessage(unsigned int message, void* data) {
 Item::~Item(void){
 
 }
-</pre>
+```
