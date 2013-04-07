@@ -19,10 +19,10 @@ A component is an interface that can be updated and can handle message. A compon
  3. [handleMessage](#handlemessage)
 
 **Example**
-1. [CameraMover.h](cameramover.h)
-2. [CameraMover.cpp](cameramover.cpp)
-3. [Camera.h](camera.h)
-4. [Camera.cpp](camera.cpp)
+ 1. [CameraMover.h](#cameramover.h)
+ 2. [CameraMover.cpp](#cameramover.cpp)
+ 3. [Camera.h](#camera.h)
+ 4. [Camera.cpp](#camera.cpp)
 
 ##How To Use This Class
 
@@ -137,12 +137,8 @@ CameraMover::~CameraMover()
 #ifndef CAMERA
 #define CAMERA
 
-
 using namespace irr;
-
 using namespace core;
-
-
 
 class Camera : public Entity
 
@@ -153,11 +149,8 @@ public:
 	Camera(Composite* parent, vector3df position = vector3df(0, 0, 0), vector3df lookAt = vector3df(0, 0, 100));
 
 	virtual ~Camera();
-
 	irr::scene::ICameraSceneNode* getCameraNode();
-
 	Entity* getEntity();
-
 	bool parentIsEntity;
 	
 private:
