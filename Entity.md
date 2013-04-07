@@ -29,7 +29,8 @@ An entity is an object in the game world that has the base functionalities for m
  2. [update](#update)
 
 **Examples**
- 1. [player.h](#player)
+ 1. [player.h](#player.h)
+ 2. [player.cpp](#player.cpp)
 
 
 
@@ -121,7 +122,7 @@ Updates the Component.
 Draws the Entity.
 
 ##Examples
-<a id="player"></a>
+<a id="player.h"></a>
 ###Player.h
 <pre> Player.h
 #ifndef PLAYER
@@ -148,7 +149,7 @@ private:
 
 #endif
 </pre>
-##Examples
+
 <a id="player.cpp"></a>
 ###Player.cpp
 <pre>
