@@ -112,7 +112,7 @@ private:
 #include "Inventory.h"
 #include "Engine\Composite.h"
 #include "Item.h"
-#include <nowiki>&lt;</nowiki>list>
+#include <list>
 
 
 Inventory::Inventory(Composite* parent):Composite(parent){
@@ -125,7 +125,7 @@ void Inventory::initInventory(int maxItems){
 
 void Inventory::addItem(Item* item)
 {
-	if(components.size() <nowiki>&lt;</nowiki> maxItems){
+	if(components.size() < maxItems){
 		addComponent(item);
 	}
 }
