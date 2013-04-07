@@ -92,12 +92,11 @@ public:
 	Inventory(Composite* parent);
 	~Inventory(void);
 
-	void initInventory(int amountItems);
+	void initInventory(int maxItems);
 	void addItem(Item *item);
 	void removeItem(Item *item);
 
 private:
-	int amountItems;
 	int maxItems;
 };
 
@@ -124,7 +123,7 @@ void Inventory::initInventory(int maxItems){
 
 void Inventory::addItem(Item* item)
 {
-	if(components.size()<maxItems){
+	if(components.size() < maxItems){
 		addComponent(item);
 	}
 }
@@ -135,6 +134,6 @@ void Inventory::removeItem(Item* item)
 }
 
 Inventory::~Inventory(void){
-	
+
 }
 </pre>
