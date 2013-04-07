@@ -78,7 +78,7 @@ Removes a component to the components list.
 
 ##Examples
 ###Inventory.h
-<pre>
+'''cpp
 #ifndef INVENTORY
 #define INVENTORY
 
@@ -102,10 +102,10 @@ private:
 
 
 #endif
-</pre>
+'''
 
 ###Inventory.cpp
-<pre>
+'''cpp
 #include "Inventory.h"
 #include "Engine\Composite.h"
 #include "Item.h"
@@ -136,4 +136,4 @@ void Inventory::removeItem(Item* item)
 Inventory::~Inventory(void){
 
 }
-</pre>
+'''
