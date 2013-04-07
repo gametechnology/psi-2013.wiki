@@ -123,7 +123,7 @@ void Inventory::initInventory(int maxItems){
 
 void Inventory::addItem(Item* item)
 {
-	if(components.size() < maxItems){
+	if(components.size() \< maxItems){
 		addComponent(item);
 	}
 }
