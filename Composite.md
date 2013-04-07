@@ -81,7 +81,7 @@ Removes a component to the components list.
 
 <a id="inventory.h"></a>
 ###Inventory.h
-<pre>
+```cpp
 #ifndef INVENTORY
 #define INVENTORY
 
@@ -105,7 +105,7 @@ private:
 
 
 #endif
-</pre>
+```
 <a id="inventory.cpp"></a>
 ###Inventory.cpp
 <pre>
