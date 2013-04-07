@@ -79,6 +79,7 @@ Removes a component to the components list.
 
 ##Examples
 
+<a id="inventory.h"></a>
 ###Inventory.h
 <pre>
 #ifndef INVENTORY
@@ -105,7 +106,7 @@ private:
 
 #endif
 </pre>
-
+<a id="inventory.cpp"></a>
 ###Inventory.cpp
 <pre>
 #include "Inventory.h"
@@ -138,8 +139,7 @@ Inventory::~Inventory(void){
 
 }
 </pre>
-
-
+<a id="item.h"></a>
 ###Item.h
 <pre>
 #ifndef ITEM
@@ -167,7 +167,7 @@ private:
 
 #endif
 </pre>
-
+<a id="item.cpp"></a>
 ###Item.cpp
 <pre>
 #include "Item.h"
