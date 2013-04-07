@@ -109,7 +109,7 @@ private:
 #include "Inventory.h"
 #include "Engine\Composite.h"
 #include "Item.h"
-#include <list>
+#include <nowiki>&lt;</nowiki>list>
 
 
 Inventory::Inventory(Composite* parent):Composite(parent){
