@@ -28,6 +28,8 @@ An entity is an object in the game world that has the base functionalities for m
  1. [init](#init)
  2. [update](#update)
 
+**Examples**
+ 1. [player](#player.h)
 
 
 
