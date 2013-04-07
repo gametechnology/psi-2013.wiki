@@ -77,6 +77,7 @@ Adds a component to the components list.
 Removes a component to the components list.
 
 ##Examples
+
 ###Inventory.h
 <pre>
 #ifndef INVENTORY
@@ -133,6 +134,66 @@ void Inventory::removeItem(Item* item)
 }
 
 Inventory::~Inventory(void){
+
+}
+</pre>
+
+
+###Item.h
+<pre>
+#ifndef ITEM
+#define ITEM
+
+#include "Engine\Composite.h"
+#include "Item.h"
+#include "Engine\Entity.h"
+
+class Item : public Entity
+{
+public:
+
+	Item(Composite* parent);
+	~Item(void);
+
+
+	void handleMessage(unsigned int message, void* data);
+
+private:
+
+	int amount;
+
+};
+
+#endif
+</pre>
+
+###Item.cpp
+<pre>
+#include "Item.h"
+#include "Engine\Composite.h"
+#include "Messages.h"
+
+Item::Item(Composite* parent) : Entity(parent)
+{
+
+}
+
+void Item::handleMessage(unsigned int message, void* data) {
+	switch(message) {
+		case USE: 
+				if(amount > 0){
+					amount--;
+					/*Do something*/
+				}
+				break;
+
+		case DROP: amount = 0;
+				break;
+	}
+	delete data;
+}
+
+Item::~Item(void){
 
 }
 </pre>
