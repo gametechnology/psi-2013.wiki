@@ -78,7 +78,7 @@ Removes a component to the components list.
 
 ##Examples
 ###Inventory.h
-'''cpp
+<pre>
 #ifndef INVENTORY
 #define INVENTORY
 
@@ -102,10 +102,10 @@ private:
 
 
 #endif
-'''
+</pre>
 
 ###Inventory.cpp
-'''cpp
+<pre>
 #include "Inventory.h"
 #include "Engine\Composite.h"
 #include "Item.h"
@@ -123,7 +123,7 @@ void Inventory::initInventory(int maxItems){
 
 void Inventory::addItem(Item* item)
 {
-	if(components.size() \< maxItems){
+	if(components.size() <nowiki>&lt;</nowiki> maxItems){
 		addComponent(item);
 	}
 }
@@ -136,4 +136,4 @@ void Inventory::removeItem(Item* item)
 Inventory::~Inventory(void){
 
 }
-'''
+</pre>
