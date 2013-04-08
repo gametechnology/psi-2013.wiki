@@ -18,6 +18,8 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[Sprint2]]
 
+[[Sprint3]]
+
 ## Teams
 
 [[All Teams | Teams]]
