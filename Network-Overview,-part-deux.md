@@ -1,5 +1,6 @@
 The network interface will be placed in a singleton and can be accessed from everywhere. This allows every class to send and receive messages to/from the server.
-To send messages to the server, you need to create a `NetworkPacket`, specifying the packet type and its content. To enable us to simple create packets we use the `sf::Packet` class from the SFML library. This class enables us to simply put all standard datatypes into our `sf::Packet`. Then we create a object of `NetworkPacket`, put in our packet type and our sf::Packet, and send it through our network interface to the server.
+To send messages to the server, you need to create a `NetworkPacket`, specifying the packet type and its content. To enable us to simple create packets we use the `sf::Packet` class from the SFML library. This class enables us to simply put all standard datatypes into our `sf::Packet`. Then we create a object of `NetworkPacket`, put in our packet type and our sf::Packet, and send it through our network interface to the server. For a full overview of all packet types: https://github.com/gametechnology/psi-2013/wiki/Network-Protocol.
+
 For example, if we want to let the server know we want to join the server, we send the following packet.
 
 ```c
