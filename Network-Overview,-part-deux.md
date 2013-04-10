@@ -25,14 +25,14 @@ It is important that the order you put the data into the `sf::Packet` is exactly
 To send our previous created packet to the server, we simply send our `NetworkPacket` to the network interface.
 
 ```
-Network::GetInstance()->SendPacket(networkPacket, true);
+Network::GetInstance()->SendPacket(networkPacket, false);
 ```
 
 Because we use UDP, there is a chance our packet will not reach the server. Therefor we can say to our network interface we want it to be a reliable packet. This way we will be sure the packet will be received by the server. For our `CLIENT_JOIN` packet we want to use a reliable packet, because we only send this packet one time. But for example game updates, which are send multiple times per second, we don’t need reliable packets. Else this would cause lag.
 
 To send an reliable packet, we set the last parameter of our send packet to false:
 ```
-Network::GetInstance()->SendPacket(networkPacket, false);
+Network::GetInstance()->SendPacket(networkPacket, true);
 ```
 
 ## Receive messages to the server
