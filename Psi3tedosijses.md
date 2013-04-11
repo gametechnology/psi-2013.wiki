@@ -6,7 +6,7 @@ website: www.tedosijses.nl
 
 Phone Number: 0611756809
 
-
+![Tedo Sijses](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-ash3/76935_171138682912633_4730793_n.jpg)
 
 Age: 23
 
