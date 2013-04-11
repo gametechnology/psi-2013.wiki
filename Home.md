@@ -12,6 +12,10 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[Networking]]
 
+[[State behaviour research]]
+
+[[Flocking research]]
+
 ## Sprints
 
 [[Sprint1]]
