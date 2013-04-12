@@ -20,7 +20,7 @@ Use the functions
 to get the current status of a mouse button.
 The available mouse buttons are LEFT_MB, MIDDLE_MB and RIGHT_MB.
 
-Get the mouse position with
+Get the mouse position on the screen with
 
 - getMouseX()
 - getMouseY()
