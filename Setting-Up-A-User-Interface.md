@@ -38,9 +38,6 @@ IGUIEnvironment* env = device->getGUIEnvironment();`
 4. Create event receiver object 
 `MyEventReceiver receiver(structure);`
 
-For handling events, you probably need a reference to the device and other stuff.
-Structure is added to represent this.
-
 5. SetEventReceiver of the device
 `device->setEventReceiver(&receiver); `
 
