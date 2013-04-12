@@ -29,4 +29,5 @@ and the mouse wheel position with
 
 - getMouseWheel()
 
+**!IMPORTANT!**
 Do not use the **Game::device->setEventReceiver** to set a receiver for GUI elements. Instead, use the **Game::input->setCustomEventReceiver(IEventReceiver* eventReceiver)** function to add your GUI event receiver. Do not forget to call Game::input->unsetCustomEventReceiver() when you delete your GUI event receiver.
