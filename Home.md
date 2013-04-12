@@ -42,7 +42,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[How to create a new station]]
 
-[How to setup a User Interface] (https://github.com/gametechnology/psi-2013/wiki/Setting_Up_A_User Interface)
+[How to setup a User Interface] (https://github.com/gametechnology/psi-2013/wiki/Setting-Up-A-User-Interface)
 
 ## Templates
 
