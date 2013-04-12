@@ -22,31 +22,31 @@ These are the rough points which should be taken into account when developing th
 
 # Things needed to set up a user interface (code example):
 1. Let the user choose a drivertype.
-video::E_DRIVER_TYPE driverType=driverChoiceConsole();
+'video::E_DRIVER_TYPE driverType=driverChoiceConsole();
 	if (driverType==video::EDT_COUNT)
-		return 1;
+		return 1; '
 
 2. Create a device
-IrrlichtDevice * device = createDevice(driverType, core::dimension2d<u32>(640, 480));
+'IrrlichtDevice * device = createDevice(driverType, core::dimension2d<u32>(640, 480));
 
 	if (device == 0)
-		return 1;
+		return 1; '
 
 3. Store pointers to the driver and GUI environment
-video::IVideoDriver* driver = device->getVideoDriver();
-IGUIEnvironment* env = device->getGUIEnvironment();
+'video::IVideoDriver* driver = device->getVideoDriver();
+IGUIEnvironment* env = device->getGUIEnvironment(); '
 
 4. Create event receiver object 
-MyEventReceiver receiver(structure); * 
+'MyEventReceiver receiver(structure); * '
 
 For handling events, you probably need a reference to the device and other stuff.
 Structure is added to represent this.
 
 5. SetEventReceiver of the device
-device->setEventReceiver(&receiver);
+'device->setEventReceiver(&receiver); '
 
 6-10. Set up main game loop
-while(device->run() && driver)
+' while(device->run() && driver)
 	if (device->isWindowActive())
 	{
 		driver->beginScene(true, true, SColor(0,200,200,200));
@@ -58,7 +58,7 @@ while(device->run() && driver)
 
 	// End of program
 	device->drop();
-
+'
 	return 0;
 
 
