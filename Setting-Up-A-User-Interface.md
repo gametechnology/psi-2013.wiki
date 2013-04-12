@@ -45,11 +45,11 @@ Structure is added to represent this.
 `device->setEventReceiver(&receiver); `
 
 6-10. Set up main game loop
-`while(device->run() && driver)
-	if (device->isWindowActive()){
-	    driver->beginScene(true, true, SColor(0,200,200,200));
-	    env->drawAll();
-	    driver->endScene();
-	}
-	device->drop();
-	return 0;`
+`while(device->run() && driver)`
+`if (device->isWindowActive()){`
+`    driver->beginScene(true, true, SColor(0,200,200,200));`
+`    env->drawAll();`
+`    driver->endScene();`
+`}`
+`device->drop();`
+`return 0;`
