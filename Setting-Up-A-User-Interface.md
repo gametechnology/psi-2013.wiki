@@ -51,6 +51,5 @@ Structure is added to represent this.
 	    env->drawAll();
 	    driver->endScene();
 	}
-	// End of program
 	device->drop();
 	return 0;`
