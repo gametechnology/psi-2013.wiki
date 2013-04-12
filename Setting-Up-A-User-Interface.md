@@ -46,16 +46,11 @@ Structure is added to represent this.
 
 6-10. Set up main game loop
 `while(device->run() && driver)
-	if (device->isWindowActive())
-	{
-		driver->beginScene(true, true, SColor(0,200,200,200));
-
-		env->drawAll();
-	
-		driver->endScene();
+	if (device->isWindowActive()){
+	    driver->beginScene(true, true, SColor(0,200,200,200));
+	    env->drawAll();
+	    driver->endScene();
 	}
-
 	// End of program
 	device->drop();
-
 	return 0;`
