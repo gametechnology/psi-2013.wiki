@@ -22,3 +22,4 @@ Any changes to the engine needs to be made in the engine solution. Both the Debu
 * [Composite](https://github.com/gametechnology/psi-2013/wiki/Composite)
 * [Entity](https://github.com/gametechnology/psi-2013/wiki/Entity)
 * [Scene](https://github.com/gametechnology/psi-2013/wiki/Scene)
+* [Scene](https://github.com/gametechnology/psi-2013/wiki/InputManager)
