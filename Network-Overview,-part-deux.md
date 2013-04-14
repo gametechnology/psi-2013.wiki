@@ -36,7 +36,7 @@ Network::GetInstance()->SendPacket(networkPacket, true);
 ```
 
 ## Receive messages to the server
-As a client, to receive messages from the server we use the listener pattern (also called the observer pattern, as explained here: http://en.wikipedia.org/wiki/Observer_pattern). If, for example, you want your station to listen to messages from the server, you have to implement the `INetworkListener` interface into your class. This interface forces you to implement the `HandleMessage(NetworkPacket packet)` method. Then you need to say to the network interface you’re class wants to listen to network messages. An example:
+As a client, to receive messages from the server we use the listener pattern (also called the observer pattern, as explained here: http://en.wikipedia.org/wiki/Observer_pattern). If, for example, you want your station to listen to messages from the server, you have to implement the `INetworkListener` interface into your class. This interface forces you to implement the `HandleNetworkMessage(NetworkPacket packet)` method. Then you need to say to the network interface you’re class wants to listen to network messages. An example:
 
 ```
 public DefenseStation : public INetworkListener
@@ -44,7 +44,7 @@ public DefenseStation : public INetworkListener
 	public:
 	DefenseStation();
 	~DefenseStation();
-	void HandleMessage(NetworkPacket packet); // implement the interface method
+	void HandleNetworkMessage(NetworkPacket packet); // implement the interface method
 }
 ```
 
@@ -55,10 +55,10 @@ DefenseStation::DefenseStation()
 }
 ```
 
-Now if our client receives a message from the server, it will send that message to all its listeners. Therefor, in your `DefenseStation`, when you receive that message (in the `HandleMessage()` method), you check the packet type of the message and do something with its content.
+Now if our client receives a message from the server, it will send that message to all its listeners. Therefor, in your `DefenseStation`, when you receive that message (in the `HandleNetworkMessage()` method), you check the packet type of the message and do something with its content.
 
 ```
-DefenseStation::HandleMessage(NetworkPacket packet)
+DefenseStation::HandleNetworkMessage(NetworkPacket packet)
 {
 	switch(packet.type)
 	{
