@@ -47,10 +47,10 @@ The last thing we have to do is tell the server that we are listening to message
 
 ```
 //Init in CPP
-network::AddListener(PacketType::packetType, this)
+network::GetInstance()->AddListener(PacketType::packetType, this)
 
-//For example
-network::AddListener(PacketType::CLIENT_SHIP_MOVEMENT, this)
+//For example in the init of your component
+network::GetInstance()->AddListener(PacketType::CLIENT_SHIP_MOVEMENT, this)
 ```
 
 ## Packet types
