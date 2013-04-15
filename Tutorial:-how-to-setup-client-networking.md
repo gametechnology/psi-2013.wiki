@@ -61,5 +61,12 @@ PacketTypes can be created by everyone but have to be strictly documented here. 
 Add the following function to the class. This function is called when packets are send from the server to the client.
 
 ```
+//Header
 void HandleNetworkMessage(NetworkPacket packet);
+
+//CPP - example
+HandleNetworkMessage(NetworkPacket packet)
+{
+ .......... Need more information
+}
 ```
