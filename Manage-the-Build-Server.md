@@ -5,8 +5,8 @@ www.stella-incognita.com
 Username: Administrator
 Password: Raad maar!
 
-If you cannot reach the server through Remote Desktop, then you can connect through VMWare VSphere. At this moment, only [Danny](PSI3DannyvdMast) has access to this. If you want access, you can contact Arnim Eijkhoudt and ask him if you can get access to the VM GTPSI. Here you can reboot the server or access it via the console. 
+If you cannot reach the server through Remote Desktop, then you can connect through VMWare VSphere. At this moment, only [Danny](PSI3DannyvdMastSM) has access to this. If you want access, you can contact Arnim Eijkhoudt and ask him if you can get access to the VM GTPSI. Here you can reboot the server or access it via the console. 
 
 # Manage the build server
 To manage the build server, you can go to: 
-http://www.stella-incognita.com:8080/
+http://www.stellaincognita.com:8080/
