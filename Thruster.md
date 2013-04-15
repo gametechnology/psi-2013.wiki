@@ -27,3 +27,6 @@ if(eventReceiver.IsKeyDown(KEY_KEY_D)){
 	ShipMover::angularAcceleration += (thrusters[2]->angularAccelaration * 0.0001);
 }
 ```
+
+##Future
+The ShipMover still needs it's own axis, because the linear and angular forces calculated by the Thruster are local. And the ship properties are as far as I know local.
