@@ -1,3 +1,8 @@
+# Connection to the server
+
+.......
+
+# Sending packages
 A class that needs to send information to the server, requires the following header:
 ```
 #include "../NetworkInterface.h"
