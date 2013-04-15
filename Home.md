@@ -16,6 +16,8 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[Flocking research]]
 
+[[Build Server]]
+
 ## Sprints
 
 [[Sprint1]]
