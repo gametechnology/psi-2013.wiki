@@ -6,3 +6,5 @@ To list class descriptions
 [[CameraMover]]
 
 [[Stations | Station Description]]
+
+[[Thruster]]
