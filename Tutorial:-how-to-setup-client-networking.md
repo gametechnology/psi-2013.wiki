@@ -48,6 +48,9 @@ The last thing we have to do is tell the server that we are listening to message
 ```
 //Init in CPP
 network::AddListener(PacketType::packetType, this)
+
+//For example
+network::AddListener(PacketType::CLIENT_SHIP_MOVEMENT, this)
 ```
 
 PacketTypes can be created by everyone but have to be strictly documented here. https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview
