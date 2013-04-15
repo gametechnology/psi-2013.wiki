@@ -22,13 +22,13 @@ This function allows you to send a network packet to the server. When the packet
 Let’s say you are in the cpp of your class. Any information that the class needs to send to the server has to be added to this packet.
 ```
 //inside the init
-int gear			 = 5;
+int gear		= 5;
 float acceleration	= 3.6;
 Vec3 shipPosition 	= Vec3(3.2, 4.5, 5.8);
 
 //Inside the update
 myPacket << gear <<  accelaration; // float and integers can be added right after each other.
-myPacket << shipPosition; 	  //Vector 3 has to be added in one single line.
+myPacket << shipPosition; 	   //Vector 3 has to be added in one single line.
 
 //Send packet to server
 SendPacket(myPacket, false);
