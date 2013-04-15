@@ -8,7 +8,7 @@ Extend the class with INetworkListener. For example:
 class MovementComponent : public Entity, public INetworkListener
 ```
 
-Your class needs a network packet that stores all the information about that class, that needs to be send to the server. 
+Your class needs a network packet that stores all the information about that class. This packet is then send to the server. 
 ```
 //In header
 NetworkPacket myPacket;
