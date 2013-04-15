@@ -45,7 +45,9 @@ SendPacket(myPacket, false);
 # Listener
 The last thing we have to do is tell the server that we are listening to messages of a certain type. 
 
+```
 //Init in CPP
 network::AddListener(PacketType::packetType, this)
+```
 
 PacketTypes can be created by everyone but have to be strictly documented here. https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview
