@@ -8,10 +8,6 @@ A class that needs to send information to the server, requires the following hea
 #include "../NetworkInterface.h"
 ```
 
-Extend the class with INetworkListener. For example:
-```
-class MovementComponent : public Entity, public INetworkListener
-```
 
 Your class needs a network packet that stores all the information about that class. This packet is then send to the server. 
 ```
@@ -42,33 +38,41 @@ myPacket << shipPosition; 	   //Vector 3 has to be added in one single line.
 SendPacket(myPacket, false);
 ```
 
-# Listener
-The last thing we have to do is tell the server that we are listening to messages of a certain type. 
-
-```
-//Init in CPP
-network::GetInstance()->AddListener(PacketType::packetType, this)
-
-//For example in the init of your component
-network::GetInstance()->AddListener(PacketType::CLIENT_SHIP_MOVEMENT, this)
-```
-
 ## Packet types
 PacketTypes can be created by everyone but have to be strictly documented here. 
 https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview
  
 
-# Incomming messages
+# Incoming messages
 
-Add the following function to the class. This function is called when packets are send from the server to the client.
+We can receive messages in every class by listening to the Network interface. Therefor we have to implement the INetworkListener interface.
+
+Extend the class with INetworkListener. For example:
+```
+class ConnectionMenu : public INetworkListener
+```
+
+Adding this interface forces us to add the following function to our class. This function is called when packets are received through the network.
 
 ```
-//Header
 void HandleNetworkMessage(NetworkPacket packet);
+```
 
-//CPP - example
-HandleNetworkMessage(NetworkPacket packet)
+We will not automatically receive all network messages. We have to tell the Network interface to which [PacketTypes](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview) we want to receive.
+
+```
+Network::GetInstance()->AddListener(PacketType::CLIENT_JOIN, this);
+```
+
+We now receive CLIENT_JOIN packets. Now, in our `HandleNetworkMessage` we can unpack the packet and use it in our class.
+
+```
+void ConnectionMenu::HandleNetworkMessage(NetworkPacket packet)
 {
- .......... Need more information
+    if(packet.GetType() == PacketType::CLIENT_JOIN)
+    {
+         string playerName;
+         packet >> playerName;
+    }
 }
 ```
