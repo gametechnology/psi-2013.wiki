@@ -5,7 +5,7 @@ During startup of the game we have to say whether we are the server or a client.
 # Sending packages
 A class that needs to send information to the server, requires the following header:
 ```
-#include "../NetworkInterface.h"
+#include "NetworkInterface.h"
 ```
 
 
