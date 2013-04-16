@@ -35,7 +35,7 @@ myPacket << gear <<  accelaration; // float and integers can be added right afte
 myPacket << shipPosition; 	   //Vector 3 has to be added in one single line.
 
 //Send packet to server
-SendPacket(myPacket, false);
+Network::GetInstance()->SendPacket(myPacket, false);
 ```
 
 ## Packet types
