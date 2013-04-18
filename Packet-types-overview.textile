@@ -2,12 +2,22 @@ Every packet you send across the network has a `PacketType`. This way we know wh
 
 To see how to create and receive a `NetworkPacket`, please look at the "network tutorial":https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface.
 
+h2. Adding a packet type
+
+If you need some information send across the network that currently is not send, please first if a packet type can be altered to suit your needs. Contact the team/person who made the packet and see if that packet type can be modified. Be sure to *never* alter an packet type without contacting the person who made it. 
+
+To create a new packet type you need to know if you send this packet as a server, or as a client. Once you've done that, you need to do *three things*.
+
+* Add it to the <code>PacketType</code> enumeration in the <code>Network.h</code> in the Engine project file. 
+* Add it to switch in the <code>getPacketTypeName</code> function just below the <code>PacketType</code> enumeration. Be sure the that string you return it exactly the same as the PacketType name.
+* Add documentation below.
+
 h2. Client to Server
 
 |_. Packet name |_. Info |_. Data |_. Created by team |
-| CLIENT_JOIN | Try to join the server. | string - playerName | not determined |
+| CLIENT_JOIN | Try to join the server. | string - playerName | Team 6 (Bas Roding) |
 
 h2. Server to Client
 
 |_. Packet type |_. Info |_. Data |_. Created by team|
-| SERVER_DISCONNECTED_MEMBER | Sent to all clients that a member has disconnected| string - playerName| not determined |
+| SERVER_DISCONNECTED_MEMBER | Sent to all clients that a member has disconnected| string - playerName| Team 6 (Bas Roding) |
