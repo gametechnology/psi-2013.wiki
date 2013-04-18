@@ -1,6 +1,23 @@
 # Server or client
 During startup of the game we have to say whether we are the server or a client.
-...... needs more info......
+
+Include the network interface header.
+```
+#include "NetworkInterface.h"
+```
+
+Before the game engine is running, we specify if we are the server or the client. 
+
+If you are the client:
+```
+Network::GetInstance()->InitializeClient("192.168.128.12"); // replace with servers IP address
+```
+
+If you are the Server:
+```
+Network::GetInstance()->InitializeServer(16); //max players
+```
+
 
 # Sending packages
 A class that needs to send information to the server, requires the following header:
