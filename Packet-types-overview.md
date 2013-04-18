@@ -1,7 +1,7 @@
 # Client to Server
 Packet type| Reliable | Info | Data | Team
 ----|------|----|------|----
-CLIENT_JOIN | True| Sent when client tries to join the server. The username is now know for the server.| string - playerName| not determined
+CLIENT_JOIN | True| Sent when client tries to join the server. | string - playerName| not determined
 
 
 # Server to Client
