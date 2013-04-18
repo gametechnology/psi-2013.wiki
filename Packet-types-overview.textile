@@ -12,10 +12,15 @@ To create a new packet type you need to know if you send this packet as a server
 * Add it to switch in the <code>getPacketTypeName</code> function just below the <code>PacketType</code> enumeration. Be sure the that string you return it exactly the same as the PacketType name.
 * Add documentation below. In the info field, try to supply information like, when is the packet gonna be send. Be sure to add yourself to the 'Created by team' field.
 
+h2. PacketType validation
+
+These PacketTypes are the heart of our network system. Therefor if a client connects to the server, we need to make sure they make use of the exact same PacketTypes and speak the same language. We do this with a checksum of all the PacketType names. If only a single character in a PacketType name differs from the server his PacketTypes, the client will be rejected. You can get the PacketType checksum through <code>Network::GetInstance()->GetPacketTypeChecksum()</code>. This number will be send by the client when he wants to join the server. The server checks it with his own checksum to see if it matches.
+
 h2. Client to Server
 
 |_. Packet name |_. Info |_. Data |_. Created by team |
-| CLIENT_JOIN | Try to join the server. | string - playerName | Team 6 (Bas Roding) |
+| CLIENT_JOIN | Try to join the server. | string - Player name
+uint - PacketTypes checksum| Team 6 (Bas Roding) |
 
 h2. Server to Client
 
