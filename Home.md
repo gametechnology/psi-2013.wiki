@@ -6,7 +6,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [[Class Descriptions]]
 
-[[Nieuwe Game Engine]]
+[[New Game Engine]]
 
 [[Game Engine]]
 
