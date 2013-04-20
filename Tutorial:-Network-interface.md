@@ -15,7 +15,7 @@ Network::GetInstance()->InitializeClient("192.168.128.12"); // replace with serv
 
 If you are the Server:
 ```
-Network::GetInstance()->InitializeServer(16); //max players
+Network::GetInstance()->InitializeServer();
 ```
 
 
@@ -48,8 +48,7 @@ float acceleration	= 3.6;
 Vec3 shipPosition 	= Vec3(3.2, 4.5, 5.8);
 
 //Inside the update
-myPacket << gear <<  accelaration; // float and integers can be added right after each other.
-myPacket << shipPosition; 	   //Vector 3 has to be added in one single line.
+myPacket << gear <<  accelaration << shipPosition; 	 
 
 //Send packet to server
 Network::GetInstance()->SendPacket(myPacket, false);
