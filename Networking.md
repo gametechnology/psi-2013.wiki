@@ -3,11 +3,12 @@
 ## Tutorials
 [Network interface](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
 
+## PacketTypes overview
+[Network Protocol](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
+
 ## Initial Research
 [Research](https://github.com/gametechnology/psi-2013/wiki/NET-Research)
 
-## PacketTypes overview
-[Network Protocol](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
 
 ## Integration in Game Engine
 [Overview and plan](https://github.com/gametechnology/psi-2013/wiki/NET-Integration-in-Game-Engine) (deprecated)
