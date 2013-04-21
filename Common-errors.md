@@ -10,3 +10,7 @@ Access through irr::core::vector3df
 **Error on map**<br />
 make sure to use the right map include. Irrlicht has a map and std has a map. 
 Use irr::core::map for irrlicht map and use std::map if you want to use std map so there is no comfusion for the compiler.
+
+**adding IrrlichtNode**<br />
+`IrrlichtNode *model = new IrrlichtNode( irr::io::path("../assets/sydney.md2"));
+addComponent(model);`
