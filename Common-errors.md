@@ -4,5 +4,5 @@ transform->position = **&**irr::core::vector3df(0,0,0);
 
 Game shouldn't be accessed via Game::something, but via this->game->something.
 
-**Error on vector3df**
+**Error on vector3df**<br />
 Access through irr::core::vector3df
