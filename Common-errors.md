@@ -13,5 +13,4 @@ Use irr::core::map for irrlicht map and use std::map if you want to use std map 
 
 **adding IrrlichtNode**<br />
 `IrrlichtNode *model = new IrrlichtNode( irr::io::path("../assets/sydney.md2")); 
-
 addComponent(model);`
