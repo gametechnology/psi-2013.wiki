@@ -15,3 +15,5 @@ To create a new packet type you need to know if you send this packet as a server
 h2. PacketType validation
 
 These PacketTypes are the heart of our network system. Therefor if a client connects to the server, we need to make sure they make use of the exact same PacketTypes and speak the same language. We do this with a checksum of all the PacketType names. If only a single character in a PacketType name differs from the server his PacketTypes, the client will be rejected. You can get the PacketType checksum through <code>Network::GetInstance()->GetPacketTypeChecksum()</code>. This number will be send by the client when he wants to join the server. The server checks it with his own checksum to see if it matches.
+
+For a complete list of all the PacketType's, look at the "PacketType overview":https://github.com/gametechnology/psi-2013/wiki/PacketType-overview.
