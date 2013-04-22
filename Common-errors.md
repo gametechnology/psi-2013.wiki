@@ -2,6 +2,7 @@
 the location of position has changed. You need to use 
 transform->position = **&**irr::core::vector3df(0,0,0);
 
+**How you need to call Game**
 Game shouldn't be accessed via Game::something, but via this->game->something.
 
 **Error on vector3df**<br />
@@ -20,3 +21,13 @@ addComponent(model);
 **addComponent and addChild**
 If you want to add an entity, you can use addChild. <br />
 To add a component, you can use addComponent.
+
+**Access transform options (Like position->set();)**
+You now need to access this like: 
+```
+this->transform->position->set()
+```
+Instead of 
+```
+this->position.set(); 
+```
