@@ -2,4 +2,6 @@ Op dit moment zijn wij druk bezig met het maken van de nieuwe Game Engine. Op de
 
 [[Difference Component and Entity]]
 
+[[How the game starts]]
+
 [[Common errors]]
