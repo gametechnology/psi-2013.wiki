@@ -1,9 +1,11 @@
 # Networking
 
 ## Tutorials
-[Network interface](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
+[Network interface (receiving and sending network messages)](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
 
-[Packet types](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
+[Packet types 101](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
+
+[## Network protocol](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
 
 ## Initial Research
 [Research](https://github.com/gametechnology/psi-2013/wiki/NET-Research)
