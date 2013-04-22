@@ -3,6 +3,7 @@ h2. Client to Server
 |_. Packet name |_. Info |_. Data |_. Created by team |
 | CLIENT_JOIN | Try to join the server. | string - Player name
 uint - PacketTypes checksum| Team 6 (Bas Roding) |
+| CLIENT_SHIP_MOVEMENT | Moves the players ship. | Vec3 - position, Vec3 orientation, Vec3 acceleration, Vec3 angularAcceleration, PacketTypes checksum| Team 2 (Jorn Theunissen) |
 
 h2. Server to Client
 
