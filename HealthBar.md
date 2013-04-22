@@ -14,5 +14,5 @@ No, when you create a HealthBar you give it not only a position, but also a poin
 HealthBar draws the pips in a for 
 
 ##TODO
-The constructor could use a lot more arguments such as color, size of pips, and floats, maybe use non absolute values.
+The constructor could use a lot more arguments such as color, size of pips, and floats, maybe use non absolute values (aka percentages).
 Hit me up if you need anything new implemented.  -Silvan
