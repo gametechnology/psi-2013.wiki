@@ -33,3 +33,5 @@ Instead of
 ```
 this->position.set(); 
 ```
+**Addchild**
+AddChild moet gebeuren in de onAdd of de tijdens de update loop. 
