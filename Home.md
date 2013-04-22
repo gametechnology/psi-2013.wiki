@@ -48,7 +48,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 
 [How to setup a User Interface] (https://github.com/gametechnology/psi-2013/wiki/Setting-Up-A-User-Interface)
 
-[How to setup client networking] (https://github.com/gametechnology/psi-2013/wiki/Tutorial:-how-to-setup-client-networking)
+[How to setup client networking] (https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
 
 
 
