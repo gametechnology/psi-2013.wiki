@@ -6,8 +6,9 @@ h2. Adding a packet type
 
 If you need some information send across the network that currently is not send, please first if a packet type can be altered to suit your needs. Contact the team/person who made the packet and see if that packet type can be modified. Be sure to *never* alter an packet type without contacting the person who made it. 
 
-To create a new packet type you need to know if you send this packet as a server, or as a client. Once you've done that, you need to do *three things*.
+To create a new packet type you need to know if you send this packet as a server, or as a client. Once you've done that, you need to do *four things*.
 
+* Think of a PacketType. If the packet if send *by the server*, use the <code>SERVER_</code> prefix, if send *by the client*, use the <code>CLIENT_</code> prefix.
 * Add it to the <code>PacketType</code> enumeration in the <code>Network.h</code> in the Engine project file. 
 * Add it to switch in the <code>getPacketTypeName</code> function just below the <code>PacketType</code> enumeration. Be sure the that string you return it exactly the same as the PacketType name.
 * Add your PacketType in the "PacketType overview":https://github.com/gametechnology/psi-2013/wiki/PacketType-overview. In the info field, try to supply information like, when is the packet gonna be send. Be sure to add yourself to the 'Created by team' field.
