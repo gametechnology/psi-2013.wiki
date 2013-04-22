@@ -1,7 +1,7 @@
 # Networking
 
 ## Network Protocol
-[PacketType overview](https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview)
+[PacketType overview](https://github.com/gametechnology/psi-2013/wiki/PacketType-overview)
 
 ## Tutorials
 [Network interface (receiving and sending network messages)](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
