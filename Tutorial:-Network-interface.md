@@ -28,8 +28,8 @@ A class that needs to send information to the server, requires the following hea
 
 Your class needs a network packet that stores all the information about that class. This packet is then send to the server. 
 ```
-//In header
-NetworkPacket myPacket;
+//In CPP
+NetworkPacket movementPacket = NetworkPacket(PacketType::MESSAGE_EXAMPLE);
 ```
 
 The following function can be used in your class to send a packet to the server.
