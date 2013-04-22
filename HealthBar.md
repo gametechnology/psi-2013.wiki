@@ -11,8 +11,8 @@ addComponent(healthBar);
 ##How does it work?
 Magic. 'nuff said.
 No, when you create a HealthBar you give it not only a position, but also a pointer to the int whose value you want to draw.
-HealthBar draws the pips in a for loop. 
+HealthBar draws the pips in a for 
 
-##Impediments
-Right now it's not complete. The constructor could use a lot more arguments such as color, size of pips, and floats, maybe use non absolute values.
+##TODO
+The constructor could use a lot more arguments such as color, size of pips, and floats, maybe use non absolute values.
 Hit me up if you need anything new implemented.  -Silvan
