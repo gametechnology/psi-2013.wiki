@@ -10,7 +10,7 @@ To create a new packet type you need to know if you send this packet as a server
 
 * Add it to the <code>PacketType</code> enumeration in the <code>Network.h</code> in the Engine project file. 
 * Add it to switch in the <code>getPacketTypeName</code> function just below the <code>PacketType</code> enumeration. Be sure the that string you return it exactly the same as the PacketType name.
-* Add documentation below. In the info field, try to supply information like, when is the packet gonna be send. Be sure to add yourself to the 'Created by team' field.
+* Add your PacketType in the "PacketType overview":https://github.com/gametechnology/psi-2013/wiki/PacketType-overview. In the info field, try to supply information like, when is the packet gonna be send. Be sure to add yourself to the 'Created by team' field.
 
 h2. PacketType validation
 
