@@ -2,7 +2,7 @@ Name: Merlijn Blekemolen
 
 Email: merlijn.blekemolen@hva.nl
 
-Phone Number: 06 15202612
+Phone Number: -
 
 ***
 
