@@ -56,7 +56,7 @@ Network::GetInstance()->SendPacket(myPacket, false);
 
 ## Packet types
 PacketTypes can be created by everyone but have to be strictly documented here. 
-https://github.com/gametechnology/psi-2013/wiki/Packet-types-overview
+[Packet overview](https://github.com/gametechnology/psi-2013/wiki/PacketType-overview)
  
 
 # Incoming messages
