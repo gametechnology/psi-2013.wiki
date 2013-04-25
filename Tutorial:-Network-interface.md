@@ -51,7 +51,7 @@ Vec3 shipPosition 	= Vec3(3.2, 4.5, 5.8);
 myPacket << gear <<  accelaration << shipPosition; 	 
 
 //Send packet to server
-Network::GetInstance()->SendPacket(myPacket, false);
+Network::GetInstance()->SendServerPacket(myPacket, false);
 ```
 
 ## Packet types
