@@ -34,7 +34,7 @@ NetworkPacket movementPacket = NetworkPacket(PacketType::MESSAGE_EXAMPLE);
 
 The following function can be used in your class to send a packet to the server.
 ```
-void Network::GetInstance()->SendPacket(NetworkPacket packet, const bool reliable)
+void Network::GetInstance()->SendServerPacket(NetworkPacket packet, const bool reliable)
 ```
 
 This function allows you to send a network packet to the server. When the packet needs to arrive with outmost precision, you want to reliable to true.
