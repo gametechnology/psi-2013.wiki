@@ -17,5 +17,3 @@
 [Overview and plan](https://github.com/gametechnology/psi-2013/wiki/NET-Integration-in-Game-Engine) (deprecated)
 
 [Network Integration, part deux](https://github.com/gametechnology/psi-2013/wiki/Network-Overview,-part-deux)
-
-[Tutorial: Networking for clients](https://github.com/gametechnology/psi-2013/wiki/Tutorial:-Network-interface)
