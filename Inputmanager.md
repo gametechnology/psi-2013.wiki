@@ -1,4 +1,4 @@
-The InputManager handles keyboard and mouse input. It is implemented into the game engine and you can call it with **Game::input**.
+The InputManager handles keyboard and mouse input. It is implemented into the game engine and you can call it with **game->input** or **getGame()->input**.
 
 Use the functions
 
