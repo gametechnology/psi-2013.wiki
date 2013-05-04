@@ -9,4 +9,4 @@ h2. Server to Client
 
 |_. Packet type |_. Info |_. Data |_. Created by team|
 | SERVER_DISCONNECTED_MEMBER | Sent to all clients that a member has disconnected| string - playerName| Team 6 (Bas Roding) |
-|SERVER_ENEMY (currently only in EnemyAI branch)| Sent to all clients every 50 updates, contains all the enemies, adds or removes enemies at client | (currently irr array will be set to std list) irr Array Enemy- enemyList | Team 4 (Hugo Mater) |
+|SERVER_ENEMY (currently only in EnemyAI branch)| Sent to all clients every 50 updates, contains all the enemies, adds or removes enemies at client | std::vector holding:Enemy - enemyList | Team 4 (Hugo Mater) |
