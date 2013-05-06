@@ -2,3 +2,5 @@ Here is the Changelog for the developmentbranche. If you merge or commit somethi
 
 ## Example
 **06-05-2013 19:53** Fixed errors in the Sectors, because of the new engine, you can find these in: [[Common-Errors]]
+
+# Changelog
