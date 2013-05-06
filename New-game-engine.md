@@ -8,5 +8,7 @@ Op dit moment zijn wij druk bezig met het maken van de nieuwe Game Engine. Op de
 
 There are also template files to help you create Entities and Components. You can find them here: 
 
-* [[Template Entity]]
-* [[Template Component]]
+* [[EntityTemplate.cpp]]
+* [[EntityTemplate.h]]
+* [[ComponentTemplate.cpp]]
+* [[ComponentTemplate.h]]
