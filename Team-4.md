@@ -17,7 +17,8 @@ Sprint 3: Fighting
 ![Kunagi Sprint 3]
 (https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=b4791e35-eff2-416e-b5db-018097b69dad&width=811&height=270)
 
-Sprint 4:
+Sprint 4: Collision Detection and Handling, Enemy AI, and Win/Lose
+![Kunagi Sprint 3](https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=a6249fff-53cb-49df-a037-0e7c23d5529b&width=811&height=270)
 
 ***
 
