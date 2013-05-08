@@ -4,4 +4,4 @@ Here is the Changelog for the developmentbranche. If you merge or commit somethi
 **06-05-2013 19:53** Fixed errors in the Sectors, because of the new engine, you can find these in: [[Common-Errors]]
 
 # Changelog
-**06-05-2013 19:53** HudHelpText has button functionality implemented. Not sure if the HudHelpText will be completed because it's not one of the points this sprint.  *Silvan Herrema*
+**09-05-2013 01:14** HudHelpText has button functionality implemented. Not sure if the HudHelpText will be completed because it's not one of the points this sprint.       *-Silvan Herrema*
