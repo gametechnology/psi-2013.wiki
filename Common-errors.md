@@ -34,4 +34,10 @@ Instead of
 this->position.set(); 
 ```
 **Addchild**
-AddChild moet gebeuren in de onAdd of de tijdens de update loop. 
+AddChild can only be called in OnAdd or Update. In a constructor it will break things.
+
+**AddComponent**
+Component can only be called in OnAdd or Update. In a constructor it will break things.
+
+**GetGame()**
+To get an instance of the game (to get input or the guiEnv), you need to call getGame(). GetGame can't be called in the constructor, because when the constructor is called, the game might not exist yet.
