@@ -43,6 +43,8 @@ mapGen.setBalanceChances(chances);
 
 To be able to test all the functionalities you can start a game with a map that is always the same in every game. The map looks like this:
 
+```
 HomeBlue <--> Empty Sector <--> HomeRed
+```
 
 You can start the game in the menu by pressing the button 'Start Test Game'.
