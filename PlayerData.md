@@ -8,7 +8,7 @@ _Boolean; flag is true if player is local._
 _Integer; to recognise which player it is._
 
 **ipAddress**
-_String*; the ip address of the player._
+_String; the ip address of the player._
 
 **teamID**
 _Integer; team number the player is attached to._
