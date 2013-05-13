@@ -4,6 +4,7 @@ h2. Client to Server
 | CLIENT_JOIN | Try to join the server. | string - Player name
 uint - PacketTypes checksum| Team 6 (Bas Roding) |
 | CLIENT_SHIP_MOVEMENT | Moves the players ship. | Vec3 position, Vec3 orientation, Vec velocity Vec3 acceleration, Vec3 angularAcceleration, Vec3 angularVelocity | Team 2 (Jorn Theunissen) |
+| CLIENT_SWITCH_STATION| Client requests to switch stations | int StationType | Team 6 (Bas Roding) |
 
 h2. Server to Client
 
