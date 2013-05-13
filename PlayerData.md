@@ -1,4 +1,4 @@
-_Player information will be stored in the class PlayerData and is the information that needs to be networked._
+_PlayerData stores player related data, including those that should be networked._
 
 #Variables
 **localFlag**
