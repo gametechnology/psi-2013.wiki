@@ -3,4 +3,15 @@ The UML Diagram of the total project:
 ![Project UML](http://i944.photobucket.com/albums/ad282/simonkarman/CompleteUMLschemeon16may.png~original)
 
 Individual Diagrams:
-{{UMLSSprint4}}
+
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
+
+[[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
+
+[[Team 3 UML Classes diagram | UML-&-Description-Team3-Sprint4]]
+
+[[Team 4 UML Classes diagram | UML-&-Description-Team4-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
