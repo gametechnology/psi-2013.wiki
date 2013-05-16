@@ -21,16 +21,25 @@ The BackButton class generates a button through the GUI Environment class. Along
 a Event Receiver which listens for a mouse click on the button.
 
 __WeaponStation__
-
+The WeaponStation class is a empty shell of where the functionality of the weapon station will be placed in. This class still has to be made.
 
 __HelmStation__
+The HelmStation class is a empty shell of where the functionality of the helm station will be placed in. This class still has to be made.
 
 __WeaponCameraMover__
+The WeaponCameraMover class has been deleted in the current code base.
 
 __InputManager__
+The InputManager class declares all the different keyboard and mouse buttons and uses an event receiver to 
+set the booleans of the isPressed of the buttons to true if they are pressed.
 
 __Camera__
+The Camera class creates a new camera node, and uses the Irrlight Scene Manager to add it to the scene.
 
 __MainMenuScene__
+The MainMenuScene is the first scene the player gets to see when he/she starts the game. First a window is
+created with the use of GUI Environment, then buttons are added for the player to join or create a game.
+Then labels are added, along with edit boxes. An Event Receiver is used to get the player input. And a method for handling network messages. This class also clears the GUI Environment when a game is started and deactivates the MainMenuScene before adding the GameScene.
 
 __MainMenuEventReceiver__
+The MainMenuEventReceiver class is used as a custom Event Receiver for handling the Join, Create and Start game button in the MainMenuScene, and process their functionality.
