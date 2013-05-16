@@ -21,7 +21,7 @@ A pointer to _totalHealth is given to a hud composite in onAdd() and init()
 
 _totalHealth seems to be Max health.
 
-`
+``
 void Station::updateHealth()
 {
 	if(!this->getStationDestroyed())
@@ -36,7 +36,7 @@ void Station::updateHealth()
 		}
 	}
 }
-`
+``
 
 ## Inherit Stations
 All the station inherit from station, they have a reference of the ship and they can acces to the method getHealth for all the other stations.
