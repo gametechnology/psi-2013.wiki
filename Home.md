@@ -5,7 +5,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 - if you are not sure where to place your documentation please see this [Index Description](https://github.com/gametechnology/psi-2013/wiki/Index-Description)
 
 ## UML
-[[Project UML | All team Project UML Diagram]]
+[[All team Project UML Diagram | Project UML]]
 
 [[Team 1 UML Classes diagram | UML-&-Description-Stations-Sprint4]]
 
