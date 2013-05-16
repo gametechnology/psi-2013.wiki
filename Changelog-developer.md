@@ -7,3 +7,5 @@ Here is the Changelog for the developmentbranche. If you merge or commit somethi
 **09-05-2013 01:14** HudHelpText has button functionality implemented. Not sure if the HudHelpText will be completed because it's not one of the points this sprint.       *-Silvan Herrema*
 
 **16-05-2013 10:44** merged ShipTransfer with developer. The ship is now created in GameScene. I had to change ship a bit by calling the init of the stations after they're created. Also moved the code in the init() of ship to the onAdd() of ship, because the init() isn't called properly.    *-Stijn Groothuis*
+
+**16-05-2013 12:50** UML scene added to wiki as well and Engine UML Scheme is separated [[Project UML]] *-Simon Karman together with Matti Groot*
