@@ -9,9 +9,11 @@ De classes die sprint 1,2 en 3 zijn gemaakt door Team 5 in het onderstaande UML 
 #Classes
 
 __HudComposite__
-
+The HudComposite class holds the reference's to the HealthBar(s) and the BackButton.
+Along with that this class adds those as components.
 
 __HealthBar__
+The HealthBar 
 
 __BackButton__
 
