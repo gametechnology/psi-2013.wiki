@@ -7,7 +7,7 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 ## UML
 [[All team Project UML Diagram | Project UML]]
 
-[[Team 1 UML Classes diagram | UML-&-Description-Stations-Sprint4]]
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
 
 [[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
 
