@@ -30,4 +30,4 @@ functionality.
 
 __SceneManager__
 The Scene Manager hold all the scene's and activates/updates/draws the current scene. It can also
-delete the current scene, deleting all it's objects.
+delete the current scene, deleting all its objects.
