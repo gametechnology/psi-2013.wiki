@@ -1,6 +1,10 @@
 The UML Diagram of the total project:
 
-![Project UML](http://i944.photobucket.com/albums/ad282/simonkarman/CompleteUMLschemeon16may.png~original)
+__The Game and Network Diagram__
+![Project UML](http://i944.photobucket.com/albums/ad282/simonkarman/team5_1-2.png~original)
+
+__The Engine Diagram__
+![Engine UML](http://i944.photobucket.com/albums/ad282/simonkarman/EngineUMLSchemeon16may.png~original)
 
 __Individual Diagrams:__
 
