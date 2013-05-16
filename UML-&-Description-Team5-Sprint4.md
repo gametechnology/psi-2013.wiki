@@ -4,3 +4,23 @@ De classes die sprint 1,2 en 3 zijn gemaakt door Team 5 in het onderstaande UML 
 
 ![UML Diagram Image]
 (http://i944.photobucket.com/albums/ad282/simonkarman/team5_2en3.png~original)
+
+#Classes
+
+__HudComposite__
+
+__HealthBar__
+
+__BackButton__
+
+__WeaponStation__
+
+__HelmStation__
+
+__WeaponCameraMover__
+
+__InputManager__
+
+__Camera__
+
+
