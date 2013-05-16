@@ -41,7 +41,7 @@ __Individual Diagrams:__
 
 [Old Health System](https://github.com/gametechnology/psi-2013/wiki/Current-Health-System)
 
-[New Health System]()
+[New Health System](https://github.com/gametechnology/psi-2013/wiki/New-Health-System)
 
 ## Sprints
 
