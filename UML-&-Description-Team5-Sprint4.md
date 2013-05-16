@@ -10,6 +10,7 @@ De classes die sprint 1,2 en 3 zijn gemaakt door Team 5 in het onderstaande UML 
 
 __HudComposite__
 
+
 __HealthBar__
 
 __BackButton__
@@ -24,4 +25,6 @@ __InputManager__
 
 __Camera__
 
+__MainMenuScene__
 
+__MainMenuEventReceiver__
