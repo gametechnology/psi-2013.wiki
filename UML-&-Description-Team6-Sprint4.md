@@ -7,14 +7,8 @@ De classes die sprint 1,2 en 3 zijn gemaakt door Team 6 in het onderstaande UML 
 
 #Classes
 
-__Game__
+__Network__
+The Network Class hold information about the client and server adresss. It is also the class that receives all the UDP messages and it will distribute those messages allong all listners.
 
-__Composite__
-
-__Component__
-
-__Entity__
-
-__Scene__
-
-__SceneManager__
+__NetworkPacket__
+A packet that can be send through the network.
