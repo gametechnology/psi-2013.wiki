@@ -1,6 +1,4 @@
-UML-Team3-Sprint4
-
-De classes die sprint 1,2 en 3 zijn gemaakt door Team 3 in het onderstaande UML diagram:
+_The classes made by team 3 during the first three sprints are collected in the following UML diagram._
 
 ![UML Diagram Image]
 (http://i1273.photobucket.com/albums/y409/MattiGroot/CompleteUMLscheme3_zps948e3038.png)
@@ -8,26 +6,27 @@ De classes die sprint 1,2 en 3 zijn gemaakt door Team 3 in het onderstaande UML 
 #Classes
 
 __Game__
-This is the class where the main GameLoop resides. This class creates a new InputManager,
-Device, Driver and GuiEnvironment. This class get's added to the SceneManager.
-In the Game loop are two debug statements (K & V). One for showing the scene hierarchy and
+
+This is the class where the main _GameLoop_ resides. This class creates a new _InputManager_,
+_Device_, _Driver_ and _GuiEnvironment_. This class get's added to the _SceneManager_.
+In the _GameLoop_ are two debug statements (K & V). One for showing the scene hierarchy and
 the other for switching draw sequence.
 
 __Composite__
-This is the base class for the shared variables and functions of the Component and Entity class.
+This is the base class for the shared variables and functions of the _Component_ and _Entity_ class.
 There is no extra functionality for this class.
 
 __Component__
-Encapsulates the working functionality that can be applied to an entity.
+Encapsulates the working functionality that can be applied to an _Entity_.
 
 __Entity__
 An object in the game that can have components and always has a transform component, thus it 
 has a location and orientation in the game world.
 
 __Scene__
-The scene holds all the entity's, and via the Scene Manager it can draw and update all of their
+The scene holds all the entities, and via the _SceneManager_ it can draw and update all of their
 functionality.
 
 __SceneManager__
-The Scene Manager hold all the scene's and activates/updates/draws the current scene. It can also
-delete the current scene, deleting all its objects.
+The _SceneManager_ hold all the scenes and activates/updates/draws the current _Scene_. It can also
+delete the current _Scene_, deleting all its objects.
