@@ -13,11 +13,15 @@ The HudComposite class holds the reference's to the HealthBar(s) and the BackBut
 Along with that this class adds those as components.
 
 __HealthBar__
-The HealthBar 
+The HealthBar class generates a progressbar used for Health and Energy. It uses the draw2DImage 
+method from the GUI Environment for this.
 
 __BackButton__
+The BackButton class generates a button through the GUI Environment class. Along with that there is 
+a Event Receiver which listens for a mouse click on the button.
 
 __WeaponStation__
+
 
 __HelmStation__
 
