@@ -7,6 +7,20 @@ An index for all pages. For a full list of pages, select "Pages" at the top of y
 ## UML
 [[All team Project UML Diagram | Project UML]]
 
+__Individual Diagrams:__
+
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
+
+[[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
+
+[[Team 3 UML Classes diagram | UML-&-Description-Team3-Sprint4]]
+
+[[Team 4 UML Classes diagram | UML-&-Description-Team4-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
+
 ## Documentation
 
 [[Class Descriptions]]
