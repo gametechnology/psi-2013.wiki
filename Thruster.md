@@ -5,9 +5,9 @@ The thruster is an [[entity]] that adds forces to the ship object. Depending on 
 ## Adding a thruster
 This is how you add a thruster.
 ```
-thrusters[0] = new Thruster(this, vector3df(0,0, -4), vector3df(0,0, -4), &inertiaMatrix);
+thrusters[0] = new Thruster(vector3df(0,0, -4), vector3df(0,0, -4), &inertiaMatrix);
 ```
-The first argument is the parent. The second is the position relative to the ship, the second is the direction of the force, and the last is the inertia matrix. 
+The first argument is the position relative to the ship, the second is the direction of the force.
 
 # ShipMover
 The shipmover is the [[component]] that moves the ship according to the forces gained from the thrusters. This  component also handles the input for the thrusters.
@@ -27,6 +27,8 @@ if(eventReceiver.IsKeyDown(KEY_KEY_D)){
 	ShipMover::angularAcceleration += (thrusters[2]->angularAccelaration * 0.0001);
 }
 ```
-
+##How does it work?
+The ShipMover is well documented, you can always check the class for reference. 
+It gets the input, checks what (local)forces needs to be added (through the thrusters), and transforms the local forces to world forces by using the ships own rotation.
 ##Future
-The ShipMover still needs it's own axis, because the linear and angular forces calculated by the Thruster are local. And the ship properties are as far as I know local.
+The ShipMover doesn't work yet. The input forces can't get added from the thrusters, and I'm not sure the rotation function works.
