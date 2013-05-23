@@ -14,3 +14,37 @@ The example below demonstrates how the text is changed from the Ship class:
 The second example shows how the text can be modified from a station:
 
 `((Ship*)parent)->help->setHelpText(L"todo: Exit station: 'Esc'");`
+
+## Current texts
+The current texts that are being displayed are (ordered by their location):
+
+General:
+* Press 'P' to show help
+
+Ship map
+* Move your player with 'WASD
+* Press 'E' to enter a station
+
+Power station
+* Exit station: 'Esc'
+
+Helm station
+* Forward: 'W'
+* Backwards: 'S'
+* Roll left: 'A'
+* Roll right: 'D'
+* Pitch up: 'down'
+* Pitch down: 'up'
+* Jaw left: 'left'
+* Jaw right: 'right'
+* Exit station: 'Esc'
+
+Navigation station
+* Exit station: 'Esc'
+
+Weapon station
+* Shoot: 'space'
+* Exit station: 'Esc'
+
+Defense station
+* Exit station: 'Esc'
