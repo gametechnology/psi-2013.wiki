@@ -6,6 +6,8 @@ Op dit moment zijn wij druk bezig met het maken van de nieuwe Game Engine. Op de
 
 [[Common errors]]
 
+[HandleMessages](https://github.com/gametechnology/psi-2013/wiki/HandleMessages)
+
 There are also template files to help you create Entities and Components. You can find them here: 
 
 * [[EntityTemplate.cpp]]
