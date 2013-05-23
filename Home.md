@@ -37,7 +37,7 @@ __Individual Diagrams:__
 
 [[Flocking research]]
 
-[[Build Server]]`
+[[Build Server]]
 
 [Old Health System](https://github.com/gametechnology/psi-2013/wiki/Current-Health-System)
 
