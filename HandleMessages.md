@@ -8,7 +8,8 @@ void handleMessage(unsigned int message, void* data);
 //CPP
 void Station::handleMessage(unsigned int message, void* data)
 {
-    switch(message == Message::Health)
+	if(message == Messages::HEALTH) //requires #include "Messages.h"
+		health += *((int*)(data)); 
 }
 ```
 
@@ -22,4 +23,11 @@ enum Messages {
 	POWER,
 	SHIELD
 };
+```
+
+If you want to send a message to a entity, composite or component, then you simply call the handleMessage method:
+```
+    int powerIncrease = 10;
+    //Remember to cast to void pointer
+    _powerComponent->handleMessage(Messages::POWER, (void*)(&powerIncrease)); 
 ```
