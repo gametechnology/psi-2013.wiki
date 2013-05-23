@@ -26,6 +26,8 @@ Ship map
 * Press 'E' to enter a station
 
 Power station
+* Select a station by clicking on it's button
+* Give power to the selected station by adjusting the slider
 * Exit station: 'Esc'
 
 Helm station
