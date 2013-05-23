@@ -1,12 +1,27 @@
-# StationStats Component
-The StationStats class contains important information belonging to a station.
+# Components for Health, Power and Shield
+Stations or enemies can have components that contain and manage health, power or shild.
 * Power (Energy)
 * Health 
 * Shield
 
-The StationStats class is a component. We add the StationStats component to the Station class. That means that every station type has the stationcomponent. To access information from a station, do the following:
+So for instance the following components are added to the every station
 ```
-ship->station->_stationStats->health
-ship->station->_stationStats->power
-ship->station->_stationStats->shield
+ship->station->_HealthComponent->health
+ship->station->_PowerComponent->power
+ship->station->_ShieldComponent->shield
+```
+
+All 3 components have easy to use methods for increasing and decreasing its variable.
+```
+//increase
+void HealthComponent::increaseHealth(int health)
+{
+	(this->health + health) > maxHealth ? this->health = maxHealth : this->health + health;
+}
+
+//decrease
+void HealthComponent::decreaseHealth(int health)
+{
+	(this->health - health) < 0 ? this->health = 0 : this->health - health;
+}
 ```
