@@ -1,3 +1,43 @@
-UML team 4
-
+_The classes made by team 4 are collected in the following UML diagram._
 ![uml_diagram](http://i944.photobucket.com/albums/ad282/simonkarman/Enemies.png~original)
+
+#Classes
+##Entity
+
+The _Entity_ class is the base class for all game objects. It has functions for drawing, updating, adding and removing components and entities, handling messages.
+
+##Enemy
+
+The _Enemy_ class is the base class for all enemies that are (to be) implemented in the game. It has a wide range of variables and functions for different statistics and algorithms, including but not limited to health and damage, movement physics and AI, collision detection, line of sight, targets, and much more.
+
+##EnemyAsteroid
+
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. Because Asteroids are mindless it has basic AI.
+
+##EnemyDrone
+
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has a more advanced AI than an asteroid and has the chase and wander steering behaviours. It also contains a _StateSwitchDrone_ which handles switching between the different AI states.
+
+##EnemyFighter
+
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has more advanced AI than an asteroid and can set targets and fire a _Laser_ at them. It also uses _StateSwitchFighter_ which handles switching between the different AI states.
+
+##Laser
+
+A _Laser_ is a weapon that can be fired and will inflict damage on collision. It has a limited lifespan.
+
+##ObjectPool
+
+Holds a pool of objects that can be re-used.
+
+##StateSwitch
+
+A base class for switching different AI states. Holds the new, current and old state and different functions for setting, handling and updating the states.
+
+##StateSwitchFighter
+
+Extends _StateSwitch_ and is created specifically for _EnemyFighter_. It allows for different AI states to be set for a fighter.
+
+##StateSwitchDrone
+
+Extends _StateSwitch_ and is created specifically for _EnemyDrone_. It allows for different AI states to be set for a drone enemy.
