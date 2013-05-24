@@ -11,3 +11,5 @@ h2. Server to Client
 |_. Packet type |_. Info |_. Data |_. Created by team|
 | SERVER_DISCONNECTED_MEMBER | Sent to all clients that a member has disconnected| string - playerName| Team 6 (Bas Roding) |
 |SERVER_ENEMY | Sent to all clients every 50 updates, contains all the enemies, adds or removes enemies at client, also updates their position, velocity and rotation. | std::vector holding:Enemy - enemyList | Team 4 (Hugo Mater) |
+|SERVER_LASER | Sent to all clients every 50 updates | std::vector holding:Laser | Team 4 (Hugo Mater) |
+|SERVER_WINLOSE | Sent to all clients when one of the ships their health reaches 0 (currently when pressing Z) | int losingTeamId | Team 4 (Hugo Mater) |
