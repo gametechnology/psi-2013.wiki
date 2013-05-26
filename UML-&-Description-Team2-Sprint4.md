@@ -17,7 +17,7 @@ __GalaxyMap__
 
 The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors.
 
-__BasicMoveComponent__
+__BasicMoverComponent__
 
 A _BasicMoverComponent_ can be extended for more specific move components. It holds several variables and an update function, as well as a function to network packets.
 
