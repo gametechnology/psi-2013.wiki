@@ -5,7 +5,7 @@ _The classes made by team 1 during the first three sprints are collected in the 
 
 __Station__
 
-The _Station_ class is the base class for all of the game's stations; the unique stations extend this class for their specific implementations. This class also has the enumeration _StationType_. If one wishes to add a new unique station it should thus be extended from this class.
+The _Station_ class is the base class for all of the game's stations; the unique stations extend this class for their specific implementations. This class also has the enumeration _StationType_. If one wishes to add a new unique station it should thus be extended from this class. [[Further Reading | Station Description]]
 
 __StationType__
 
@@ -56,3 +56,5 @@ The _Ship_ class extends _Entity_. The _Ship_ holds all the stations and handles
 [[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
 
 [[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
+
+[[New Station | How to create a new station]]
