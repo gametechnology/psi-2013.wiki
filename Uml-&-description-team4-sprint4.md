@@ -45,3 +45,17 @@ implements _IStateSwitch_ and is created specifically for _EnemyFighter_. It all
 ##StateSwitchDrone
 
 implements _IStateSwitch_ and is created specifically for _EnemyDrone_. It allows for different AI states to be set for a drone enemy.
+
+#Further Reading
+
+[[Project UML]]
+
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
+
+[[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
+
+[[Team 3 UML Classes diagram | UML-&-Description-Team3-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
