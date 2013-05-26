@@ -8,19 +8,19 @@ The _Entity_ class is the base class for all game objects. It has functions for 
 
 ##Enemy
 
-The _Enemy_ class is the base class for all enemies that are (to be) implemented in the game. It has a wide range of variables and functions for different statistics and algorithms, including but not limited to health and damage, movement physics and AI, collision detection, line of sight, targets, and much more.
+The _Enemy_ class is the base class for all enemies that are (to be) implemented in the game. It has a wide range of variables and functions for different statistics and algorithms, including but not limited to health and damage, movement physics and AI, collision detection, line of sight, targets, and much more. [[Template | Enemy Template]]
 
 ##EnemyAsteroid
 
-This class extends the _Enemy_ class and is an enemy with specific variables and appearance. Because Asteroids are mindless it has basic AI.
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. Because Asteroids are mindless it has basic AI. [[Further Reading | Enemy Asteroid]]
 
 ##EnemyDrone
 
-This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has a more advanced AI than an asteroid and has the chase and wander steering behaviours. It also contains a _StateSwitchDrone_ which handles switching between the different AI states.
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has a more advanced AI than an asteroid and has the chase and wander steering behaviours. It also contains a _StateSwitchDrone_ which handles switching between the different AI states. [[Further Reading | Enemy Drone]]
 
 ##EnemyFighter
 
-This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has more advanced AI than an asteroid and can set targets and fire a _Laser_ at them. It also uses _StateSwitchFighter_ which handles switching between the different AI states.
+This class extends the _Enemy_ class and is an enemy with specific variables and appearance. It has more advanced AI than an asteroid and can set targets and fire a _Laser_ at them. It also uses _StateSwitchFighter_ which handles switching between the different AI states. [[Further Reading | Enemy Fighter]]
 
 ##Laser
 
