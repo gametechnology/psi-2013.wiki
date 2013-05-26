@@ -19,17 +19,17 @@ There is no extra functionality for this class. [[Further Reading | Composite]]
 
 __Component__
 
-Encapsulates the working functionality that can be applied to an _Entity_. [[Further Reading | Component]]
+Encapsulates the working functionality that can be applied to an _Entity_. [[Further Reading | Component]], [[Component vs Entity | Difference Component and Entity]]
 
 __Entity__
 
 An object in the game that can have components and always has a transform component, thus it 
-has a location and orientation in the game world.
+has a location and orientation in the game world. [[Further Reading | Entity]], [[Component vs Entity | Difference Component and Entity]]
 
 __Scene__
 
 The _Scene_ holds all the entities, and via the _SceneManager_ it can draw and update all of their
-functionality.
+functionality. [[Further Reading | Scene]]
 
 __SceneManager__
 
@@ -53,3 +53,5 @@ Extends _Component_ and is used for movement in a 3D environment.
 [[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
 
 [[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
+
+[[Game Engine]]
