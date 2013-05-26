@@ -6,6 +6,7 @@ uint - PacketTypes checksum| Team 6 (Bas Roding) |
 | CLIENT_SHIP_MOVEMENT | Moves the players ship. | Vec3 position, Vec3 orientation, Vec velocity Vec3 acceleration, Vec3 angularAcceleration, Vec3 angularVelocity | Team 2 (Jorn Theunissen) |
 | CLIENT_SWITCH_STATION| Client requests to switch stations | int StationType | Team 6 (Bas Roding) |
 | CLIENT_FIRE_LASER| When a client fires a laser it also sends a packet to the server so it also appears on the server | Laser laser | Team 4 (Hugo Mater) |
+| OTHER_SHIP_POSITION | Client sends to all other clients the position of his ship. Other clients have a RemoteShip object which listenes to this package, and sets its position accordingly. | vector3df | Team 3 (Tedo Sijses) |
 
 h2. Server to Client
 
