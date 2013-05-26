@@ -25,3 +25,16 @@ __ShipMover__
 
 The _ShipMover_ class extends _BasicMoverComponent_. It allows a _Ship_ to move in the 3D game world using several algorithms.
 
+#Further Reading
+
+[[Project UML]]
+
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
+
+[[Team 3 UML Classes diagram | UML-&-Description-Team3-Sprint4]]
+
+[[Team 4 UML Classes diagram | UML-&-Description-Team4-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
