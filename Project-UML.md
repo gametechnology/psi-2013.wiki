@@ -22,11 +22,11 @@ This class extends _Scene_ and represents the gameplay scene. When created it'll
 
 __GalaxyMap__
 
-The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors. It uses _MapGenerator_.
+The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors. It uses _MapGenerator_. [[Further Reading | GalaxyMap]]
 
 __MapGenerator__
 
-The _MapGenerator_ class extends _Entity_. This class is responsible for generating the game world and its different sectors, including but not limited to home sectors, solar systems and nebulas. It uses _MapSector_.
+The _MapGenerator_ class extends _Entity_. This class is responsible for generating the game world and its different sectors, including but not limited to home sectors, solar systems and nebulas. It uses _MapSector_. [[Further Reading | GalaxyMapGenerator]]
 
 __MapSector__
 
@@ -46,7 +46,7 @@ A _BasicMoverComponent_ can be extended for specific move components. It holds s
 
 __Station__
 
-The _Station_ class is the base class for all of the game's stations; the unique stations extend this class for their specific implementations. This class also has the enumeration _StationType_. If one wishes to add a new unique station it should thus be extended from this class.
+The _Station_ class is the base class for all of the game's stations; the unique stations extend this class for their specific implementations. This class also has the enumeration _StationType_. If one wishes to add a new unique station it should thus be extended from this class. [[Further Reading | Station Description]]
 
 __StationType__
 
@@ -94,11 +94,11 @@ This class extends _Entity_ and is HUD added to all stations. It has a _HealthBa
 
 __HealthBar__
 
-Extends _Component_. It's a health bar.
+Extends _Component_. It's a health bar. [[Further Reading | HealthBar]], [[Health System | Current Health System]]
 
 __BackButton__
 
-It's a button, that goes back when you press it.
+It's a button, that goes back when you press it. [[Further Reading | BackButton]]
 
 _*_ _Can't find code in latest build._
 
@@ -110,26 +110,26 @@ __Game__
 This is the class where the main _GameLoop_ resides. This class creates a new _InputManager_,
 _Device_, _Driver_ and _GuiEnvironment_. This class get's added to the _SceneManager_.
 In the _GameLoop_ are two debug statements (K & V). One for showing the scene hierarchy and
-the other for switching draw sequence.
+the other for switching draw sequence. [[Further Reading | Game]]
 
 __Composite__
 
 This is the base class for the shared variables and functions of the _Component_ and _Entity_ class.
-There is no extra functionality for this class.
+There is no extra functionality for this class. [[Further Reading | Composite]]
 
 __Component__
 
-Encapsulates the working functionality that can be applied to an _Entity_.
+Encapsulates the working functionality that can be applied to an _Entity_. [[Further Reading | Component]], [[Component vs Entity | Difference Component and Entity]]
 
 __Entity__
 
 An object in the game that can have components and always has a transform component, thus it 
-has a location and orientation in the game world.
+has a location and orientation in the game world. [[Further Reading | Entity]], [[Component vs Entity | Difference Component and Entity]]
 
 __Scene__
 
 The _Scene_ holds all the entities, and via the _SceneManager_ it can draw and update all of their
-functionality.
+functionality. [[Further Reading | Scene]]
 
 __SceneManager__
 
