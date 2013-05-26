@@ -64,7 +64,7 @@ __WeaponStation*__
 
 The _DefenceStation_ class extends _Station_. Handles firing the weapons and has a _WeaponCameraMover_.
 
-_WeaponCameraMover*_
+__WeaponCameraMover*__
 
 Moves the camera for the _WeaponStation_ based on input, for which it uses _InputManager_.
 
