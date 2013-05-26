@@ -35,3 +35,7 @@ __SceneManager__
 
 The _SceneManager_ hold all the scenes and activates/updates/draws the current _Scene_. It can also
 delete the current _Scene_, deleting all its objects.
+
+__Transform__
+
+Extends _Component_ and is used for movement in a 3D environment.
