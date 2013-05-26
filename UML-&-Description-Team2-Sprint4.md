@@ -7,7 +7,7 @@ _The classes made by team 2 during the first three sprints are collected in the 
 
 __MapGenerator__
 
-The _MapGenerator_ class extends _Entity_. This class is responsible for generating the game world and its different sectors, including but not limited to home sectors, solar systems and nebulas.
+The _MapGenerator_ class extends _Entity_. This class is responsible for generating the game world and its different sectors, including but not limited to home sectors, solar systems and nebulas. [[Further Reading | GalaxyMapGenerator]]
 
 __MapSector__
 
@@ -15,7 +15,7 @@ The _MapSector_ class extends _Entity_.  It is one of the many individual sector
 
 __GalaxyMap__
 
-The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors.
+The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors. [[Further Reading | GalaxyMap]]
 
 __BasicMoverComponent__
 
