@@ -5,6 +5,7 @@ h2. Client to Server
 uint - PacketTypes checksum| Team 6 (Bas Roding) |
 | CLIENT_SHIP_MOVEMENT | Moves the players ship. | Vec3 position, Vec3 orientation, Vec velocity Vec3 acceleration, Vec3 angularAcceleration, Vec3 angularVelocity | Team 2 (Jorn Theunissen) |
 | CLIENT_SWITCH_STATION| Client requests to switch stations | int StationType | Team 6 (Bas Roding) |
+| CLIENT_FIRE_LASER| When a client fires a laser it also sends a packet to the server so it also appears on the server | Laser laser | Team 4 (Hugo Mater) |
 
 h2. Server to Client
 
