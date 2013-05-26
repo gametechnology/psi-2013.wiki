@@ -14,11 +14,11 @@ Along with that this class adds those as components.
 
 __HealthBar__
 The HealthBar class generates a progressbar used for Health and Energy. It uses the draw2DImage 
-method from the GUI Environment for this.
+method from the GUI Environment for this. [[Further Reading | HealthBar]]
 
 __BackButton__
 The BackButton class generates a button through the GUI Environment class. Along with that there is 
-a Event Receiver which listens for a mouse click on the button.
+a Event Receiver which listens for a mouse click on the button. [[Further Reading | BackButton]]
 
 __WeaponStation__
 The WeaponStation class is a empty shell of where the functionality of the weapon station will be placed in. This class still has to be made.
@@ -31,10 +31,10 @@ The WeaponCameraMover class has been deleted in the current code base.
 
 __InputManager__
 The InputManager class declares all the different keyboard and mouse buttons and uses an event receiver to 
-set the booleans of the isPressed of the buttons to true if they are pressed.
+set the booleans of the isPressed of the buttons to true if they are pressed. [[Further Reading | InputManager]]
 
 __Camera__
-The Camera class creates a new camera node, and uses the Irrlight Scene Manager to add it to the scene.
+The Camera class creates a new camera node, and uses the Irrlight Scene Manager to add it to the scene. [[Further Reading | Camera]]
 
 __MainMenuScene__
 The MainMenuScene is the first scene the player gets to see when he/she starts the game. First a window is
