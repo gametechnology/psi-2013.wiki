@@ -32,12 +32,16 @@ Holds a pool of objects that can be re-used.
 
 ##StateSwitch
 
-A base class for switching different AI states. Holds the new, current and old state and different functions for setting, handling and updating the states.
+A base class for switching different AI states. Holds the new, current and old state and different functions for setting, handling and updating the states. (removed for the new stateswitch interface called IStateSwitch)
+
+##IStateSwitch
+
+an interface for both the stateswitchdrone and stateswitchfighter. (for the new uml diagram look in the docs map of the developer branch)
 
 ##StateSwitchFighter
 
-Extends _StateSwitch_ and is created specifically for _EnemyFighter_. It allows for different AI states to be set for a fighter.
+implements _IStateSwitch_ and is created specifically for _EnemyFighter_. It allows for different AI states to be set for a fighter.
 
 ##StateSwitchDrone
 
-Extends _StateSwitch_ and is created specifically for _EnemyDrone_. It allows for different AI states to be set for a drone enemy.
+implements _IStateSwitch_ and is created specifically for _EnemyDrone_. It allows for different AI states to be set for a drone enemy.
