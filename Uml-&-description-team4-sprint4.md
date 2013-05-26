@@ -42,7 +42,7 @@ __StateSwitchFighter__
 
 Implements _IStateSwitch_ and is created specifically for _EnemyFighter_. It allows for different AI states to be set for a fighter.
 
-##StateSwitchDrone
+__StateSwitchDrone__
 
 Implements _IStateSwitch_ and is created specifically for _EnemyDrone_. It allows for different AI states to be set for a drone enemy.
 
