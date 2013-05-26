@@ -1,12 +1,111 @@
 The UML Diagram of the total project:
 
-__The Game and Network Diagram__
+#The Game and Network Diagram
 ![Project UML](http://i944.photobucket.com/albums/ad282/simonkarman/CompleteUMLschemeon16may-2.png~original)
 
-__The Engine Diagram__
+#The Engine Diagram
 ![Engine UML](http://i944.photobucket.com/albums/ad282/simonkarman/EngineUMLSchemeon16may.png~original)
 
-__Individual Diagrams:__
+#The Game and Network classes
+
+__MainMenuScene__
+
+This class extends _Scene_ and represents the game's main menu. It makes use of GUI elements (buttons, etc) and updates the number of players connected to the game. It makes use of _MainMenuEventReceiver_
+
+__MainMenuEventReceiver__
+
+This class extends _IEventReceiver_ and is used for events that happen on the main menu such as creating a lobby, player's joining, starting and quitting the game.
+
+__GameScene__
+
+This class extends _Scene_ and represents the gameplay scene. When created it'll add required game components(ie: Ship, Camera, etc) and will create a _GalaxyMap_. It contains a _GalaxyMap_ and a _Ship_.
+
+__GalaxyMap__
+
+The _GalaxyMap_ class initiates a map generator and stores a generated map and its sectors. It uses _MapGenerator_.
+
+__MapGenerator__
+
+The _MapGenerator_ class extends _Entity_. This class is responsible for generating the game world and its different sectors, including but not limited to home sectors, solar systems and nebulas. It uses _MapSector_.
+
+__MapSector__
+
+The _MapSector_ class extends _Entity_. It is one of the many individual sectors the game world is composed of. It stores a small collection of data and handles the drawing of its appearance.
+
+__Ship__
+
+The _Ship_ class extends _Entity_. _Ship_ holds all the stations and handles their initialisation and update loops. It is also the object of the team that is hurled through the cold vacuum of space. It contains a _ShipMover_ and has the stations _DefenceStation_, _HelmStation_, _WeaponStation_, _PowerStation_ and _NavigatorStation_.
+
+__ShipMover__
+
+The _ShipMover_ class extends _BasicMoverComponent_. It allows a _Ship_ to move in the 3D game world using several algorithms.
+
+__BasicMoverComponent__
+
+A _BasicMoverComponent_ can be extended for specific move components. It holds several variables and an update function, as well as a function to network packets.
+
+__Station__
+
+The _Station_ class is the base class for all of the game's stations; the unique stations extend this class for their specific implementations. This class also has the enumeration _StationType_. If one wishes to add a new unique station it should thus be extended from this class.
+
+__StationType__
+
+This enumeration is used to identify the stations. It is also used in maps to store specific station information.
+
+__HelmStation*__
+
+The _HelmStation_ class extends _Station_. Handles moving the _Ship_ through the 3D environment.
+
+__NavigationStation__
+
+The _DefenceStation_ class extends _Station_. Not yet further implemented.
+
+__WeaponStation*__
+
+The _DefenceStation_ class extends _Station_. Handles firing the weapons and has a _WeaponCameraMover_.
+
+_WeaponCameraMover*_
+
+Moves the camera for the _WeaponStation_ based on input, for which it uses _InputManager_.
+
+__DefenceStation__
+
+The _DefenceStation_ class extends _Station_. It holds a map which stores _DefenceStats_ based on _StationType_ and has a _SubcribeStation_ function to add stations to this map. 
+
+__PowerStation__
+
+The _PowerStation_ class extends _Station_. It holds a map which stores _PowerStats_ based on _StationType_, has an user interface and various functions for drawing the UI and handling the power allocation algorithms.
+
+__PowerStationData__
+
+The _PowerStationData_ class accompanies the _PowerStation_ class and stores the data that other stations should be able to retrieve. It also holds the struct _PowerUsage_.
+
+__PowerUsage__
+
+This struct is used to store the current power of a station; it is stored in a map for each _StationType_ in the _PowerStationData_ class.
+
+__PowerStationEventReceiver*__
+
+Handles the events of the _PowerStation_.
+
+__HudComposite__
+
+This class extends _Entity_ and is HUD added to all stations. It has a _HealthBar_ and a _BackButton_.
+
+__HealthBar__
+
+Extends _Component_. It's a health bar.
+
+__BackButton__
+
+It's a button, that goes back when you press it.
+
+* Can't find code in latest build.
+
+
+#The Engine classes
+
+#Further reading
 
 [[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
 
