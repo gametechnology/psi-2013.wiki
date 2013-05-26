@@ -13,3 +13,5 @@ Here is the Changelog for the developmentbranche. If you merge or commit somethi
 **25-05-2013 00:34** Merge Lazer-Pool with developer containing the objectpool network for lazer and network for the winlose message [[PacketType-overview]] + [[Uml-&-description-team4-sprint4]] *- Hugo Mater*
 
 **26-05-2013 02:25** Changed the stateswitch, both the stateswitchfighter and drone now use an interface. [[Uml-&-description-team4-sprint4]] *- Hugo Mater*
+
+**26-05-2013 23:50** Inserted updated enemies into Developer Branch, merged Branch of Team 4 with Developer Branch.*- Johan Terink*
