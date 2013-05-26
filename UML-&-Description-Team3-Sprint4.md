@@ -39,3 +39,17 @@ delete the current _Scene_, deleting all its objects.
 __Transform__
 
 Extends _Component_ and is used for movement in a 3D environment.
+
+#Further Reading
+
+[[Project UML]]
+
+[[Team 1 UML Classes diagram | UML-&-Description-Team1-Sprint4]]
+
+[[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
+
+[[Team 4 UML Classes diagram | UML-&-Description-Team4-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
