@@ -19,9 +19,9 @@ The _GalaxyMap_ class initiates a map generator and stores a generated map and i
 
 __BasicMoveComponent__
 
-A _BasicMoveComponent_ can be extended for more specific move components. It holds several variables and an update function, as well as a function to network packets.
+A _BasicMoverComponent_ can be extended for more specific move components. It holds several variables and an update function, as well as a function to network packets.
 
 __ShipMover__
 
-The _ShipMover_ class extends _BasicMoveComponent_. It allows a _Ship_ to move in the 3D game world using several algorithms.
+The _ShipMover_ class extends _BasicMoverComponent_. It allows a _Ship_ to move in the 3D game world using several algorithms.
 
