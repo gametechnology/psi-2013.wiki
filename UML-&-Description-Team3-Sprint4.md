@@ -15,11 +15,11 @@ the other for switching draw sequence.
 __Composite__
 
 This is the base class for the shared variables and functions of the _Component_ and _Entity_ class.
-There is no extra functionality for this class.
+There is no extra functionality for this class. [[Further Reading | Composite]]
 
 __Component__
 
-Encapsulates the working functionality that can be applied to an _Entity_.
+Encapsulates the working functionality that can be applied to an _Entity_. [[Further Reading | Component]]
 
 __Entity__
 
