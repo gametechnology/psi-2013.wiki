@@ -9,3 +9,5 @@ _A list of class descriptions._
 [[Stations | Station Description]]
 
 [[Thruster]]
+
+[[Station Help Text]]
