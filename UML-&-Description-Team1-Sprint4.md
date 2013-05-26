@@ -42,3 +42,17 @@ This struct is used to store the current power of a station; it is stored in a m
 __Ship__
 
 The _Ship_ class extends _Entity_. The _Ship_ holds all the stations and handles initialisation and update loops. It is also the object of the team that is hurled through the cold vacuum of space.
+
+#Further reading
+
+[[Project UML]]
+
+[[Team 2 UML Classes diagram | UML-&-Description-Team2-Sprint4]]
+
+[[Team 3 UML Classes diagram | UML-&-Description-Team3-Sprint4]]
+
+[[Team 4 UML Classes diagram | UML-&-Description-Team4-Sprint4]]
+
+[[Team 5 UML Classes diagram | UML-&-Description-Team5-Sprint4]]
+
+[[Team 6 UML Classes diagram | UML-&-Description-Team6-Sprint4]]
