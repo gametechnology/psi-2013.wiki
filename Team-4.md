@@ -18,8 +18,10 @@ Sprint 3: Fighting
 (https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=b4791e35-eff2-416e-b5db-018097b69dad&width=811&height=270)
 
 Sprint 4: Collision Detection and Handling, Enemy AI, and Win/Lose
-![Kunagi Sprint 3](https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=a6249fff-53cb-49df-a037-0e7c23d5529b&width=811&height=270)
+![Kunagi Sprint 4](https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=a6249fff-53cb-49df-a037-0e7c23d5529b&width=811&height=270)
 
+Sprint 5: Game Ending, Networked Ships, Collision, Drone AI
+![Kunagi Sprint 5](https://oege.ie.hva.nl:8080/kunagi/scrum.ScrumGwtApplication/sprintBurndownChart.png?sprintId=f2e2744d-4070-4e4d-8d7b-38a04e973813&width=811&height=270)
 ***
 
 ## Members
