@@ -39,7 +39,7 @@ __Individual Diagrams:__
 
 [[Build Server]]
 
-[Old Health System](https://github.com/gametechnology/psi-2013/wiki/Current-Health-System)
+[Old Health System](https://github.com/gametechnology/psi-2013/wiki/Old-Health-System)
 
 [New Health System](https://github.com/gametechnology/psi-2013/wiki/New-Health-System)
 
