@@ -1,6 +1,7 @@
-Design choice
-we have choosen for simple messages instead of using the Observer pattern. This is because the messages are only used 2 times in the game.
+## Design choice
+We have choosen for simple messages instead of using the Observer pattern. This is because the messages are only used 2 times in the game.
 
+## Mesaage handling
 When components have to send information to each other locally, then we use the message system for this.
 Every component has the handleMessage implemented
 
